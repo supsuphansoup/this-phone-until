@@ -1,0 +1,46 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:0;background:transparent}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&display=swap">
+<script type="module">
+import * as T from 'three';
+const W=7.1,H=14.6,D=.78,R=1.05;
+const rr=(w,h,r)=>{const s=new T.Shape(),x=-w/2,y=-h/2;s.moveTo(x+r,y);s.lineTo(x+w-r,y);s.absarc(x+w-r,y+r,r,-Math.PI/2,0);s.lineTo(x+w,y+h-r);s.absarc(x+w-r,y+h-r,r,0,Math.PI/2);s.lineTo(x+r,y+h);s.absarc(x+r,y+h-r,r,Math.PI/2,Math.PI);s.lineTo(x,y+r);s.absarc(x+r,y+r,r,Math.PI,Math.PI*1.5);return s};
+const ex=(s,d,b)=>{const g=new T.ExtrudeGeometry(s,{depth:d,bevelEnabled:b>0,bevelThickness:b,bevelSize:b,bevelOffset:-b,bevelSegments:8,curveSegments:48});g.translate(0,0,-d/2);return g};
+const flat=(w,h,r)=>{const g=new T.ShapeGeometry(rr(w,h,r),48);const p=g.attributes.position,u=g.attributes.uv;for(let i=0;i<p.count;i++)u.setXY(i,p.getX(i)/w+.5,p.getY(i)/h+.5);return g};
+const gl=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});gl.toneMapping=T.ACESFilmicToneMapping;gl.toneMappingExposure=1;gl.shadowMap.enabled=true;document.body.append(gl.domElement);
+function studio(k){const s=new T.Scene();s.background=new T.Color(k.amb);const p=(w,h,x,y,z,i,c='#fff')=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:new T.Color(c).multiplyScalar(i),side:2}));m.position.set(x,y,z);m.lookAt(0,0,0);s.add(m)};k.soft.forEach(a=>p(...a));return new T.PMREMGenerator(gl).fromScene(s,k.blur??.02).texture}
+const lightSet={amb:'#8d9094',soft:[[14,26,-22,8,10,5],[5,30,20,4,8,7],[30,8,0,24,4,4],[30,20,0,-4,30,.7]]};
+const darkSet={amb:'#08090a',soft:[[4,34,-22,6,-2,9],[2.4,34,21,2,4,11],[26,3,0,24,-4,6],[14,10,-6,10,28,.35]]};
+function screen(kind){const c=document.createElement('canvas');c.width=1000;c.height=2100;const x=c.getContext('2d');
+ if(kind==='dark'){x.fillStyle='#050607';x.fillRect(0,0,1000,2100);const g=x.createRadialGradient(700,1650,40,560,1500,1100);g.addColorStop(0,'#d9d3c7');g.addColorStop(.35,'#6d6a66');g.addColorStop(1,'rgba(5,6,7,0)');x.fillStyle=g;x.beginPath();x.ellipse(620,1720,760,560,-.5,0,7);x.fill();x.fillStyle='#050607';x.beginPath();x.ellipse(470,1950,820,520,-.35,0,7);x.fill()}
+ else{const g=x.createLinearGradient(0,0,500,2100);g.addColorStop(0,'#e9e7e2');g.addColorStop(1,'#aeb0ae');x.fillStyle=g;x.fillRect(0,0,1000,2100);x.fillStyle='rgba(255,255,255,.45)';x.beginPath();x.ellipse(760,1500,620,760,.5,0,7);x.fill();x.fillStyle='rgba(120,124,122,.35)';x.beginPath();x.ellipse(200,1900,700,520,-.4,0,7);x.fill()}
+ x.fillStyle='#000';x.beginPath();x.arc(500,92,24,0,7);x.fill();
+ const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=16;return t}
+function phone({body,frame,scr='dark',glow=1,cam='row'}){const g=new T.Group();
+ const fm=new T.MeshPhysicalMaterial({color:frame,metalness:1,roughness:.24});g.add(new T.Mesh(ex(rr(W,H,R),D-.24,.12),fm));
+ const bm=new T.MeshPhysicalMaterial({color:body,metalness:.25,roughness:.42,clearcoat:.7,clearcoatRoughness:.22});
+ const b=new T.Mesh(ex(rr(W-.16,H-.16,R-.08),.02,.03),bm);b.position.z=-D/2+.0;b.rotation.y=Math.PI;g.add(b);
+ const f=new T.Mesh(ex(rr(W-.14,H-.14,R-.07),.02,.03),new T.MeshPhysicalMaterial({color:'#020203',roughness:.06,clearcoat:1}));f.position.z=D/2;g.add(f);
+ const s=new T.Mesh(flat(W-.44,H-.44,R-.22),new T.MeshBasicMaterial({map:screen(scr),toneMapped:false,color:new T.Color(glow,glow,glow)}));s.position.z=D/2+.046;g.add(s);
+ const gs=new T.Mesh(flat(W-.2,H-.2,R-.1),new T.MeshPhysicalMaterial({transparent:true,opacity:.1,roughness:.03,color:'#fff',metalness:0,envMapIntensity:1.2,depthWrite:false}));gs.position.z=D/2+.052;g.add(gs);
+ const cyl=(r1,r2,h,m,x,y,z)=>{const c=new T.Mesh(new T.CylinderGeometry(r1,r2,h,96),m);c.rotation.x=Math.PI/2;c.position.set(x,y,z);g.add(c);return c};
+ const sq=cam==="square",zb0=-D/2,zb=sq?zb0-.16:zb0;if(sq){const isl=new T.Mesh(ex(rr(3.5,3.5,.95),.2,.05),bm);isl.position.set(W/2-2.15,H/2-2.15,zb0-.08);g.add(isl)}for(let i=0;i<(sq?2:3);i++){const x=sq?W/2-(i?2.95:1.35):W/2-1.35,y=sq?H/2-(i?2.95:1.35):H/2-1.45-i*1.95;
+  cyl(.8,.74,.26,fm,x,y,zb-.1);cyl(.72,.72,.02,new T.MeshPhysicalMaterial({color:'#050608',roughness:.05,clearcoat:1}),x,y,zb-.235);
+  const ring=new T.Mesh(new T.TorusGeometry(.46,.035,16,96),new T.MeshPhysicalMaterial({color:'#2b2f35',metalness:1,roughness:.3}));ring.position.set(x,y,zb-.246);g.add(ring);
+  const lens=new T.Mesh(new T.SphereGeometry(.34,64,32),new T.MeshPhysicalMaterial({color:'#0a1420',roughness:.02,clearcoat:1,iridescence:1,iridescenceIOR:1.6,metalness:.2}));lens.scale.z=.28;lens.position.set(x,y,zb-.215);g.add(lens)}
+ cyl(.2,.2,.05,new T.MeshPhysicalMaterial({color:'#fff3d6',roughness:.35,emissive:'#554a30'}),sq?W/2-2.95:W/2-2.75,H/2-1.45,zb-.06);
+ const bt=(h,y)=>{const m=new T.Mesh(ex(rr(.2,h,.1),.1,.03),fm);m.rotation.y=Math.PI/2;m.position.set(W/2+.02,y,0);g.add(m)};bt(1.1,1.2);bt(2.2,3.6);return g}
+const C={graphite:['#2c2f32','#6d7175'],silver:['#d8d8d5','#d9d9d6'],sage:['#8c968c','#a9b0a8'],ink:['#1d2430','#59616e'],sand:['#c9bfb0','#cfc6b8'],black:['#0d0e10','#43464a']};
+const mk=(c,o={})=>phone({body:C[c][0],frame:C[c][1],...o});
+const back=(p,x,y,z,ry,rx=0,rz=0)=>{p.position.set(x,y,z);p.rotation.set(rx,Math.PI+ry,rz,'ZXY');return p};
+const front=(p,x,y,z,ry,rx=0,rz=0)=>{p.position.set(x,y,z);p.rotation.set(rx,ry,rz,'ZXY');return p};
+
+const ease=t=>1-Math.pow(1-t,3);
+const hero=(cam,off,t)=>{const e=ease(t),[a,b,scr]=off?['graphite','graphite','dark']:cam==='square'?['sand','sand','light']:['graphite','silver','light'];
+ return {w:900,h:1125,fov:22,cam:[0,0,48],env:lightSet,exp:1,o:[back(mk(a,{cam}),-2.5,.3,-2,-.5,-.06,-.1),front(mk(b,{scr,cam}),-2.5+5.1*e,.3-1.1*e,2,-.42-(1-e)*2.5,-.06,-.1)]}};
+const N=24,shots={};
+for(const [n,c,off] of [['row','row',0],['square','square',0],['rowoff','row',1],['squareoff','square',1]])for(let i=0;i<N;i++)shots[`${n}_${String(i).padStart(2,'0')}`]=()=>hero(c,off,i/(N-1));
+for(const c of ['row','square']){shots['og_'+c]=()=>({w:760,h:900,fov:22,cam:[0,0,42],env:lightSet,o:[back(mk(c==='row'?'silver':'sand',{cam:c}),0,0,0,-.52,-.1,-.12)]});
+ for(const k of ['ink','silver','sage','graphite','sand'])shots[`t_${c}_${k}`]=()=>({w:200,h:300,fov:22,cam:[0,0,38],env:lightSet,o:[back(mk(k,{cam:c}),0,0,0,-.5,-.06,-.06)]})}
+window.shoot=async n=>{await document.fonts.load('500 200px Inter');const k=shots[n]();const s=new T.Scene();s.environment=studio(k.env);gl.toneMappingExposure=k.exp??1;const c=new T.PerspectiveCamera(k.fov,k.w/k.h,.1,200);c.position.set(...k.cam);c.lookAt(...(k.look??[0,0,0]));k.o.forEach(o=>s.add(o));gl.setPixelRatio(1);gl.setSize(k.w,k.h);gl.setClearColor(0,0);gl.render(s,c);if(n==='row_23'){const f=k.o[1];s.updateMatrixWorld(true);const u=(W-.44)/100,P=(x,y)=>{const v=new T.Vector3((x-50)*u,(H-.44)/2-y*u,D/2+.05);f.localToWorld(v);v.project(c);return[(v.x+1)/2*k.w,(1-v.y)/2*k.h]};const o=P(50,50),dx=P(51,50),dy=P(50,51);window.M=[dx[0]-o[0],dx[1]-o[1],dy[0]-o[0],dy[1]-o[1],o[0],o[1]]}return gl.domElement.toDataURL('image/png')};window.names=Object.keys(shots);window.ready=1;
+</script>
