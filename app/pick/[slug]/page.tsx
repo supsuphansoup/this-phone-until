@@ -14,7 +14,7 @@ type Props = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const q = (await getWeek())?.questions.find((x) => x.slug === slug);
+  const q = (await getWeek()).questions.find((x) => x.slug === slug);
   if (!q) return { title: '갈아탈 폰 견주기' };
   const [top] = rowsOf(q);
   return {
@@ -27,13 +27,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function PickPage({ params }: Props) {
   const { slug } = await params;
   const week = await getWeek();
-  if (!week) return (
-    <div className="wrap title">
-      <h1>이번 주 답변을 읽지 못했어요</h1>
-      <p>GenRank.com이 잠시 답하지 않아요. 몇 분 뒤 다시 열어 주세요.</p>
-      <p><Link href="/">내 폰이 끝나는 때 보기</Link></p>
-    </div>
-  );
   const q = week.questions.find((x) => x.slug === slug);
   if (!q) notFound();
   const rows = rowsOf(q);

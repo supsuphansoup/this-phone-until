@@ -88,3 +88,28 @@ test('처음 견줄 두 폰은 가장 짧게 남은 폰과 가장 많이 추천�
   assert.deepEqual(pairOf([row('a', 63, 4), row('b', 56, 6), row('i', 40, 6, true), row('c', 23, 2), row('d', 16, 1)])?.map((r) => r.slug), ['c', 'b']);
   assert.equal(pairOf([row('a', 63, 4)]), null);
 });
+
+test('답변에 나온 폰 중 그 주에 이미 끝난 폰만 센다', async () => {
+  const { endedIn, recentWeeks } = await import('../lib/ended.ts');
+  assert.deepEqual(recentWeeks('2027-01-10'), ['2026-12-20', '2026-12-27', '2027-01-03', '2027-01-10']);
+  const answer = (model: string, talk: 'end' | 'none' = 'none') => ({ model, talk, quote: '' });
+  const week = (w: string, picks: [string, string[]][]) => ({ week: w, questions: [{ slug: 'q', text: '효도폰', answers: [answer('A', 'end'), answer('B')], others: [], picks: picks.map(([phone, models]) => ({ phone, entity: phone, models })) }] });
+  // S22는 2027년 2월에 끝나므로 12월 답변에서는 세지 않고 3월 답변에서는 센다.
+  const e = endedIn([week('2026-12-27', [['galaxy-s22', ['A']], ['galaxy-folder2', ['A', 'B']]]), week('2027-03-07', [['galaxy-s22', ['A']], ['galaxy-folder2', ['A']]])]);
+  assert.deepEqual([e.answers, e.told, e.hit], [4, 2, 3]);
+  assert.deepEqual(e.phones.map((p) => [p.phone.slug, p.count]), [['galaxy-folder2', 3], ['galaxy-s22', 1]]);
+});
+
+test('가족 폰은 먼저 끝나는 순서로 세우고, 깨진 저장값은 버린다', async () => {
+  const { firstToChange, parseFamily, soonestFirst } = await import('../lib/family.ts');
+  const p = (slug: string, monthsLeft: number, ended = false, end: string | null = '2030-01-01') => ({ slug, name: slug, end, ended, estimated: false, monthsLeft });
+  const list = [{ who: '아빠', phone: p('a', 0, false, null) }, { who: '나', phone: p('b', 61) }, { who: '엄마', phone: p('c', 2) }];
+  assert.deepEqual(soonestFirst(list).map((m) => m.who), ['엄마', '나', '아빠']);
+  assert.equal(firstToChange(list), '엄마 폰이 가장 먼저 끝나요');
+  assert.equal(firstToChange([list[1]]), '내 폰은 5년 1개월쯤 남았어요');
+  assert.equal(firstToChange([...list, { who: '할머니', phone: p('d', 0, true) }]), '할머니 폰은 이미 끝났어요');
+  const known = (s: string) => s === 'a';
+  assert.deepEqual(parseFamily('{깨짐', known), []);
+  assert.deepEqual(parseFamily('null', known), []);
+  assert.equal(parseFamily('[{"id":"1","who":"엄마","phone":"a"},{"id":"2","who":"아빠","phone":"없는폰"},null]', known).length, 1);
+});

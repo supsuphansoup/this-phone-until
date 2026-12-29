@@ -7,12 +7,6 @@ export function weekLabel(week: string) {
 
 export default async function WeekFinding({ first = false }: { first?: boolean }) {
   const data = await getWeek();
-  if (!data) return (
-    <section className="wrap block">
-      <div className="head"><h2>이번 주 추천을<br />불러오지 못했어요</h2></div>
-      <p>GenRank.com이 잠시 답하지 않아요. 몇 분 뒤 다시 열어 주세요. 폰이 끝나는 때는 그대로 볼 수 있어요.</p>
-    </section>
-  );
   const all = data.questions.flatMap((q) => q.answers);
   const end = all.filter((a) => a.talk === 'end').length;
   const years = all.filter((a) => a.talk === 'years').length;

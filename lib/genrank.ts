@@ -1,7 +1,10 @@
 import { unstable_cache } from 'next/cache';
 import { cache } from 'react';
-import { phoneByName } from './phones.ts';
-import { supportTalk, type Talk } from './talk.ts';
+import savedWeeks from '../data/weeks.json' with { type: 'json' };
+import { recentWeeks } from './ended.ts';
+import { shape, type Question, type RawResult, type Week } from './shape.ts';
+
+export type { Question, Week } from './shape.ts';
 
 const API = 'https://www.genrank.com/api/v2';
 const SITE = 'https://www.genrank.com/ko-kr';
@@ -13,19 +16,9 @@ export const links = {
   entity: (slug: string) => `${SITE}/e/${encodeURIComponent(slug)}`,
 };
 
-export type Pick = { phone: string; entity: string; models: string[] };
-export type Other = { name: string; entity: string };
-export type Answer = { model: string; talk: Talk; quote: string };
-export type Question = { slug: string; text: string; answers: Answer[]; picks: Pick[]; others: Other[] };
-export type Week = { week: string; questions: Question[] };
-
-type RawEntity = { slug: string; name: string };
-type RawResult = {
-  week_start: string;
-  question: { slug: string; text: string };
-  models: { model_id: string; name: string }[];
-  responses: { model_id: string; status: string; response_text: string | null; entities: RawEntity[] }[];
-};
+// 끝난 주의 답변은 바뀌지 않으므로 저장해 두고 쓴다(npm run weeks). API는 새 주가 나왔을 때만 읽는다.
+const saved = savedWeeks as Week[];
+export const lastSaved = saved.at(-1)!;
 
 async function call<T>(path: string, revalidate: number): Promise<T> {
   const key = process.env.GENRANK_API_KEY?.trim();
@@ -39,58 +32,59 @@ async function call<T>(path: string, revalidate: number): Promise<T> {
   return res.json() as Promise<T>;
 }
 
-export function shape(r: RawResult): Question {
-  const nameOf = new Map(r.models.map((m) => [m.model_id, m.name]));
-  const picks = new Map<string, Pick>();
-  const others = new Map<string, Other>();
-  const answers: Answer[] = [];
-  for (const a of r.responses) {
-    if (a.status !== 'ok') continue;
-    const model = nameOf.get(a.model_id) ?? a.model_id;
-    answers.push({ model, ...supportTalk(a.response_text ?? '') });
-    for (const e of a.entities) {
-      const phone = phoneByName(e.name);
-      if (!phone) { others.set(e.slug, { name: e.name, entity: e.slug }); continue; }
-      const p = picks.get(phone.slug) ?? { phone: phone.slug, entity: e.slug, models: [] };
-      if (!p.models.includes(model)) p.models.push(model);
-      picks.set(phone.slug, p);
-    }
-  }
-  return { slug: r.question.slug, text: r.question.text, answers, picks: [...picks.values()], others: [...others.values()] };
-}
+const MONTH = 60 * 60 * 24 * 30;
 
-// 답변 원문은 측정 주를 열쇠로 저장한다. 새 주가 끝나면 열쇠가 바뀌어 다시 읽는다.
-const readWeek = unstable_cache(
-  async (week: string): Promise<{ week: string; results: RawResult[] }> => {
-    const list = await call<{ questions: { slug: string; text: string; status: string }[] }>(
-      `/categories/${CATEGORY}/questions?language=ko`, 0);
-    const slugs = list.questions.filter((q) => q.status === 'active' && !q.text.includes('태블릿')).map((q) => q.slug);
-    const { results } = await call<{ results: RawResult[] }>(
-      `/questions/results?language=ko&slugs=${slugs.map(encodeURIComponent).join(',')}`, 0);
-    return { week: results[0]?.week_start ?? week, results };
-  },
-  ['week-raw'],
-  { revalidate: 60 * 60 * 24 * 7 },
-);
+// 측정 주를 열쇠로 저장한다. 새 주가 끝나면 열쇠가 바뀌어 다시 읽는다.
+const readLatest = unstable_cache(async (week: string): Promise<Week> => {
+  const list = await call<{ questions: { slug: string; text: string; status: string }[] }>(
+    `/categories/${CATEGORY}/questions?language=ko`, 0);
+  const slugs = list.questions.filter((q) => q.status === 'active' && !q.text.includes('태블릿')).map((q) => q.slug);
+  const { results } = await call<{ results: RawResult[] }>(
+    `/questions/results?language=ko&slugs=${slugs.map(encodeURIComponent).join(',')}`, 0);
+  if (!results.length) throw new Error('GenRank.com 답변이 비어 있습니다');
+  return { week: results[0].week_start ?? week, questions: results.map(shape) };
+}, ['week-latest'], { revalidate: MONTH });
 
-// 저장된 답이 없을 때 여러 화면이 한꺼번에 읽어도 API는 한 번만 부른다.
-const reading = new Map<string, ReturnType<typeof readWeek>>();
-function readOnce(week: string) {
-  const now = reading.get(week) ?? readWeek(week).finally(() => reading.delete(week));
-  reading.set(week, now);
+const readPast = unstable_cache(async (week: string, slugs: string[]): Promise<Week> => {
+  const results = await Promise.all(slugs.map((s) =>
+    call<RawResult>(`/questions/${encodeURIComponent(s)}/results?language=ko&week=${week}`, 0)));
+  return { week, questions: results.map(shape) };
+}, ['week-past'], { revalidate: MONTH });
+
+// 한꺼번에 들어온 요청은 한 번의 호출을 나눠 쓰고, 실패하면 5분 동안 다시 부르지 않는다(키 한도: 분당 10회, 하루 100회).
+const reading = new Map<string, Promise<Week>>();
+let failedAt = 0;
+function once(key: string, read: () => Promise<Week>) {
+  if (Date.now() - failedAt < 5 * 60_000) return Promise.reject(new Error('GenRank.com을 잠시 쉬었다 다시 읽습니다'));
+  const now = reading.get(key) ?? read().finally(() => reading.delete(key));
+  reading.set(key, now);
   return now;
 }
+const failed = (e: unknown) => {
+  if (Date.now() - failedAt >= 5 * 60_000) failedAt = Date.now();
+  console.error('[genrank]', e instanceof Error ? e.message : e);
+};
 
-/** 이번 주 폰 추천 답변. 읽지 못하면 null을 돌려주고 화면이 그 사실을 알린다. 한 화면에서는 한 번만 읽는다. */
-export const getWeek = cache(async (): Promise<Week | null> => {
+/** 가장 최근에 측정이 끝난 주의 답변. API를 읽지 못하면 저장해 둔 마지막 주를 쓴다. */
+export const getWeek = cache(async (): Promise<Week> => {
   try {
-    const { runs } = await call<{ runs: { week_start: string; status: string }[] }>('/runs?language=ko', 3600);
-    const done = runs.filter((r) => r.status === 'completed').map((r) => r.week_start).sort().at(-1);
-    if (!done) return null;
-    const { week, results } = await readOnce(done);
-    return { week, questions: results.map(shape) };
+    return await once('latest', async () => {
+      const { runs } = await call<{ runs: { week_start: string; status: string }[] }>('/runs?language=ko', 60 * 60 * 6);
+      const done = runs.filter((r) => r.status === 'completed').map((r) => r.week_start).sort().at(-1);
+      return !done || done <= lastSaved.week ? lastSaved : readLatest(done);
+    });
   } catch (e) {
-    console.error('[genrank]', e instanceof Error ? e.message : e);
-    return null;
+    failed(e);
+    return lastSaved;
   }
+});
+
+/** 최근 4주의 답변, 오래된 주부터. 저장하지 않은 주만 읽고, 읽지 못한 주는 뺀다. */
+export const getRecent = cache(async (): Promise<Week[]> => {
+  const latest = await getWeek();
+  const slugs = latest.questions.map((q: Question) => q.slug);
+  const found = await Promise.all(recentWeeks(latest.week).map((week) =>
+    week === latest.week ? latest : saved.find((w) => w.week === week)
+      ?? once(week, () => readPast(week, slugs)).catch((e) => { failed(e); return null; })));
+  return found.filter((w): w is Week => w !== null);
 });

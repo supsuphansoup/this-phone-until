@@ -4,10 +4,9 @@ import { featured, rowsOf } from '@/lib/rows';
 import Duel from './Duel';
 import RankList from './RankList';
 
-/** 이번 주 효도폰 질문에서 추천된 폰. 답변을 읽지 못하면 WeekFinding이 그 사실을 알린다. */
+/** 이번 주 효도폰 질문에서 추천된 폰 */
 export default async function Featured() {
-  const week = await getWeek();
-  const q = week && featured(week);
+  const q = featured(await getWeek());
   if (!q) return null;
   const rows = rowsOf(q);
   const pair = pairOf(rows);

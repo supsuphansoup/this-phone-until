@@ -2,6 +2,7 @@ import { headers } from 'next/headers';
 import { Suspense } from 'react';
 import AskModel from '@/components/AskModel';
 import Basis from '@/components/Basis';
+import EndedFinding from '@/components/EndedFinding';
 import Featured from '@/components/Featured';
 import Hero from '@/components/Hero';
 import NextStep from '@/components/NextStep';
@@ -9,7 +10,7 @@ import Picker from '@/components/Picker';
 import Share from '@/components/Share';
 import WeekFinding from '@/components/WeekFinding';
 import { detect } from '@/lib/detect';
-import { getWeek, links } from '@/lib/genrank';
+import { getWeek, lastSaved, links } from '@/lib/genrank';
 import { findPhone, phoneByCode } from '@/lib/phones';
 import { featured, rowsOf } from '@/lib/rows';
 import { untilOf } from '@/lib/until';
@@ -18,9 +19,9 @@ const EXAMPLE = 'galaxy-a17';
 
 /** 기종을 모를 때 보여 줄 폰: 이번 주 AI가 효도폰으로 가장 많이 추천한 갤럭시 */
 async function example() {
-  // 답이 늦으면 첫 화면을 붙잡지 않고 정해 둔 폰으로 보여 준다.
-  const week = await Promise.race([getWeek(), new Promise<null>((done) => setTimeout(done, 1500, null))]);
-  const q = week && featured(week);
+  // 답이 늦으면 첫 화면을 붙잡지 않고 저장해 둔 주로 보여 준다.
+  const week = await Promise.race([getWeek(), new Promise<typeof lastSaved>((done) => setTimeout(done, 1500, lastSaved))]);
+  const q = featured(week);
   const top = q && rowsOf(q).filter((r) => r.end && !r.estimated && !r.ended).sort((a, b) => b.by - a.by)[0];
   if (q && top) return { phone: findPhone(top.slug)!, note: <>이번 주 AI {q.answers.length}곳 중 {top.by}곳이 추천한 폰이에요. 질문: <a href={links.question(q.slug)}>{q.text}</a></> };
   return { phone: findPhone(EXAMPLE)!, note: undefined };
@@ -36,7 +37,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ m
     return (
       <>
         <Hero phone={mine} until={until} lead="지금 들고 계신"><NextStep phone={mine} until={until} mine /></Hero>
-        <Suspense fallback={loading}><Featured /><WeekFinding /></Suspense>
+        <Suspense fallback={loading}><EndedFinding /><Featured /><WeekFinding /></Suspense>
         <Basis phone={mine} until={until} />
         <div className="wrap block"><div className="head"><h2>다른 폰도<br />확인해 보세요</h2></div><Picker label="확인할 폰" /></div>
       </>
@@ -61,7 +62,7 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ m
           <Share main path="/" label="부모님께 링크 보내기" text="이 링크를 누르면 지금 쓰는 폰을 언제까지 안전하게 쓸 수 있는지 나와요." />
         </div>
       </Hero>
-      <Suspense fallback={loading}><Featured /><WeekFinding /></Suspense>
+      <Suspense fallback={loading}><EndedFinding /><Featured /><WeekFinding /></Suspense>
       <Basis phone={phone} until={until} />
       {!m && !iphone && <AskModel />}
     </>

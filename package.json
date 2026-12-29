@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "phones": "node scripts/build-phones.mjs",
+    "weeks": "node --env-file=.env scripts/build-weeks.mjs",
     "test": "node --test test/*.test.ts"
   },
   "dependencies": {

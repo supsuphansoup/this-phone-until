@@ -33,7 +33,7 @@ export default async function PhonePage({ params }: Props) {
   if (!phone) notFound();
   const until = untilOf(phone);
   const week = await getWeek();
-  const found = week?.questions.flatMap((q) => q.picks.filter((p) => p.phone === phone.slug).map((p) => ({ q, p }))) ?? [];
+  const found = week.questions.flatMap((q) => q.picks.filter((p) => p.phone === phone.slug).map((p) => ({ q, p })));
   return (
     <>
       <Hero phone={phone} until={until} lead=""><NextStep phone={phone} until={until} mine={false} /></Hero>
@@ -41,15 +41,14 @@ export default async function PhonePage({ params }: Props) {
       <section className="wrap block">
         <div className="head"><h2>이번 주 AI가<br />이 폰을 추천한 질문</h2></div>
         <div>
-        {!week ? <p>GenRank.com의 이번 주 답변을 읽지 못했어요. 잠시 뒤 다시 열어 주세요.</p>
-          : found.length === 0 ? <p>이번 주 폰 추천 질문 {week.questions.length}개에서는 이 폰을 추천한 AI가 없었어요. <Link href="/pick">추천된 폰 보기</Link></p>
+        {found.length === 0 ? <p>이번 주 폰 추천 질문 {week.questions.length}개에서는 이 폰을 추천한 AI가 없었어요. <Link href="/pick">추천된 폰 보기</Link></p>
           : <ul className="questions">{found.map(({ q, p }) => (
               <li key={q.slug}>
                 <a href={`/pick/${q.slug}`}>{q.text}</a>
                 <span className="src">AI {q.answers.length}곳 중 {p.models.length}곳: {p.models.join(', ')}. <a href={links.question(q.slug)}>답변 원문</a>, <a href={links.entity(p.entity)}>GenRank.com의 이 폰</a></span>
               </li>))}
             </ul>}
-        {week && <p className="src">출처: <a href={links.category}>GenRank.com</a>, {weekLabel(week.week)}</p>}
+        <p className="src">출처: <a href={links.category}>GenRank.com</a>, {weekLabel(week.week)}</p>
         </div>
       </section>
       <div className="wrap block"><div className="head"><h2>다른 폰도<br />확인해 보세요</h2></div><Picker label="확인할 폰" /></div>

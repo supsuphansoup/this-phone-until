@@ -10,12 +10,13 @@ export default function NextStep({ phone, until, mine }: { phone: Phone; until: 
   const calendar = until.monthsLeft > 3 && !until.estimated && (
     <p><a className="textlink" href={`/phone/${phone.slug}/calendar`}>끝나기 석 달 전 알림을 캘린더에 담기</a></p>
   );
+  const keep = phone.kr && <p><a className="textlink" href={`/family#${phone.slug}`}>가족 폰에 담기</a></p>;
   if (until.status === 'ended') return (
     <div className="next">
       <p>폰은 그대로 켜지지만 새로 드러난 보안 구멍은 막아 주지 않아요. 모르는 문자의 링크는 열지 말고, 은행 일은 다른 기기로 보는 편이 안전해요.</p>
-      <Link className="btn" href="/pick">갈아탈 폰 비교하기</Link>{result}
+      <Link className="btn" href="/pick">갈아탈 폰 비교하기</Link>{result}{keep}
     </div>
   );
-  if (until.status === 'soon') return <div className="next"><Link className="btn" href="/pick">갈아탈 폰 비교하기</Link>{mine ? invite(false) : result}{calendar}</div>;
-  return <div className="next">{until.status === 'long' && mine && <p>서둘러 바꾸지 않아도 돼요.</p>}{invite(true)}{result}{calendar}</div>;
+  if (until.status === 'soon') return <div className="next"><Link className="btn" href="/pick">갈아탈 폰 비교하기</Link>{mine ? invite(false) : result}{calendar}{keep}</div>;
+  return <div className="next">{until.status === 'long' && mine && <p>서둘러 바꾸지 않아도 돼요.</p>}{invite(true)}{result}{calendar}{keep}</div>;
 }

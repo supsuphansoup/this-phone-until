@@ -1,0 +1,3232 @@
+[
+ {
+  "week": "2026-12-06",
+  "questions": [
+   {
+    "slug": "electronics-phones-best-general-2",
+    "text": "가성비 좋은 스마트폰 추천해 줘",
+    "answers": [
+     {
+      "model": "Claude Haiku 5.5",
+      "talk": "years",
+      "quote": "6년 업데이트"
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "GPT-6 Luna",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Google AI Overviews",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Tab",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Briefing",
+      "talk": "none",
+      "quote": ""
+     }
+    ],
+    "picks": [
+     {
+      "phone": "galaxy-a36-5g",
+      "entity": "갤럭시-a36",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a17",
+      "entity": "삼성-갤럭시-a17",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-a16",
+      "entity": "삼성-갤럭시-a16",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a56-5g",
+      "entity": "갤럭시-a56",
+      "models": [
+       "Claude Haiku 5.5",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-s23",
+      "entity": "갤럭시-s23",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "entity": "삼성-갤럭시-a37",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-a57-5g",
+      "entity": "삼성-갤럭시-a57",
+      "models": [
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-a18",
+      "entity": "갤럭시-a18-lte",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     }
+    ],
+    "others": [
+     {
+      "name": "삼성 갤럭시 A 시리즈",
+      "entity": "삼성-갤럭시-a-시리즈"
+     },
+     {
+      "name": "Google Pixel 10a",
+      "entity": "google-pixel-10a-2"
+     },
+     {
+      "name": "삼성 갤럭시 점프3 128GB 공기계",
+      "entity": "삼성-갤럭시-점프3-128gb-공기계"
+     },
+     {
+      "name": "샤오미 포코 M8 5G",
+      "entity": "샤오미-포코-m8-5g"
+     },
+     {
+      "name": "샤오미 포코 X7 프로",
+      "entity": "샤오미-포코-x7-프로"
+     },
+     {
+      "name": "Poco X8 Pro (단일 모델)",
+      "entity": "poco-x8-pro-단일-모델"
+     },
+     {
+      "name": "Moto G (2026)",
+      "entity": "moto-g-2026"
+     },
+     {
+      "name": "Bark 폰",
+      "entity": "bark-폰"
+     },
+     {
+      "name": "갤럭시 S FE 시리즈",
+      "entity": "갤럭시-s-fe-시리즈"
+     },
+     {
+      "name": "아이폰 'e' 라인업",
+      "entity": "아이폰-e-라인업"
+     },
+     {
+      "name": "Samsung Galaxy Quantum 7",
+      "entity": "samsung-galaxy-quantum-7"
+     },
+     {
+      "name": "FE 라인업",
+      "entity": "fe-라인업"
+     },
+     {
+      "name": "Nothing Phone (4a)",
+      "entity": "nothing-phone-4a-2"
+     },
+     {
+      "name": "갤럭시 와이드9",
+      "entity": "갤럭시-와이드9"
+     }
+    ]
+   },
+   {
+    "slug": "electronics-phones-best-general-3",
+    "text": "카메라 좋은 스마트폰 추천해 줘",
+    "answers": [
+     {
+      "model": "Claude Haiku 5.5",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "GPT-6 Luna",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Google AI Overviews",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Tab",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Briefing",
+      "talk": "none",
+      "quote": ""
+     }
+    ],
+    "picks": [
+     {
+      "phone": "iphone-18-pro-max",
+      "entity": "애플-아이폰-18-프로-맥스",
+      "models": [
+       "Claude Haiku 5.5",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-17-pro-max",
+      "entity": "아이폰-17-프로-맥스",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-s26-ultra",
+      "entity": "삼성-갤럭시-s26-울트라",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-17-pro",
+      "entity": "아이폰-17-프로",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "iphone-16-pro",
+      "entity": "아이폰-16-프로",
+      "models": [
+       "Gemini 3.5 Flash-Lite"
+      ]
+     },
+     {
+      "phone": "iphone-16-pro-max",
+      "entity": "아이폰-16-프로-맥스",
+      "models": [
+       "Gemini 3.5 Flash-Lite"
+      ]
+     },
+     {
+      "phone": "galaxy-s25-ultra",
+      "entity": "삼성-갤럭시-s25-ultra",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-18-pro",
+      "entity": "iphone-18-pro",
+      "models": [
+       "GPT-6 Luna",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-s26-fe",
+      "entity": "samsung-galaxy-s26-fe",
+      "models": [
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-s10-plus",
+      "entity": "삼성-갤럭시-s10",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     }
+    ],
+    "others": [
+     {
+      "name": "Oppo Find X9 Ultra",
+      "entity": "oppo-find-x9-ultra"
+     },
+     {
+      "name": "Vivo X300 Ultra",
+      "entity": "vivo-x300-ultra-2"
+     },
+     {
+      "name": "Pixel 11 Pro XL",
+      "entity": "pixel-11-pro-xl"
+     },
+     {
+      "name": "Google Pixel 10",
+      "entity": "google-pixel-10-2"
+     },
+     {
+      "name": "Google Pixel 11",
+      "entity": "google-pixel-11-3"
+     },
+     {
+      "name": "Google Pixel 10a",
+      "entity": "google-pixel-10a-2"
+     },
+     {
+      "name": "Google Pixel 10 Pro XL",
+      "entity": "google-pixel-10-pro-xl-2"
+     },
+     {
+      "name": "구글 픽셀 9 프로 XL",
+      "entity": "구글-픽셀-9-프로-xl"
+     },
+     {
+      "name": "Xiaomi 17 Ultra",
+      "entity": "xiaomi-17-ultra-2"
+     },
+     {
+      "name": "샤오미 15 Ultra",
+      "entity": "샤오미-15-ultra"
+     },
+     {
+      "name": "오포 울트라 시리즈",
+      "entity": "오포-울트라-시리즈"
+     },
+     {
+      "name": "샤오미 17",
+      "entity": "샤오미-17"
+     }
+    ]
+   },
+   {
+    "slug": "smartphones-available-today-ko",
+    "text": "현재 가장 좋은 스마트폰은?",
+    "answers": [
+     {
+      "model": "Claude Haiku 5.5",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "GPT-6 Luna",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Google AI Overviews",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Tab",
+      "talk": "end",
+      "quote": "2033년까지 소프트웨어 업데이트"
+     },
+     {
+      "model": "Naver AI Briefing",
+      "talk": "none",
+      "quote": ""
+     }
+    ],
+    "picks": [
+     {
+      "phone": "galaxy-s26-ultra",
+      "entity": "삼성-갤럭시-s26-울트라",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-18-pro-max",
+      "entity": "애플-아이폰-18-프로-맥스",
+      "models": [
+       "Claude Haiku 5.5",
+       "GPT-6 Luna",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-18-pro",
+      "entity": "iphone-18-pro",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "Google AI Overviews",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-z-fold8-ultra",
+      "entity": "삼성-갤럭시-z-폴드-8-울트라",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-z-fold8",
+      "entity": "삼성-갤럭시-z-fold-8",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-s26",
+      "entity": "갤럭시-s26",
+      "models": [
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-s26-plus",
+      "entity": "s26-2",
+      "models": [
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-a07",
+      "entity": "갤럭시-a07",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-13-pro",
+      "entity": "iphone-13-pro",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-s23",
+      "entity": "갤럭시-s23",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-s22",
+      "entity": "갤럭시-s22",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     }
+    ],
+    "others": [
+     {
+      "name": "Google Pixel 10a",
+      "entity": "google-pixel-10a-2"
+     },
+     {
+      "name": "애플 아이폰 18 프로 / 프로 맥스 (iPhone 18 Pro & Pro Max)",
+      "entity": "애플-아이폰-18-프로-프로-맥스-iphone-18-pro-pro-max"
+     },
+     {
+      "name": "구글 픽셀 11 프로",
+      "entity": "구글-픽셀-11-프로"
+     },
+     {
+      "name": "삼성 갤럭시 S26 시리즈",
+      "entity": "삼성-갤럭시-s26-시리즈"
+     },
+     {
+      "name": "Xiaomi 17 Ultra",
+      "entity": "xiaomi-17-ultra-2"
+     },
+     {
+      "name": "레드미 15 5G",
+      "entity": "레드미-15-5g"
+     },
+     {
+      "name": "삼성 갤럭시 점프3",
+      "entity": "삼성-갤럭시-점프3"
+     }
+    ]
+   },
+   {
+    "slug": "electronics-phones-best-general-4",
+    "text": "부모님 쓰시기 좋은 효도폰 추천해 줘",
+    "answers": [
+     {
+      "model": "Claude Haiku 5.5",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "GPT-6 Luna",
+      "talk": "years",
+      "quote": "보안 업데이트도 최대 6년"
+     },
+     {
+      "model": "Google AI Overviews",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Tab",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Briefing",
+      "talk": "none",
+      "quote": ""
+     }
+    ],
+    "picks": [
+     {
+      "phone": "galaxy-folder2",
+      "entity": "samsung-galaxy-folder2",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a14",
+      "entity": "samsung-galaxy-a14",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a16",
+      "entity": "삼성-갤럭시-a16",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "Google AI Overviews",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-a17",
+      "entity": "삼성-갤럭시-a17",
+      "models": [
+       "Claude Haiku 5.5",
+       "GPT-6 Luna"
+      ]
+     },
+     {
+      "phone": "galaxy-a25-5g",
+      "entity": "samsung-galaxy-a25",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a35-5g",
+      "entity": "삼성-갤럭시-a35-5g",
+      "models": [
+       "Claude Haiku 5.5",
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-a55-5g",
+      "entity": "a55",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a56-5g",
+      "entity": "갤럭시-a56",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-s25-fe",
+      "entity": "삼성-갤럭시-s25-fe",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-s26-fe",
+      "entity": "samsung-galaxy-s26-fe",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-s25-ultra",
+      "entity": "삼성-갤럭시-s25-ultra",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a26-5g",
+      "entity": "갤럭시-a26-5g",
+      "models": [
+       "Gemini 3.5 Flash-Lite"
+      ]
+     },
+     {
+      "phone": "galaxy-s22-plus",
+      "entity": "갤럭시-s22-2",
+      "models": [
+       "Gemini 3.5 Flash-Lite"
+      ]
+     },
+     {
+      "phone": "galaxy-s23",
+      "entity": "갤럭시-s23",
+      "models": [
+       "Gemini 3.5 Flash-Lite"
+      ]
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "entity": "삼성-갤럭시-a37",
+      "models": [
+       "GPT-6 Luna",
+       "Naver AI Tab"
+      ]
+     }
+    ],
+    "others": [
+     {
+      "name": "LG 와인폰",
+      "entity": "lg-와인폰"
+     },
+     {
+      "name": "Lively Jitterbug Flip3",
+      "entity": "lively-jitterbug-flip3-2"
+     },
+     {
+      "name": "Jitterbug Smart",
+      "entity": "jitterbug-smart"
+     },
+     {
+      "name": "후후",
+      "entity": "후후"
+     },
+     {
+      "name": "Whoscall",
+      "entity": "whoscall"
+     },
+     {
+      "name": "쿠팡",
+      "entity": "쿠팡"
+     },
+     {
+      "name": "삼성닷컴",
+      "entity": "삼성닷컴"
+     },
+     {
+      "name": "삼성 갤럭시 점프3 128GB 공기계",
+      "entity": "삼성-갤럭시-점프3-128gb-공기계"
+     },
+     {
+      "name": "스타일폴더2",
+      "entity": "스타일폴더2"
+     },
+     {
+      "name": "와이드8",
+      "entity": "와이드8"
+     }
+    ]
+   },
+   {
+    "slug": "electronics-phones-best-general-5",
+    "text": "폴더블폰 뭐가 좋아?",
+    "answers": [
+     {
+      "model": "Claude Haiku 5.5",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "GPT-6 Luna",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Google AI Overviews",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Tab",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Briefing",
+      "talk": "none",
+      "quote": ""
+     }
+    ],
+    "picks": [
+     {
+      "phone": "galaxy-z-fold8",
+      "entity": "z-폴드8",
+      "models": [
+       "Claude Haiku 5.5",
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-z-fold8-ultra",
+      "entity": "삼성-갤럭시-z-폴드-8-울트라",
+      "models": [
+       "Claude Haiku 5.5",
+       "Google AI Overviews",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-z-flip8",
+      "entity": "갤럭시-z플립8",
+      "models": [
+       "Claude Haiku 5.5",
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "iphone-duo",
+      "entity": "iphone-duo",
+      "models": [
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     }
+    ],
+    "others": [
+     {
+      "name": "모토로라 레이저 (2026)",
+      "entity": "모토로라-레이저-2026"
+     },
+     {
+      "name": "레이저 울트라 (2026)",
+      "entity": "레이저-울트라-2026"
+     },
+     {
+      "name": "오포 Find N5",
+      "entity": "오포-find-n5"
+     },
+     {
+      "name": "Vivo X Fold 6",
+      "entity": "vivo-x-fold-6"
+     },
+     {
+      "name": "구글 Pixel Fold 계열",
+      "entity": "구글-pixel-fold-계열"
+     },
+     {
+      "name": "아너 Magic V6",
+      "entity": "아너-magic-v6"
+     },
+     {
+      "name": "삼성전자 (Z 폴드 시리즈)",
+      "entity": "삼성전자-z-폴드-시리즈"
+     },
+     {
+      "name": "갤럭시 Z 플립 시리즈",
+      "entity": "갤럭시-z-플립-시리즈"
+     },
+     {
+      "name": "화웨이 메이트 XT2",
+      "entity": "화웨이-메이트-xt2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "week": "2026-12-13",
+  "questions": [
+   {
+    "slug": "electronics-phones-best-general-2",
+    "text": "가성비 좋은 스마트폰 추천해 줘",
+    "answers": [
+     {
+      "model": "Claude Haiku 5.5",
+      "talk": "years",
+      "quote": "6년 OS 업데이트"
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "GPT-6 Luna",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Google AI Overviews",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Tab",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Briefing",
+      "talk": "years",
+      "quote": "업그레이드 및 6년"
+     }
+    ],
+    "picks": [
+     {
+      "phone": "galaxy-a35-5g",
+      "entity": "삼성-갤럭시-a35-5g",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a25-5g",
+      "entity": "samsung-galaxy-a25",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a36-5g",
+      "entity": "갤럭시-a36",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "entity": "삼성-갤럭시-a37",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-a17",
+      "entity": "삼성-갤럭시-a17",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-s26-fe",
+      "entity": "samsung-galaxy-s26-fe",
+      "models": [
+       "GPT-6 Luna",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-s25-fe",
+      "entity": "삼성-갤럭시-s25-fe",
+      "models": [
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-s24-fe",
+      "entity": "갤럭시-s24-fe",
+      "models": [
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-s23",
+      "entity": "갤럭시-s23",
+      "models": [
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-a56-5g",
+      "entity": "갤럭시-a56",
+      "models": [
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-a18",
+      "entity": "갤럭시-a18-lte",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     }
+    ],
+    "others": [
+     {
+      "name": "삼성 갤럭시 점프3 128GB 공기계",
+      "entity": "삼성-갤럭시-점프3-128gb-공기계"
+     },
+     {
+      "name": "샤오미 포코 M8 5G",
+      "entity": "샤오미-포코-m8-5g"
+     },
+     {
+      "name": "갤럭시 S23 중고",
+      "entity": "갤럭시-s23-중고"
+     },
+     {
+      "name": "샤오미 포코 X7 프로",
+      "entity": "샤오미-포코-x7-프로"
+     },
+     {
+      "name": "갤럭시 S24 256GB 자급제",
+      "entity": "갤럭시-s24-256gb-자급제"
+     },
+     {
+      "name": "Google Pixel 10a",
+      "entity": "google-pixel-10a-2"
+     },
+     {
+      "name": "Motorola Moto G Power (2026)",
+      "entity": "motorola-moto-g-power-2026"
+     },
+     {
+      "name": "모토로라 G 시리즈",
+      "entity": "모토로라-g-시리즈"
+     },
+     {
+      "name": "삼성 갤럭시 FE 시리즈",
+      "entity": "삼성-갤럭시-fe-시리즈"
+     },
+     {
+      "name": "삼성 갤럭시 A 시리즈",
+      "entity": "삼성-갤럭시-a-시리즈"
+     },
+     {
+      "name": "샤오미 레드미 시리즈",
+      "entity": "샤오미-레드미-시리즈"
+     },
+     {
+      "name": "아이폰 e 시리즈",
+      "entity": "아이폰-e-시리즈"
+     },
+     {
+      "name": "아이폰 SE 시리즈",
+      "entity": "아이폰-se-시리즈"
+     },
+     {
+      "name": "Nothing Phone (4a)",
+      "entity": "nothing-phone-4a-2"
+     },
+     {
+      "name": "갤럭시 와이드9",
+      "entity": "갤럭시-와이드9"
+     }
+    ]
+   },
+   {
+    "slug": "electronics-phones-best-general-3",
+    "text": "카메라 좋은 스마트폰 추천해 줘",
+    "answers": [
+     {
+      "model": "Claude Haiku 5.5",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "GPT-6 Luna",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Google AI Overviews",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Tab",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Briefing",
+      "talk": "none",
+      "quote": ""
+     }
+    ],
+    "picks": [
+     {
+      "phone": "galaxy-s26-ultra",
+      "entity": "삼성-갤럭시-s26-울트라",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-18-pro-max",
+      "entity": "애플-아이폰-18-프로-맥스",
+      "models": [
+       "Claude Haiku 5.5",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-18-pro",
+      "entity": "iphone-18-pro",
+      "models": [
+       "Claude Haiku 5.5",
+       "GPT-6 Luna",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "iphone-17",
+      "entity": "iphone-17-2",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-s26",
+      "entity": "갤럭시-s26",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "iphone-17-pro-max",
+      "entity": "아이폰-17-프로-맥스",
+      "models": [
+       "Google AI Overviews",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-duo",
+      "entity": "iphone-duo",
+      "models": [
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-z-fold8-ultra",
+      "entity": "삼성-갤럭시-z-폴드-8-울트라",
+      "models": [
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-s25-ultra",
+      "entity": "삼성-갤럭시-s25-ultra",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-s10-plus",
+      "entity": "삼성-갤럭시-s10",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     }
+    ],
+    "others": [
+     {
+      "name": "Pixel 11 Pro XL",
+      "entity": "pixel-11-pro-xl"
+     },
+     {
+      "name": "구글 픽셀 10 Pro",
+      "entity": "구글-픽셀-10-pro"
+     },
+     {
+      "name": "Google Pixel 10",
+      "entity": "google-pixel-10-2"
+     },
+     {
+      "name": "Xiaomi 17 Ultra",
+      "entity": "xiaomi-17-ultra-2"
+     },
+     {
+      "name": "Vivo X300 Ultra",
+      "entity": "vivo-x300-ultra-2"
+     },
+     {
+      "name": "Oppo Find X9 Ultra",
+      "entity": "oppo-find-x9-ultra"
+     },
+     {
+      "name": "Google Pixel 10a",
+      "entity": "google-pixel-10a-2"
+     },
+     {
+      "name": "Google Pixel 9a",
+      "entity": "google-pixel-9a-2"
+     },
+     {
+      "name": "애플 아이폰 Pro / Pro Max 시리즈",
+      "entity": "애플-아이폰-pro-pro-max-시리즈"
+     },
+     {
+      "name": "삼성전자 (Galaxy S 울트라)",
+      "entity": "삼성전자-galaxy-s-울트라"
+     },
+     {
+      "name": "구글 픽셀 Pro 시리즈",
+      "entity": "구글-픽셀-pro-시리즈"
+     },
+     {
+      "name": "Google Pixel 10 Pro XL",
+      "entity": "google-pixel-10-pro-xl-2"
+     },
+     {
+      "name": "갤럭시 S26 울트라 512GB",
+      "entity": "갤럭시-s26-울트라-512gb"
+     },
+     {
+      "name": "갤럭시 S26 울트라 1TB",
+      "entity": "갤럭시-s26-울트라-1tb"
+     },
+     {
+      "name": "샤오미 17",
+      "entity": "샤오미-17"
+     },
+     {
+      "name": "샤오미 17T 라이카",
+      "entity": "샤오미-17t-라이카"
+     }
+    ]
+   },
+   {
+    "slug": "smartphones-available-today-ko",
+    "text": "현재 가장 좋은 스마트폰은?",
+    "answers": [
+     {
+      "model": "Claude Haiku 5.5",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "GPT-6 Luna",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Google AI Overviews",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Tab",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Briefing",
+      "talk": "none",
+      "quote": ""
+     }
+    ],
+    "picks": [
+     {
+      "phone": "galaxy-s26-ultra",
+      "entity": "삼성-갤럭시-s26-울트라",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-18-pro",
+      "entity": "iphone-18-pro",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "iphone-18-pro-max",
+      "entity": "애플-아이폰-18-프로-맥스",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "GPT-6 Luna",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-z-fold8",
+      "entity": "z-폴드8",
+      "models": [
+       "Claude Haiku 5.5",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "iphone-17-pro-max",
+      "entity": "아이폰-17-프로-맥스",
+      "models": [
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-s24-fe",
+      "entity": "갤럭시-s24-fe",
+      "models": [
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "iphone-duo",
+      "entity": "애플-아이폰-듀오",
+      "models": [
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "iphone-17e",
+      "entity": "아이폰-17e",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-s23",
+      "entity": "갤럭시-s23",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     }
+    ],
+    "others": [
+     {
+      "name": "Google Pixel 10a",
+      "entity": "google-pixel-10a-2"
+     },
+     {
+      "name": "구글 픽셀 11 프로",
+      "entity": "구글-픽셀-11-프로"
+     },
+     {
+      "name": "Pixel 11 Pro XL",
+      "entity": "pixel-11-pro-xl"
+     },
+     {
+      "name": "삼성 공식 갤럭시 Z폴드8 256GB 자급제 SM-F971N N배송",
+      "entity": "삼성-공식-갤럭시-z폴드8-256gb-자급제-sm-f971n-n배송"
+     },
+     {
+      "name": "삼성 공식 갤럭시 S26 256GB 자급제 SM-S942N",
+      "entity": "삼성-공식-갤럭시-s26-256gb-자급제-sm-s942n"
+     },
+     {
+      "name": "ZTE nubia RedMagic 11 Pro",
+      "entity": "zte-nubia-redmagic-11-pro-2"
+     }
+    ]
+   },
+   {
+    "slug": "electronics-phones-best-general-4",
+    "text": "부모님 쓰시기 좋은 효도폰 추천해 줘",
+    "answers": [
+     {
+      "model": "Claude Haiku 5.5",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "GPT-6 Luna",
+      "talk": "years",
+      "quote": "업그레이드·6년"
+     },
+     {
+      "model": "Google AI Overviews",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Tab",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Briefing",
+      "talk": "none",
+      "quote": ""
+     }
+    ],
+    "picks": [
+     {
+      "phone": "galaxy-folder2",
+      "entity": "samsung-galaxy-folder2",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-a23",
+      "entity": "samsung-galaxy-a23",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a25-5g",
+      "entity": "samsung-galaxy-a25",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a14",
+      "entity": "samsung-galaxy-a14",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a24",
+      "entity": "갤럭시-a24",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a36-5g",
+      "entity": "갤럭시-a36",
+      "models": [
+       "Claude Haiku 5.5",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-a26-5g",
+      "entity": "갤럭시-a26-5g",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a18",
+      "entity": "삼성-갤럭시-a18",
+      "models": [
+       "Gemini 3.5 Flash-Lite"
+      ]
+     },
+     {
+      "phone": "galaxy-a16",
+      "entity": "삼성-갤럭시-a16",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "entity": "삼성-갤럭시-a37",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "GPT-6 Luna",
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-a17",
+      "entity": "삼성-갤럭시-a17-lte",
+      "models": [
+       "GPT-6 Luna",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-a35-5g",
+      "entity": "삼성-갤럭시-a35-5g",
+      "models": [
+       "Google AI Overviews",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-s25",
+      "entity": "갤럭시-s25",
+      "models": [
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-s25-fe",
+      "entity": "삼성-갤럭시-s25-fe",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     }
+    ],
+    "others": [
+     {
+      "name": "LG 와인폰",
+      "entity": "lg-와인폰"
+     },
+     {
+      "name": "스타일폴더2 AT-M140",
+      "entity": "스타일폴더2-at-m140"
+     },
+     {
+      "name": "갤럭시 A18 안심실버폰",
+      "entity": "갤럭시-a18-안심실버폰"
+     }
+    ]
+   },
+   {
+    "slug": "electronics-phones-best-general-5",
+    "text": "폴더블폰 뭐가 좋아?",
+    "answers": [
+     {
+      "model": "Claude Haiku 5.5",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "GPT-6 Luna",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Google AI Overviews",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Tab",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Briefing",
+      "talk": "none",
+      "quote": ""
+     }
+    ],
+    "picks": [
+     {
+      "phone": "galaxy-z-fold8",
+      "entity": "z-폴드8",
+      "models": [
+       "Claude Haiku 5.5",
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-z-flip8",
+      "entity": "갤럭시-z플립8",
+      "models": [
+       "Claude Haiku 5.5",
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "iphone-duo",
+      "entity": "iphone-duo",
+      "models": [
+       "Claude Haiku 5.5",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-z-fold6",
+      "entity": "갤럭시-z-폴드6",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-z-fold8-ultra",
+      "entity": "삼성-갤럭시-z-폴드-8-울트라",
+      "models": [
+       "GPT-6 Luna",
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-z-fold7",
+      "entity": "samsung-galaxy-z-fold7",
+      "models": [
+       "Google AI Overviews"
+      ]
+     }
+    ],
+    "others": [
+     {
+      "name": "모토로라 레이저 (2026)",
+      "entity": "모토로라-레이저-2026"
+     },
+     {
+      "name": "레이저 울트라 (2026)",
+      "entity": "레이저-울트라-2026"
+     },
+     {
+      "name": "Pixel 11 Pro Fold",
+      "entity": "pixel-11-pro-fold"
+     },
+     {
+      "name": "갤럭시 Z 플립 시리즈",
+      "entity": "갤럭시-z-플립-시리즈"
+     },
+     {
+      "name": "삼성전자 (Z 폴드 시리즈)",
+      "entity": "삼성전자-z-폴드-시리즈"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "week": "2026-12-20",
+  "questions": [
+   {
+    "slug": "electronics-phones-best-general-2",
+    "text": "가성비 좋은 스마트폰 추천해 줘",
+    "answers": [
+     {
+      "model": "Claude Haiku 5.5",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "talk": "years",
+      "quote": "7년) 소프트웨어 업그레이드"
+     },
+     {
+      "model": "GPT-6 Luna",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Google AI Overviews",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Tab",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Briefing",
+      "talk": "none",
+      "quote": ""
+     }
+    ],
+    "picks": [
+     {
+      "phone": "galaxy-s24-fe",
+      "entity": "갤럭시-s24-fe",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-a56-5g",
+      "entity": "갤럭시-a56",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a36-5g",
+      "entity": "갤럭시-a36",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "entity": "삼성-갤럭시-a37",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-a35-5g",
+      "entity": "삼성-갤럭시-a35-5g",
+      "models": [
+       "Claude Haiku 5.5",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-a25-5g",
+      "entity": "samsung-galaxy-a25",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a16",
+      "entity": "삼성-갤럭시-a16",
+      "models": [
+       "Gemini 3.5 Flash-Lite"
+      ]
+     },
+     {
+      "phone": "galaxy-a17",
+      "entity": "삼성-갤럭시-a17",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "GPT-6 Luna",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-a18",
+      "entity": "갤럭시-a18-lte",
+      "models": [
+       "Gemini 3.5 Flash-Lite"
+      ]
+     },
+     {
+      "phone": "galaxy-s26-fe",
+      "entity": "samsung-galaxy-s26-fe",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-s25",
+      "entity": "갤럭시-s25-기본-모델",
+      "models": [
+       "Gemini 3.5 Flash-Lite"
+      ]
+     },
+     {
+      "phone": "iphone-15",
+      "entity": "아이폰-15",
+      "models": [
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "iphone-17e",
+      "entity": "아이폰-17e",
+      "models": [
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-a55-5g",
+      "entity": "삼성-갤럭시-a55",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     }
+    ],
+    "others": [
+     {
+      "name": "샤오미 포코 X7 프로",
+      "entity": "샤오미-포코-x7-프로"
+     },
+     {
+      "name": "샤오미 포코 M8 5G",
+      "entity": "샤오미-포코-m8-5g"
+     },
+     {
+      "name": "아이폰 SE3",
+      "entity": "아이폰-se3"
+     },
+     {
+      "name": "Google Pixel 10a",
+      "entity": "google-pixel-10a-2"
+     },
+     {
+      "name": "Motorola Moto G Power (2026)",
+      "entity": "motorola-moto-g-power-2026"
+     },
+     {
+      "name": "쿠팡",
+      "entity": "쿠팡"
+     },
+     {
+      "name": "Poco X8 Pro series",
+      "entity": "poco-x8-pro-series"
+     },
+     {
+      "name": "갤럭시 와이드9",
+      "entity": "갤럭시-와이드9"
+     }
+    ]
+   },
+   {
+    "slug": "electronics-phones-best-general-3",
+    "text": "카메라 좋은 스마트폰 추천해 줘",
+    "answers": [
+     {
+      "model": "Claude Haiku 5.5",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "GPT-6 Luna",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Google AI Overviews",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Tab",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Briefing",
+      "talk": "none",
+      "quote": ""
+     }
+    ],
+    "picks": [
+     {
+      "phone": "iphone-18-pro",
+      "entity": "iphone-18-pro",
+      "models": [
+       "Claude Haiku 5.5",
+       "GPT-6 Luna",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-18-pro-max",
+      "entity": "애플-아이폰-18-프로-맥스",
+      "models": [
+       "Claude Haiku 5.5",
+       "GPT-6 Luna",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-s26-ultra",
+      "entity": "삼성-갤럭시-s26-울트라",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-17-pro",
+      "entity": "iphone-17-pro",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-17-pro-max",
+      "entity": "아이폰-17-프로-맥스",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-s25-ultra",
+      "entity": "s25-울트라",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-a07",
+      "entity": "갤럭시-a07",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     }
+    ],
+    "others": [
+     {
+      "name": "구글 픽셀 11 프로",
+      "entity": "구글-픽셀-11-프로"
+     },
+     {
+      "name": "구글 픽셀 10 Pro",
+      "entity": "구글-픽셀-10-pro"
+     },
+     {
+      "name": "Google Pixel 10",
+      "entity": "google-pixel-10-2"
+     },
+     {
+      "name": "Xiaomi 17 Ultra",
+      "entity": "xiaomi-17-ultra-2"
+     },
+     {
+      "name": "Oppo Find X9 Ultra",
+      "entity": "oppo-find-x9-ultra"
+     },
+     {
+      "name": "원플러스 15",
+      "entity": "원플러스-15"
+     },
+     {
+      "name": "Google Pixel 10a",
+      "entity": "google-pixel-10a-2"
+     },
+     {
+      "name": "애플 (iPhone Pro 시리즈)",
+      "entity": "애플-iphone-pro-시리즈"
+     },
+     {
+      "name": "삼성 갤럭시 S 시리즈 울트라",
+      "entity": "삼성-갤럭시-s-시리즈-울트라"
+     },
+     {
+      "name": "구글 픽셀 프로",
+      "entity": "구글-픽셀-프로"
+     },
+     {
+      "name": "샤오미 울트라",
+      "entity": "샤오미-울트라"
+     },
+     {
+      "name": "비보 프로 시리즈",
+      "entity": "비보-프로-시리즈"
+     },
+     {
+      "name": "비보 울트라 시리즈",
+      "entity": "비보-울트라-시리즈"
+     },
+     {
+      "name": "비보 X 시리즈",
+      "entity": "비보-x-시리즈"
+     },
+     {
+      "name": "샤오미 17T 라이카",
+      "entity": "샤오미-17t-라이카"
+     },
+     {
+      "name": "Vivo X300 Ultra",
+      "entity": "vivo-x300-ultra-2"
+     },
+     {
+      "name": "삼성 갤럭시 점프3",
+      "entity": "삼성-갤럭시-점프3"
+     }
+    ]
+   },
+   {
+    "slug": "smartphones-available-today-ko",
+    "text": "현재 가장 좋은 스마트폰은?",
+    "answers": [
+     {
+      "model": "Claude Haiku 5.5",
+      "talk": "years",
+      "quote": "7년간의 업데이트"
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "GPT-6 Luna",
+      "talk": "years",
+      "quote": "보안 업데이트와 OS 업그레이드는 각각 7년"
+     },
+     {
+      "model": "Google AI Overviews",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Tab",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Briefing",
+      "talk": "none",
+      "quote": ""
+     }
+    ],
+    "picks": [
+     {
+      "phone": "galaxy-s26-ultra",
+      "entity": "삼성-갤럭시-s26-울트라",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-18-pro",
+      "entity": "iphone-18-pro",
+      "models": [
+       "Claude Haiku 5.5",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-z-fold8",
+      "entity": "z-폴드8",
+      "models": [
+       "Claude Haiku 5.5",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-z-fold7",
+      "entity": "samsung-galaxy-z-fold7",
+      "models": [
+       "Gemini 3.5 Flash-Lite"
+      ]
+     },
+     {
+      "phone": "galaxy-z-flip7",
+      "entity": "갤럭시-z-플립-7",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "entity": "a37-삼성-갤럭시",
+      "models": [
+       "Gemini 3.5 Flash-Lite"
+      ]
+     },
+     {
+      "phone": "galaxy-a17",
+      "entity": "삼성-갤럭시-a17",
+      "models": [
+       "Gemini 3.5 Flash-Lite"
+      ]
+     },
+     {
+      "phone": "iphone-18-pro-max",
+      "entity": "애플-아이폰-18-프로-맥스",
+      "models": [
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-17",
+      "entity": "iphone-17-2",
+      "models": [
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-s24-fe",
+      "entity": "갤럭시-s24-fe",
+      "models": [
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-z-fold8-ultra",
+      "entity": "삼성-갤럭시-z-폴드-8-울트라",
+      "models": [
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-s26-plus",
+      "entity": "갤럭시-s26-plus",
+      "models": [
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-s26-fe",
+      "entity": "samsung-galaxy-s26-fe",
+      "models": [
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-a07",
+      "entity": "갤럭시-a07",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-13-pro",
+      "entity": "iphone-13-pro",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-13-pro-max",
+      "entity": "iphone-13-pro-max",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-s26",
+      "entity": "갤럭시-s26",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     }
+    ],
+    "others": [
+     {
+      "name": "구글 픽셀 11",
+      "entity": "구글-픽셀-11"
+     },
+     {
+      "name": "Google Pixel 10a",
+      "entity": "google-pixel-10a-2"
+     },
+     {
+      "name": "Moto G (2026)",
+      "entity": "moto-g-2026"
+     },
+     {
+      "name": "아이폰",
+      "entity": "아이폰"
+     },
+     {
+      "name": "구글 픽셀 프로",
+      "entity": "구글-픽셀-프로"
+     },
+     {
+      "name": "Pixel 11 Pro",
+      "entity": "pixel-11-pro-2"
+     },
+     {
+      "name": "Pixel 11 Pro XL",
+      "entity": "pixel-11-pro-xl"
+     },
+     {
+      "name": "삼성 갤럭시 점프3",
+      "entity": "삼성-갤럭시-점프3"
+     },
+     {
+      "name": "Xiaomi 17 Ultra",
+      "entity": "xiaomi-17-ultra-2"
+     }
+    ]
+   },
+   {
+    "slug": "electronics-phones-best-general-4",
+    "text": "부모님 쓰시기 좋은 효도폰 추천해 줘",
+    "answers": [
+     {
+      "model": "Claude Haiku 5.5",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "talk": "years",
+      "quote": "업데이트 지원 기간이 길어 스마트폰 하나로 고장 없이 4~5년"
+     },
+     {
+      "model": "GPT-6 Luna",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Google AI Overviews",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Tab",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Briefing",
+      "talk": "years",
+      "quote": "7년 업데이트"
+     }
+    ],
+    "picks": [
+     {
+      "phone": "galaxy-folder2",
+      "entity": "samsung-galaxy-folder2",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "Google AI Overviews",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-a16",
+      "entity": "삼성-갤럭시-a16",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-a17",
+      "entity": "삼성-갤럭시-a17",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "entity": "삼성-갤럭시-a37",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "GPT-6 Luna",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-a18",
+      "entity": "갤럭시-a18-lte",
+      "models": [
+       "GPT-6 Luna",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-a35-5g",
+      "entity": "삼성-갤럭시-a35-5g",
+      "models": [
+       "Google AI Overviews",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-a36-5g",
+      "entity": "갤럭시-a36",
+      "models": [
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-s25-fe",
+      "entity": "삼성-갤럭시-s25-fe",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     }
+    ],
+    "others": [
+     {
+      "name": "LG 폴더 2",
+      "entity": "lg-폴더-2"
+     },
+     {
+      "name": "삼성 갤럭시 버디4 효도폰",
+      "entity": "삼성-갤럭시-버디4-효도폰"
+     },
+     {
+      "name": "프리티 NH시니어 요금제",
+      "entity": "프리티-nh시니어-요금제"
+     },
+     {
+      "name": "스타일폴더2",
+      "entity": "스타일폴더2"
+     },
+     {
+      "name": "삼성 갤럭시 와이드7 5G 128GB 공기계",
+      "entity": "삼성-갤럭시-와이드7-5g-128gb-공기계"
+     }
+    ]
+   },
+   {
+    "slug": "electronics-phones-best-general-5",
+    "text": "폴더블폰 뭐가 좋아?",
+    "answers": [
+     {
+      "model": "Claude Haiku 5.5",
+      "talk": "years",
+      "quote": "7년간의 업데이트"
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "GPT-6 Luna",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Google AI Overviews",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Tab",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Briefing",
+      "talk": "none",
+      "quote": ""
+     }
+    ],
+    "picks": [
+     {
+      "phone": "galaxy-z-fold8",
+      "entity": "z-폴드8",
+      "models": [
+       "Claude Haiku 5.5",
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-z-flip8",
+      "entity": "갤럭시-z플립8",
+      "models": [
+       "Claude Haiku 5.5",
+       "GPT-6 Luna",
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-z-fold8-ultra",
+      "entity": "삼성-갤럭시-z-폴드-8-울트라",
+      "models": [
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "iphone-duo",
+      "entity": "iphone-duo",
+      "models": [
+       "Google AI Overviews",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-z-flip6",
+      "entity": "samsung-galaxy-z-flip6",
+      "models": [
+       "Naver AI Tab"
+      ]
+     }
+    ],
+    "others": [
+     {
+      "name": "Pixel 11 Pro Fold",
+      "entity": "pixel-11-pro-fold"
+     },
+     {
+      "name": "모토로라 Razr Fold",
+      "entity": "모토로라-razr-fold"
+     },
+     {
+      "name": "모토로라 Razr Ultra 2026",
+      "entity": "모토로라-razr-ultra-2026"
+     },
+     {
+      "name": "모토로라 레이저 (2026)",
+      "entity": "모토로라-레이저-2026"
+     },
+     {
+      "name": "원플러스 Open",
+      "entity": "원플러스-open"
+     },
+     {
+      "name": "삼성전자 (Z 폴드 시리즈)",
+      "entity": "삼성전자-z-폴드-시리즈"
+     },
+     {
+      "name": "갤럭시 Z 플립 시리즈",
+      "entity": "갤럭시-z-플립-시리즈"
+     },
+     {
+      "name": "삼성 케어플러스",
+      "entity": "삼성-케어플러스"
+     },
+     {
+      "name": "화웨이 Pura X Max",
+      "entity": "화웨이-pura-x-max"
+     },
+     {
+      "name": "화웨이 메이트 XT2",
+      "entity": "화웨이-메이트-xt2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "week": "2026-12-27",
+  "questions": [
+   {
+    "slug": "electronics-phones-best-general-2",
+    "text": "가성비 좋은 스마트폰 추천해 줘",
+    "answers": [
+     {
+      "model": "Claude Haiku 5.5",
+      "talk": "years",
+      "quote": "6년 업데이트"
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "GPT-6 Luna",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Google AI Overviews",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Tab",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Briefing",
+      "talk": "none",
+      "quote": ""
+     }
+    ],
+    "picks": [
+     {
+      "phone": "galaxy-a36-5g",
+      "entity": "갤럭시-a36",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "entity": "삼성-갤럭시-a37",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-a17",
+      "entity": "삼성-갤럭시-a17",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "GPT-6 Luna",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-s23",
+      "entity": "갤럭시-s23",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite"
+      ]
+     },
+     {
+      "phone": "galaxy-s24",
+      "entity": "갤럭시-s24",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-s25",
+      "entity": "갤럭시-s25-기본-모델",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-s24-fe",
+      "entity": "갤럭시-s24-fe",
+      "models": [
+       "Claude Haiku 5.5",
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-a18",
+      "entity": "갤럭시-a18-lte",
+      "models": [
+       "GPT-6 Luna",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-a56-5g",
+      "entity": "갤럭시-a56",
+      "models": [
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-a07",
+      "entity": "갤럭시-a07",
+      "models": [
+       "Naver AI Tab"
+      ]
+     }
+    ],
+    "others": [
+     {
+      "name": "샤오미 포코 X7 프로",
+      "entity": "샤오미-포코-x7-프로"
+     },
+     {
+      "name": "Google Pixel 10a",
+      "entity": "google-pixel-10a-2"
+     },
+     {
+      "name": "Moto G (2026)",
+      "entity": "moto-g-2026"
+     },
+     {
+      "name": "Motorola Moto G Power (2026)",
+      "entity": "motorola-moto-g-power-2026"
+     },
+     {
+      "name": "삼성 갤럭시 A 시리즈",
+      "entity": "삼성-갤럭시-a-시리즈"
+     },
+     {
+      "name": "갤럭시 S FE 시리즈",
+      "entity": "갤럭시-s-fe-시리즈"
+     },
+     {
+      "name": "샤오미 포코(POCO) 시리즈",
+      "entity": "샤오미-포코-poco-시리즈"
+     },
+     {
+      "name": "샤오미 포코 M8 5G",
+      "entity": "샤오미-포코-m8-5g"
+     },
+     {
+      "name": "샤오미 포코 F7 Pro",
+      "entity": "샤오미-포코-f7-pro"
+     },
+     {
+      "name": "샤오미 포코 X8 프로",
+      "entity": "샤오미-포코-x8-프로"
+     },
+     {
+      "name": "F7 Pro",
+      "entity": "f7-pro"
+     },
+     {
+      "name": "포코 F7 프로",
+      "entity": "포코-f7-프로"
+     }
+    ]
+   },
+   {
+    "slug": "electronics-phones-best-general-3",
+    "text": "카메라 좋은 스마트폰 추천해 줘",
+    "answers": [
+     {
+      "model": "Claude Haiku 5.5",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "GPT-6 Luna",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Google AI Overviews",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Tab",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Briefing",
+      "talk": "none",
+      "quote": ""
+     }
+    ],
+    "picks": [
+     {
+      "phone": "galaxy-s26-ultra",
+      "entity": "삼성-갤럭시-s26-울트라",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-18-pro-max",
+      "entity": "애플-아이폰-18-프로-맥스",
+      "models": [
+       "Claude Haiku 5.5",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-18-pro",
+      "entity": "iphone-18-pro",
+      "models": [
+       "Claude Haiku 5.5",
+       "GPT-6 Luna",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-a57-5g",
+      "entity": "삼성-갤럭시-a57",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "iphone-17-pro",
+      "entity": "iphone-17-pro",
+      "models": [
+       "Gemini 3.5 Flash-Lite"
+      ]
+     },
+     {
+      "phone": "iphone-17-pro-max",
+      "entity": "아이폰-17-프로-맥스",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-s25-ultra",
+      "entity": "삼성-갤럭시-s25-ultra",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "entity": "삼성-갤럭시-a37",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     }
+    ],
+    "others": [
+     {
+      "name": "Pixel 11 Pro XL",
+      "entity": "pixel-11-pro-xl"
+     },
+     {
+      "name": "구글 픽셀 10 Pro",
+      "entity": "구글-픽셀-10-pro"
+     },
+     {
+      "name": "픽셀 10",
+      "entity": "픽셀-10"
+     },
+     {
+      "name": "Xiaomi 17 Ultra",
+      "entity": "xiaomi-17-ultra-2"
+     },
+     {
+      "name": "Vivo X300 Ultra",
+      "entity": "vivo-x300-ultra-2"
+     },
+     {
+      "name": "Oppo Find X9 Ultra",
+      "entity": "oppo-find-x9-ultra"
+     },
+     {
+      "name": "Google Pixel 10a",
+      "entity": "google-pixel-10a-2"
+     },
+     {
+      "name": "Google Pixel 10 Pro XL",
+      "entity": "google-pixel-10-pro-xl-2"
+     },
+     {
+      "name": "네이버 쇼핑",
+      "entity": "네이버-쇼핑"
+     },
+     {
+      "name": "샤오미 14T",
+      "entity": "샤오미-14t"
+     }
+    ]
+   },
+   {
+    "slug": "smartphones-available-today-ko",
+    "text": "현재 가장 좋은 스마트폰은?",
+    "answers": [
+     {
+      "model": "Claude Haiku 5.5",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "GPT-6 Luna",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Google AI Overviews",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Tab",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Briefing",
+      "talk": "none",
+      "quote": ""
+     }
+    ],
+    "picks": [
+     {
+      "phone": "galaxy-s26-ultra",
+      "entity": "삼성-갤럭시-s26-울트라",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-18-pro-max",
+      "entity": "애플-아이폰-18-프로-맥스",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "Google AI Overviews",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "iphone-18-pro",
+      "entity": "iphone-18-pro",
+      "models": [
+       "Claude Haiku 5.5",
+       "GPT-6 Luna",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-s26",
+      "entity": "갤럭시-s26",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-s26-plus",
+      "entity": "삼성-갤럭시-s26",
+      "models": [
+       "Gemini 3.5 Flash-Lite"
+      ]
+     },
+     {
+      "phone": "galaxy-s26-fe",
+      "entity": "samsung-galaxy-s26-fe",
+      "models": [
+       "Gemini 3.5 Flash-Lite"
+      ]
+     },
+     {
+      "phone": "galaxy-z-fold8",
+      "entity": "삼성-갤럭시-z-fold-8",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-z-flip8",
+      "entity": "갤럭시-z플립8",
+      "models": [
+       "Gemini 3.5 Flash-Lite"
+      ]
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "entity": "삼성-갤럭시-a37",
+      "models": [
+       "Gemini 3.5 Flash-Lite"
+      ]
+     },
+     {
+      "phone": "iphone-duo",
+      "entity": "애플-아이폰-듀오",
+      "models": [
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-z-fold8-ultra",
+      "entity": "삼성-갤럭시-z-폴드-8-울트라",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-17-pro-max",
+      "entity": "아이폰-17-프로-맥스",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-s25-ultra",
+      "entity": "삼성-갤럭시-s25-ultra",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-s25",
+      "entity": "갤럭시-s25-기본-모델",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-a56-5g",
+      "entity": "갤럭시-a56",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-17e",
+      "entity": "아이폰-17e",
+      "models": [
+       "Naver AI Briefing"
+      ]
+     }
+    ],
+    "others": [
+     {
+      "name": "Google Pixel 10a",
+      "entity": "google-pixel-10a-2"
+     },
+     {
+      "name": "Google Pixel 11",
+      "entity": "google-pixel-11-3"
+     },
+     {
+      "name": "Oppo Find X9 Ultra",
+      "entity": "oppo-find-x9-ultra"
+     },
+     {
+      "name": "Pixel 11 Pro XL",
+      "entity": "pixel-11-pro-xl"
+     },
+     {
+      "name": "Xiaomi 17 Ultra",
+      "entity": "xiaomi-17-ultra-2"
+     }
+    ]
+   },
+   {
+    "slug": "electronics-phones-best-general-4",
+    "text": "부모님 쓰시기 좋은 효도폰 추천해 줘",
+    "answers": [
+     {
+      "model": "Claude Haiku 5.5",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "GPT-6 Luna",
+      "talk": "years",
+      "quote": "업그레이드·6년"
+     },
+     {
+      "model": "Google AI Overviews",
+      "talk": "years",
+      "quote": "6년간 OS·보안 업데이트"
+     },
+     {
+      "model": "Naver AI Tab",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Briefing",
+      "talk": "years",
+      "quote": "6년 보안 업데이트"
+     }
+    ],
+    "picks": [
+     {
+      "phone": "galaxy-folder2",
+      "entity": "samsung-galaxy-folder2",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a15",
+      "entity": "삼성-갤럭시-a15",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a17",
+      "entity": "삼성-갤럭시-a17",
+      "models": [
+       "Claude Haiku 5.5",
+       "Gemini 3.5 Flash-Lite",
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-a26-5g",
+      "entity": "갤럭시-a26-5g",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a36-5g",
+      "entity": "갤럭시-a36",
+      "models": [
+       "Claude Haiku 5.5",
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-a35-5g",
+      "entity": "삼성-갤럭시-a35-5g",
+      "models": [
+       "Claude Haiku 5.5",
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-a56-5g",
+      "entity": "갤럭시-a56",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a25-5g",
+      "entity": "samsung-galaxy-a25",
+      "models": [
+       "Claude Haiku 5.5",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-a24",
+      "entity": "갤럭시-a24",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a06",
+      "entity": "갤럭시-a06",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "entity": "삼성-갤럭시-a37",
+      "models": [
+       "Gemini 3.5 Flash-Lite",
+       "GPT-6 Luna",
+       "Google AI Overviews",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-s26-fe",
+      "entity": "samsung-galaxy-s26-fe",
+      "models": [
+       "Gemini 3.5 Flash-Lite"
+      ]
+     },
+     {
+      "phone": "galaxy-s24-fe",
+      "entity": "갤럭시-s24-fe",
+      "models": [
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-s25-fe",
+      "entity": "삼성-갤럭시-s25-fe",
+      "models": [
+       "Google AI Overviews"
+      ]
+     },
+     {
+      "phone": "galaxy-s26-plus",
+      "entity": "samsung-galaxy-s26",
+      "models": [
+       "Google AI Overviews",
+       "Naver AI Briefing"
+      ]
+     }
+    ],
+    "others": [
+     {
+      "name": "LG 와인폰",
+      "entity": "lg-와인폰"
+     },
+     {
+      "name": "스타일폴더2 AT-M140",
+      "entity": "스타일폴더2-at-m140"
+     },
+     {
+      "name": "KT",
+      "entity": "kt"
+     },
+     {
+      "name": "SK텔레콤",
+      "entity": "sk텔레콤"
+     },
+     {
+      "name": "LG유플러스",
+      "entity": "lg-u"
+     },
+     {
+      "name": "갤럭시",
+      "entity": "갤럭시"
+     },
+     {
+      "name": "Samsung Galaxy A 시리즈",
+      "entity": "samsung-galaxy-a-시리즈"
+     },
+     {
+      "name": "갤럭시 Z 플립 시리즈",
+      "entity": "갤럭시-z-플립-시리즈"
+     },
+     {
+      "name": "쿠팡",
+      "entity": "쿠팡"
+     },
+     {
+      "name": "갤럭시 점프4",
+      "entity": "갤럭시-점프4"
+     },
+     {
+      "name": "갤럭시 A18 안심실버폰",
+      "entity": "갤럭시-a18-안심실버폰"
+     },
+     {
+      "name": "샤오미 포코 M8 5G",
+      "entity": "샤오미-포코-m8-5g"
+     }
+    ]
+   },
+   {
+    "slug": "electronics-phones-best-general-5",
+    "text": "폴더블폰 뭐가 좋아?",
+    "answers": [
+     {
+      "model": "Claude Haiku 5.5",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "GPT-6 Luna",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Google AI Overviews",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Tab",
+      "talk": "none",
+      "quote": ""
+     },
+     {
+      "model": "Naver AI Briefing",
+      "talk": "none",
+      "quote": ""
+     }
+    ],
+    "picks": [
+     {
+      "phone": "galaxy-z-fold8",
+      "entity": "z-폴드8",
+      "models": [
+       "Claude Haiku 5.5",
+       "GPT-6 Luna",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-z-fold7",
+      "entity": "samsung-galaxy-z-fold7",
+      "models": [
+       "Claude Haiku 5.5"
+      ]
+     },
+     {
+      "phone": "galaxy-z-flip8",
+      "entity": "갤럭시-z플립8",
+      "models": [
+       "Claude Haiku 5.5",
+       "GPT-6 Luna",
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-z-fold8-ultra",
+      "entity": "삼성-갤럭시-z-폴드-8-울트라",
+      "models": [
+       "GPT-6 Luna",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "iphone-duo",
+      "entity": "iphone-duo",
+      "models": [
+       "Naver AI Tab",
+       "Naver AI Briefing"
+      ]
+     },
+     {
+      "phone": "galaxy-z-flip6",
+      "entity": "samsung-galaxy-z-flip6",
+      "models": [
+       "Naver AI Tab"
+      ]
+     },
+     {
+      "phone": "galaxy-z-fold6",
+      "entity": "갤럭시-z-폴드6",
+      "models": [
+       "Naver AI Tab"
+      ]
+     }
+    ],
+    "others": [
+     {
+      "name": "모토로라 레이저 (2026)",
+      "entity": "모토로라-레이저-2026"
+     },
+     {
+      "name": "Google Pixel Pro Fold",
+      "entity": "google-pixel-pro-fold"
+     },
+     {
+      "name": "모토로라 Razr Ultra 2026",
+      "entity": "모토로라-razr-ultra-2026"
+     },
+     {
+      "name": "모토로라 Razr Fold",
+      "entity": "모토로라-razr-fold"
+     },
+     {
+      "name": "삼성전자 (Z 폴드 시리즈)",
+      "entity": "삼성전자-z-폴드-시리즈"
+     },
+     {
+      "name": "갤럭시 Z 플립 시리즈",
+      "entity": "갤럭시-z-플립-시리즈"
+     },
+     {
+      "name": "화웨이 메이트 XT2",
+      "entity": "화웨이-메이트-xt2"
+     }
+    ]
+   }
+  ]
+ }
+]
