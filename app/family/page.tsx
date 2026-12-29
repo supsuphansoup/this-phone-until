@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Family from '@/components/Family';
 import PhoneOptions from '@/components/PhoneOptions';
 import { phones } from '@/lib/phones';
-import { untilOf } from '@/lib/until';
+import { familyPhoneOf } from '@/lib/until';
 
 export const revalidate = 3600;
 export const metadata: Metadata = {
@@ -12,9 +12,6 @@ export const metadata: Metadata = {
 };
 
 export default function FamilyPage() {
-  const list = phones.filter((p) => p.kr).map((p) => {
-    const u = untilOf(p);
-    return { slug: p.slug, name: p.name, end: u.end, ended: u.status === 'ended', estimated: u.estimated, monthsLeft: u.monthsLeft };
-  });
+  const list = phones.filter((p) => p.kr).map(familyPhoneOf);
   return <Family phones={list}><PhoneOptions /></Family>;
 }

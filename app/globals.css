@@ -19,7 +19,7 @@ img { display: block; max-width: 100%; height: auto; }
 .top { display: flex; justify-content: space-between; align-items: center; }
 .top a { display: inline-flex; align-items: center; min-height: 3.5rem; text-decoration: none; }
 .top > a { font-weight: 600; }
-.top nav { display: flex; gap: 1.25rem; }
+.top nav { display: flex; gap: clamp(.625rem, 3vw, 1.25rem); white-space: nowrap; }
 .top nav a { color: var(--soft); font-size: .9375rem; font-weight: 500; }
 
 .block { padding-top: 3.25rem; display: grid; gap: 1.25rem; }
@@ -104,9 +104,34 @@ summary { display: inline-flex; align-items: center; min-height: 2.75rem; color:
 .weeks .on { font-weight: 600; color: var(--red); }
 .weeks td, .weeks thead th + th { width: 3.25rem; }
 .table { padding-top: 1.5rem; }
-.seen { display: grid; gap: 1.25rem; }
-.seen b, .seen .src { display: block; }
-.seen b { font-weight: 600; }
+.seen { display: grid; gap: 1.75rem; }
+blockquote { margin: 0; }
+.seen blockquote { font-size: 1.1875rem; line-height: 1.55; font-weight: 500; letter-spacing: -.025em; }
+.seen .src { margin-top: .375rem; }
+.seen .src b { font-weight: 600; color: var(--ink); }
+
+.mark { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .22em; font-weight: 600; }
+ruby.mark { white-space: nowrap; }
+.mark rt { font-size: .8125rem; line-height: 1.2; font-weight: 600; letter-spacing: -.03em; color: var(--soft); }
+.over, .over rt { color: var(--red); }
+.answer .box { line-height: 2.15; }
+.paste textarea { display: block; width: 100%; min-height: 9rem; padding: 1rem 1.125rem; border: 1px solid #8a8e94; border-radius: .875rem; background: #fff; color: inherit; font: inherit; letter-spacing: inherit; resize: vertical; }
+.paste textarea::placeholder { color: #6d7177; opacity: 1; }
+.paste button { margin-top: .5rem; }
+.paste [role=status]:empty { display: none; }
+.paste .src { margin-top: .75rem; }
+.checked { padding-top: 1.25rem; display: grid; gap: 1.5rem; }
+section + .ask, section + .checked { padding-top: 3.25rem; }
+.checked .title { padding-top: 0; }
+.checked .title :focus-visible, .checked h1:focus, .checked h2:focus { outline: none; }
+.answer .box { position: relative; max-height: 17rem; overflow-y: auto; white-space: pre-line; overscroll-behavior: contain; }
+.answer .src { margin-top: .75rem; }
+.back { display: grid; gap: .75rem; margin-top: 2rem; }
+.back h3 { font-size: 1.1875rem; line-height: 1.4; }
+.back blockquote { padding: 1.125rem 1.25rem; border-radius: 1.25rem; background: var(--face); }
+.back [role=status]:empty { display: none; }
+.note { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 3.5rem; margin-bottom: .75rem; padding: .625rem 1.25rem; border-radius: .875rem; background: var(--face); font-weight: 600; line-height: 1.4; text-decoration: none; }
+.note span { flex: none; font-size: .9375rem; font-weight: 400; color: var(--soft); text-decoration: underline; text-underline-offset: .2em; }
 
 .family .bar { margin-top: .375rem; }
 .family b.late { color: var(--red); }
@@ -135,6 +160,12 @@ footer { margin-top: 4rem; padding-block: 2rem 3rem; display: grid; gap: .625rem
   .title h1, .hero h1, .ask h1 { font-size: 2.5rem; }
   .head h2 { font-size: 1.75rem; }
   .ask { padding-top: 2.5rem; grid-template-columns: minmax(0, 1fr) 24rem; align-items: center; }
+  .checked { grid-template: "title answer" auto "results answer" 1fr / minmax(0, 1fr) minmax(0, 1fr); column-gap: 4rem; padding-top: 2.5rem; }
+  .checked .title { grid-area: title; }
+  .answer { grid-area: answer; }
+  .answer .box { max-height: 38rem; padding: 1.75rem; }
+  .results { grid-area: results; }
+  section + .ask, section + .checked { padding-top: 6rem; }
   .hero, .ask + .hero { grid-template: "say stage" auto "act stage" 1fr / minmax(0, 1fr) 24rem; column-gap: 5rem; padding-top: 2.5rem; }
   .say { grid-area: say; align-self: end; padding-top: 2.5rem; }
   .act { grid-area: act; padding-top: 3.5rem; }

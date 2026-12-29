@@ -23,7 +23,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <header className="top wrap">
           <Link href="/">이 폰, 언제까지</Link>
-          <nav><Link href="/family">가족 폰</Link><Link href="/pick">갈아탈 폰</Link></nav>
+          <nav><Link href="/check">답변 확인</Link><Link href="/family">가족 폰</Link><Link href="/pick">갈아탈 폰</Link></nav>
         </header>
         <main>{children}</main>
         <footer className="wrap">

@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { findPhone, phoneByCode, phoneByName, phones } from '../lib/phones.ts';
+import { phoneByCode } from '../lib/codes.ts';
+import { findPhone, phoneByName, phones } from '../lib/phones.ts';
 import { monthsBetween, perMonth, span, untilOf } from '../lib/until.ts';
 import { detect } from '../lib/detect.ts';
 import { supportTalk } from '../lib/talk.ts';
@@ -112,4 +113,38 @@ test('가족 폰은 먼저 끝나는 순서로 세우고, 깨진 저장값은 �
   assert.deepEqual(parseFamily('{깨짐', known), []);
   assert.deepEqual(parseFamily('null', known), []);
   assert.equal(parseFamily('[{"id":"1","who":"엄마","phone":"a"},{"id":"2","who":"아빠","phone":"없는폰"},null]', known).length, 1);
+});
+
+test('붙여넣은 답변에서 폰을 찾고, 칩과 다른 회사 폰은 거른다', async () => {
+  const { plain, scanPhones } = await import('../lib/scan.ts');
+  const slugs = (t: string) => [...new Set(scanPhones(plain(t)).spots.map((s) => s.phone.slug))];
+  assert.deepEqual(slugs('**갤럭시 A17**, A25급과 [갤럭시 Z플립6](https://a.kr/galaxy-s10)을 권해요. [1, 2]'), ['galaxy-a17', 'galaxy-a25-5g', 'galaxy-z-flip6']);
+  assert.deepEqual(slugs('애플 아이폰 18 프로 / 프로 맥스는 A20 Pro 칩. 갤럭시 탭 S9, 비보 X Fold 6, 갤럭시 S25 시리즈'), ['iphone-18-pro', 'iphone-18-pro-max']);
+  assert.deepEqual(slugs('S24 울트라'), ['galaxy-s24-ultra']);
+  assert.deepEqual(slugs('LG 폴더2나 스타일폴더2. 갤럭시는 A17'), ['galaxy-a17']);
+  assert.equal(phoneByName('폴더2'), undefined);
+  assert.equal(phoneByName('Samsung Galaxy Folder2')?.slug, 'galaxy-folder2');
+  assert.deepEqual(scanPhones('갤럭시 와이드9 어때요').unknown, ['갤럭시 와이드9']);
+});
+
+test('답변 검사: 끝난 폰을 앞에 세우고 되물을 말을 만든다', async () => {
+  const { askBack, checkAnswer, verdict } = await import('../lib/check.ts');
+  const text = '폴더형은 갤럭시 폴더2, 스마트폰은 갤럭시 A17이 좋아요. 갤럭시 A17은 화면이 커요.';
+  const c = checkAnswer(text, '2026-12-30');
+  assert.equal(c.parts.map((p) => p.text).join(''), text);
+  assert.deepEqual(c.found.map((f) => f.phone.slug), ['galaxy-folder2', 'galaxy-a17']);
+  assert.deepEqual(c.parts.filter((p) => p.found).map((p) => p.first), [true, true, false]);
+  assert.equal(verdict(c).join(' '), '폰 2종 중 1종은 업데이트가 이미 끝났어요');
+  assert.match(askBack(c), /갤럭시 폴더2\(2017년 \d+월 출시\)/);
+  assert.equal(verdict(checkAnswer('픽셀 9가 좋아요')).join(' '), '갤럭시나 아이폰 이름을 찾지 못했어요');
+  assert.doesNotMatch(askBack(checkAnswer('갤럭시 A17', '2026-12-30')), /이미 끝난/);
+});
+
+test('저장해 둔 4주의 답변: 끝난 폰이 나온 답마다 원문 문장이 있다', async () => {
+  const { endedIn, sampleOf } = await import('../lib/ended.ts');
+  const { default: weeks } = await import('../data/weeks.json', { with: { type: 'json' } });
+  const e = endedIn(weeks.slice(0, 4) as Parameters<typeof endedIn>[0]);
+  assert.deepEqual([e.answers, e.hit, e.told, e.worst?.answers, e.worst?.hit], [120, 9, 1, 24, 7]);
+  for (const p of e.phones) for (const s of p.seen) assert.deepEqual(s.says.map((x) => x.model), s.models);
+  assert.equal(sampleOf(weeks as Parameters<typeof sampleOf>[0])?.ended, 2);
 });

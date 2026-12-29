@@ -5,7 +5,7 @@ export function weekLabel(week: string) {
   return `${y}년 ${m}월 ${d}일 시작 주 측정`;
 }
 
-export default async function WeekFinding({ first = false }: { first?: boolean }) {
+export default async function WeekFinding({ first = false, home = false }: { first?: boolean; home?: boolean }) {
   const data = await getWeek();
   const all = data.questions.flatMap((q) => q.answers);
   const end = all.filter((a) => a.talk === 'end').length;
@@ -27,5 +27,7 @@ export default async function WeekFinding({ first = false }: { first?: boolean }
       </ul>
     </section>
   );
+  // 홈에서는 같은 발견을 위에서 이미 보여 준다.
+  if (home) return questions;
   return <>{first ? [questions, finding] : [finding, questions]}</>;
 }

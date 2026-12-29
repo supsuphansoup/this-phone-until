@@ -1,4 +1,4 @@
-// data/phones.json을 만든다. 실행: npm run phones
+// data/phones.json과 data/codes.json을 만든다. 실행: npm run phones
 // 끝나는 때: endoflife.date, 기종 코드와 이름: 구글 플레이 지원 기기 목록
 import fs from 'node:fs';
 
@@ -44,5 +44,6 @@ const phones = [
 
 const slugs = new Set(phones.map((p) => p.slug));
 if (slugs.size !== phones.length) throw new Error('주소가 겹치는 기종이 있습니다');
-fs.writeFileSync('data/phones.json', JSON.stringify({ updated: new Date().toISOString().slice(0, 10), phones, codes }));
+fs.writeFileSync('data/phones.json', JSON.stringify({ updated: new Date().toISOString().slice(0, 10), phones }));
+fs.writeFileSync('data/codes.json', JSON.stringify(codes));
 console.log('기종', phones.length, '국내', phones.filter((p) => p.kr).length, '코드', Object.keys(codes).length);

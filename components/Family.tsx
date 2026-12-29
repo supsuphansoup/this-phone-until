@@ -1,27 +1,14 @@
 'use client';
 import { useEffect, useRef, useState, useSyncExternalStore, type FormEvent, type ReactNode } from 'react';
 import { span, yearMonth } from '@/lib/format';
-import { firstToChange, parseFamily, soonestFirst, whose, type FamilyPhone, type Member } from '@/lib/family';
+import { firstToChange, parseFamily, soonestFirst, whose, type FamilyPhone } from '@/lib/family';
+import { readFamily, subscribeFamily, writeFamily } from './familyStore';
 import Share from './Share';
 
-const KEY = 'family';
-const listeners = new Set<() => void>();
-const read = () => { try { return localStorage.getItem(KEY) ?? '[]'; } catch { return '[]'; } };
-const subscribe = (f: () => void) => {
-  listeners.add(f);
-  addEventListener('storage', f);
-  return () => { listeners.delete(f); removeEventListener('storage', f); };
-};
 const newId = () => String(Date.now());
-/** 저장이 막힌 브라우저에서는 false */
-function write(list: Member[]) {
-  try { localStorage.setItem(KEY, JSON.stringify(list)); } catch { return false; }
-  listeners.forEach((f) => f());
-  return true;
-}
 
 export default function Family({ phones, children }: { phones: FamilyPhone[]; children: ReactNode }) {
-  const text = useSyncExternalStore(subscribe, read, () => '[]');
+  const text = useSyncExternalStore(subscribeFamily, readFamily, () => '[]');
   const bySlug = new Map(phones.map((p) => [p.slug, p]));
   const members = parseFamily(text, (s) => bySlug.has(s));
   const list = soonestFirst(members.map((m) => ({ ...m, phone: bySlug.get(m.phone)! })));
@@ -45,7 +32,7 @@ export default function Family({ phones, children }: { phones: FamilyPhone[]; ch
     const name = who.current!.value.trim();
     const slug = phone.current!.value;
     if (!name || !slug) return;
-    if (!write([...members, { id: newId(), who: name, phone: slug }])) return setSaid('이 브라우저에는 저장할 수 없어요. 비밀 모드라면 일반 창에서 열어 주세요.');
+    if (!writeFamily([...members, { id: newId(), who: name, phone: slug }])) return setSaid('이 브라우저에는 저장할 수 없어요. 비밀 모드라면 일반 창에서 열어 주세요.');
     setSaid(`${whose(name)}을 담았어요.`);
     e.currentTarget.reset();
     history.replaceState(null, '', location.pathname);
@@ -67,7 +54,7 @@ export default function Family({ phones, children }: { phones: FamilyPhone[]; ch
                   <h3>{whose(name)}<b className={p.ended || (p.end && p.monthsLeft < 12) ? 'late' : undefined}>{p.ended ? '끝났어요' : !p.end ? '받는 중' : p.monthsLeft < 1 ? '한 달 안' : span(p.monthsLeft).replace('약 ', '')}</b></h3>
                   <span className="bar" aria-hidden="true"><i className={p.monthsLeft < 12 ? 'short' : undefined} style={{ width: `${(p.monthsLeft / longest) * 100}%` }} /></span>
                   <p className="src"><a href={`/phone/${p.slug}`}>{p.name}</a>{p.end && !p.ended && <span>{yearMonth(p.end)}{p.estimated ? ' 넘게' : '쯤까지'}</span>}
-                    <button type="button" className="plain" aria-label={`${whose(name)} 빼기`} onClick={() => { write(members.filter((m) => m.id !== id)); setSaid(`${whose(name)}을 뺐어요.`); }}>빼기</button></p>
+                    <button type="button" className="plain" aria-label={`${whose(name)} 빼기`} onClick={() => { writeFamily(members.filter((m) => m.id !== id)); setSaid(`${whose(name)}을 뺐어요.`); }}>빼기</button></p>
                 </div>
               </li>
             ))}

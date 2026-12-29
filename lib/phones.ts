@@ -7,14 +7,9 @@ export type Phone = {
 
 export const phones = data.phones as Phone[];
 export const dataUpdated: string = data.updated;
-const codes = data.codes as Record<string, string>;
 const bySlug = new Map(phones.map((p) => [p.slug, p]));
 
 export const findPhone = (slug: string) => bySlug.get(slug);
-
-/** "SM-S931N" 같은 기종 코드로 찾는다. */
-export const phoneByCode = (code: string | null | undefined) =>
-  code ? bySlug.get(codes[code.trim().toUpperCase()] ?? '') : undefined;
 
 // 한글·영문·띄어쓰기가 제각각인 이름을 한 모양으로 맞춘다.
 const norm = (s: string) =>
@@ -40,6 +35,8 @@ for (const p of phones) {
 /** AI 답변에 나온 이름으로 찾는다. "갤럭시 A 시리즈"처럼 한 기종이 아니면 undefined. */
 export const phoneByName = (name: string) => {
   const key = norm(name);
+  // LG 폴더2와 스타일폴더2도 있어서, 갤럭시라고 적지 않은 "폴더2"는 정하지 않는다.
+  if (key.startsWith('folder') && !/갤럭시|galaxy|삼성|samsung/i.test(name)) return undefined;
   // A06과 A06 5G는 지원 기간이 다르다. 똑같은 이름이 없을 때만 5G 표기를 무시한다.
   return key ? byName.get(key) ?? byLoose.get(no5g(key)) : undefined;
 };

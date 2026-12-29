@@ -33,3 +33,9 @@ export function untilOf(p: Phone, today = todayKst()): Until {
   const monthsLeft = monthsBetween(today, end);
   return { status: monthsLeft < 12 ? 'soon' : 'long', end, estimated, monthsLeft };
 }
+
+/** 가족 폰 화면으로 넘기는 값 */
+export function familyPhoneOf(p: Phone) {
+  const u = untilOf(p);
+  return { slug: p.slug, name: p.name, end: u.end, ended: u.status === 'ended', estimated: u.estimated, monthsLeft: u.monthsLeft };
+}
