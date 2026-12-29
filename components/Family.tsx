@@ -25,7 +25,8 @@ export default function Family({ phones, children }: { phones: FamilyPhone[]; ch
   const bySlug = new Map(phones.map((p) => [p.slug, p]));
   const members = parseFamily(text, (s) => bySlug.has(s));
   const list = soonestFirst(members.map((m) => ({ ...m, phone: bySlug.get(m.phone)! })));
-  const longest = Math.max(1, ...list.map((m) => m.phone.monthsLeft));
+  // 막대 길이는 가장 긴 지원 기간인 7년을 기준으로 잰다.
+  const longest = Math.max(84, ...list.map((m) => m.phone.monthsLeft));
   const [said, setSaid] = useState('');
   const who = useRef<HTMLInputElement>(null);
   const phone = useRef<HTMLSelectElement>(null);
