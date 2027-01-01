@@ -3,6 +3,8 @@ import data from '../data/phones.json' with { type: 'json' };
 export type Phone = {
   slug: string; name: string; brand: 'samsung' | 'apple';
   kr: boolean; release: string; end: string | null; ended: boolean;
+  /** 삼성이 끝나는 날을 적어 둔 제품 페이지 */
+  page?: string;
 };
 
 export const phones = data.phones as Phone[];

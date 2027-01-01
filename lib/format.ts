@@ -22,7 +22,7 @@ export const stamp = (iso: string) => `${iso.slice(0, 4)}.${iso.slice(5, 7)}`;
 /** 받침에 맞는 조사: josa('갤럭시 A18', '과', '와') */
 export function josa(word: string, closed: string, open: string) {
   const c = word.at(-1)!;
-  const batchim = /[가-힣]/.test(c) ? (c.charCodeAt(0) - 0xac00) % 28 > 0 : /[013678lmn]/i.test(c);
+  const batchim = /[가-힣]/.test(c) ? (c.charCodeAt(0) - 0xac00) % 28 > 0 : /(?:[013678lmnbkp]|ng)$/i.test(word);
   return word + (batchim ? closed : open);
 }
 
@@ -57,3 +57,6 @@ export function pairOf(rows: Row[]): [Row, Row] | null {
   const other = pool.filter((r) => r !== short).sort((a, b) => b.by - a.by || b.monthsLeft - a.monthsLeft)[0];
   return short && other ? [short, other] : null;
 }
+
+/** 'S26 FE로', 'S23으로'. ㄹ 받침은 '로'를 쓴다. */
+export const toward = (name: string) => (/[178]$/.test(name) ? `${name}로` : josa(name, '으로', '로'));

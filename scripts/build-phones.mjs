@@ -35,11 +35,15 @@ for (const line of new TextDecoder('utf-16le').decode(csv).split(/\r?\n/)) {
   if (/^SM-[A-Z]\d{3,4}N$/.test(c[3])) inKorea.add(r.label);
 }
 
+// 삼성닷컴 제품 페이지에 끝나는 날이 적힌 기종은 그 날을 쓴다.
+const official = { 'galaxy-a17': ['2031-09-30', 'https://www.samsung.com/sec/smartphones/galaxy-a17-a175/SM-A175NZAAKOO/'] };
+
 const phones = [
   ...samsung.map((r) => ({ brand: 'samsung', label: r.label, kr: inKorea.has(r.label), r })),
   ...iphone.map((r) => ({ brand: 'apple', label: `iPhone ${r.label}`, kr: r.releaseDate >= '2015', r })),
 ].map(({ brand, label, kr, r }) => ({
   slug: slugOf(label), name: ko(label), brand, kr, release: r.releaseDate, end: r.eolFrom ?? null, ended: r.isEol,
+  ...(official[slugOf(label)] && { end: official[slugOf(label)][0], page: official[slugOf(label)][1] }),
 }));
 
 const slugs = new Set(phones.map((p) => p.slug));

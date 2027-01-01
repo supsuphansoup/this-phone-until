@@ -3,6 +3,7 @@ import { headers } from 'next/headers';
 import { Suspense } from 'react';
 import FamilyNote from '@/components/FamilyNote';
 import KakaoFinding from '@/components/KakaoFinding';
+import PriceFinding from '@/components/PriceFinding';
 import Share from '@/components/Share';
 import SwapHome from '@/components/SwapHome';
 import WeekFinding from '@/components/WeekFinding';
@@ -11,7 +12,7 @@ import { detect } from '@/lib/detect';
 
 export const metadata: Metadata = {
   title: { absolute: '폰 바꿀까, 더 쓸까? | 이 폰, 언제까지' },
-  description: '지금 쓰는 폰을 AI가 추천한 폰으로 바꾸면 보안 업데이트를 몇 달 더 받는지, 그 돈을 낼 만한지 알려 드립니다. 갤럭시는 열면 기종을 알아봅니다.',
+  description: 'AI에게 폰을 물으면 거의 늘 새 폰을 권합니다. 지금 쓰는 폰을 그 폰으로 바꾸면 보안 업데이트를 몇 달 더 받는지, 그 돈을 낼 만한지 알려 드립니다. 갤럭시는 열면 기종을 알아봅니다.',
   alternates: { canonical: '/' },
 };
 
@@ -21,6 +22,7 @@ export default async function Home() {
     <>
       <FamilyNote />
       <SwapHome mine={phoneByCode(model)?.slug} iphone={iphone} />
+      <Suspense><PriceFinding /></Suspense>
       <Suspense fallback={<p className="wrap block" role="status">이번 주 AI 답변을 불러오고 있어요.</p>}><KakaoFinding /></Suspense>
       <section className="wrap block">
         <div className="head">

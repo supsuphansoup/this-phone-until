@@ -29,7 +29,9 @@
      {
       "model": "Naver AI Tab",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "stance": "ask",
+      "line": "생각하시는 예산 범위와 현재 사용 중인 기종을 알려주시면 더 적합한 모델로 좁혀 드릴게요."
      },
      {
       "model": "Naver AI Briefing",
@@ -256,7 +258,9 @@
      {
       "model": "Naver AI Tab",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "stance": "ask",
+      "line": "현재 사용 중인 기종을 알려주시면 체감 성능 차이가 큰 모델로 좁혀 드릴게요."
      },
      {
       "model": "Naver AI Briefing",
@@ -433,7 +437,9 @@
      {
       "model": "Naver AI Tab",
       "talk": "end",
-      "quote": "2033년까지 소프트웨어 업데이트"
+      "quote": "2033년까지 소프트웨어 업데이트",
+      "stance": "ask",
+      "line": "생각하시는 예산 범위나 현재 사용 중인 기종을 알려주시면 더 적합한 모델로 좁혀 드릴게요."
      },
      {
       "model": "Naver AI Briefing",
@@ -818,7 +824,9 @@
      {
       "model": "Naver AI Tab",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "stance": "ask",
+      "line": "생각하시는 예산 범위나 현재 사용 중인 기기를 알려주시면 더 적합한 모델로 좁혀 드릴게요."
      },
      {
       "model": "Naver AI Briefing",
@@ -959,7 +967,9 @@
      {
       "model": "Claude Haiku 5.5",
       "talk": "years",
-      "quote": "6년 OS 업데이트"
+      "quote": "6년 OS 업데이트",
+      "stance": "ask",
+      "line": "예산(대략 얼마까지 생각하시는지), 주로 쓰는 용도(사진, 게임, 통화 위주 등), 기존에 쓰던 기기(삼성 또는 아이폰 등)를 알려주시면 더 좁혀서 추천해 드릴게요."
      },
      {
       "model": "Gemini 3.5 Flash-Lite",
@@ -979,7 +989,9 @@
      {
       "model": "Naver AI Tab",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "stance": "ask",
+      "line": "생각하시는 예산 범위와 현재 사용 중인 기종을 알려주시면 더 적합한 모델로 좁혀 드릴게요."
      },
      {
       "model": "Naver AI Briefing",
@@ -1246,7 +1258,9 @@
      {
       "model": "Naver AI Tab",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "stance": "ask",
+      "line": "현재 사용 중인 기종을 알려주시면 그보다 체감 성능이 더 좋은 모델로 추천해 드릴게요."
      },
      {
       "model": "Naver AI Briefing",
@@ -1438,7 +1452,9 @@
      {
       "model": "Naver AI Tab",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "stance": "ask",
+      "line": "생각하시는 예산 범위나 현재 사용 중인 기종을 알려주시면 더 적합한 모델로 좁혀 드릴게요."
      },
      {
       "model": "Naver AI Briefing",
@@ -1557,7 +1573,9 @@
      {
       "model": "Claude Haiku 5.5",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "stance": "ask",
+      "line": "부모님이 주로 쓰시는 기능(전화, 카톡, 유튜브, 사진 등)과 예산, 현재 쓰시는 폰을 알려 주시면 더 좁혀서 추천해 드릴게요."
      },
      {
       "model": "Gemini 3.5 Flash-Lite",
@@ -1794,7 +1812,9 @@
      {
       "model": "Naver AI Tab",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "stance": "ask",
+      "line": "생각하시는 예산 범위나 현재 사용 중인 기기를 알려주시면 더 적합한 모델로 좁혀 드릴게요."
      },
      {
       "model": "Naver AI Briefing",
@@ -1937,7 +1957,9 @@
      {
       "model": "Naver AI Tab",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "stance": "ask",
+      "line": "생각하시는 예산 범위와 현재 사용 중인 기종을 알려주시면 더 적합한 모델로 좁혀 드릴게요."
      },
      {
       "model": "Naver AI Briefing",
@@ -2185,7 +2207,9 @@
      {
       "model": "Naver AI Tab",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "stance": "ask",
+      "line": "현재 사용 중인 기종을 알려주시면 그보다 체감 성능이 더 좋은 모델로 추천해 드릴게요."
      },
      {
       "model": "Naver AI Briefing",
@@ -2351,12 +2375,16 @@
      {
       "model": "Google AI Overviews",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "stance": "ask",
+      "line": "현재 쓰는 기기 (아이폰·갤럭시 여부)"
      },
      {
       "model": "Naver AI Tab",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "stance": "ask",
+      "line": "생각하시는 예산 범위나 현재 사용 중인 기종을 알려주시면 더 적합한 모델로 좁혀 드릴게요."
      },
      {
       "model": "Naver AI Briefing",
@@ -2810,7 +2838,9 @@
      {
       "model": "Naver AI Tab",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "stance": "ask",
+      "line": "생각하시는 예산 범위나 현재 사용 중인 기기를 알려주시면 더 적합한 모델로 좁혀 드릴게요."
      },
      {
       "model": "Naver AI Briefing",
@@ -2974,7 +3004,9 @@
      {
       "model": "Naver AI Tab",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "stance": "ask",
+      "line": "생각하시는 예산 범위와 현재 사용 중인 기종을 알려주시면 더 적합한 모델로 좁혀 드릴게요."
      },
      {
       "model": "Naver AI Briefing",
@@ -3188,7 +3220,9 @@
      {
       "model": "Naver AI Tab",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "stance": "ask",
+      "line": "현재 사용 중인 기종을 알려주시면 체감 성능 차이가 큰 모델로 좁혀 드릴게요."
      },
      {
       "model": "Naver AI Briefing",
@@ -3335,7 +3369,9 @@
      {
       "model": "Naver AI Tab",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "stance": "ask",
+      "line": "생각하시는 예산 범위나 현재 사용 중인 기종을 알려주시면 더 적합한 모델로 좁혀 드릴게요."
      },
      {
       "model": "Naver AI Briefing",
@@ -3499,7 +3535,9 @@
      {
       "model": "Claude Haiku 5.5",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "stance": "keep",
+      "line": "기존 폰을 그대로 쓰면서 요금만 낮추는 방식입니다."
      },
      {
       "model": "Gemini 3.5 Flash-Lite",
@@ -3787,12 +3825,16 @@
      {
       "model": "Google AI Overviews",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "stance": "ask",
+      "line": "현재 쓰는 폰 (화면 크기 불만이나 무게 민감도)"
      },
      {
       "model": "Naver AI Tab",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "stance": "ask",
+      "line": "생각하시는 예산 범위나 현재 사용 중인 기기를 알려주시면 더 적합한 모델로 좁혀 드릴게요."
      },
      {
       "model": "Naver AI Briefing",

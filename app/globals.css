@@ -122,6 +122,7 @@ summary { display: inline-flex; align-items: center; min-height: 2.75rem; color:
 .kept .src b { font-weight: 600; color: var(--red); }
 .kept .src .plain { flex: none; }
 .offer.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.offer.two select { padding: 0 1.75rem 0 .75rem; background-position: right .75rem center; }
 .cost .from.src { margin-top: -.375rem; }
 .gain .bar { position: relative; }
 .gain .bar.lined::after { content: ""; position: absolute; left: var(--mine); top: -.3125rem; width: 2px; height: 1rem; margin-left: -1px; background: var(--ink); }
@@ -149,6 +150,7 @@ summary { display: inline-flex; align-items: center; min-height: 2.75rem; color:
 .bar .short { background: var(--red); }
 .rank .src { display: flex; justify-content: space-between; align-items: center; gap: .75rem; }
 .rank .src a { display: flex; align-items: center; min-height: 2.75rem; }
+.rank .src span a { display: inline; }
 .rank.gain .src { flex-direction: column; align-items: flex-start; gap: 0; padding-top: .5rem; }
 
 .weeks { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
@@ -247,4 +249,69 @@ footer { margin-top: 4rem; padding-block: 2rem 3rem; display: grid; gap: .625rem
   /* 폰이 다 돌아 나온 뒤 화면이 켜진다. */
   .stage svg { opacity: 0; }
   .stage.shown svg { opacity: 1; transition: opacity .5s 1.15s; }
+}
+.notice { padding-top: .75rem; padding-bottom: .75rem; font-size: .9375rem; color: var(--soft); }
+.dots { display: grid; gap: .875rem; margin: 0; padding: 0; list-style: none; }
+.dots p { display: flex; justify-content: space-between; gap: .75rem; margin-bottom: .25rem; font-size: .9375rem; }
+.dots b { flex: none; font-weight: 600; }
+.dots svg { display: block; width: 100%; height: auto; }
+.dots .as-new { fill: #dcdcd9; }
+.dots .as-ask { fill: #8b8f95; }
+.dots .as-keep { fill: var(--ink); }
+.keys { display: grid; gap: .25rem; padding: 0; list-style: none; font-size: .9375rem; }
+.keys li { display: flex; align-items: center; gap: .5rem; }
+.keys li::before { content: ""; width: .5rem; height: .875rem; border-radius: 2px; background: #dcdcd9; }
+.keys .as-ask::before { background: #8b8f95; }
+.keys .as-keep::before { background: var(--ink); }
+.keys b { margin-left: auto; }
+.block.heard figure { margin: 1.25rem 0 0; }
+.block.heard .back { margin-top: 1.75rem; }
+.checkup { outline: none; }
+.checkup .title { padding-top: 1.25rem; }
+.checkup .count { padding-top: 1.25rem; }
+.checkup .count + .title { padding-top: .25rem; }
+.checkup h1 > span { display: block; margin-bottom: .375rem; font-size: 1.0625rem; line-height: 1.5; font-weight: 500; letter-spacing: -.02em; color: var(--soft); }
+.checkup .picker, .checkup .note { margin-top: 1.5rem; }
+.checkup .picker select { margin-top: .5rem; font-weight: 400; }
+.checkup .next .plain { justify-self: center; margin-top: .25rem; }
+.checkup button:disabled { background: var(--face); color: var(--soft); }
+.checkup .why { margin-top: 2.5rem; }
+.checkup .why h2 { font-size: 1.5rem; line-height: 1.38; letter-spacing: -.03em; }
+.wipe { position: fixed; inset: 0; z-index: 10; background: #fff; overscroll-behavior: none; touch-action: none; user-select: none; -webkit-user-select: none; }
+.wipe canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; }
+.wipe > p { position: absolute; inset: 0; display: grid; align-content: center; justify-items: center; padding: 1.25rem; text-align: center; color: var(--soft); }
+.wipe > p b { font-size: 3.5rem; line-height: 1.2; letter-spacing: -.045em; color: var(--ink); }
+.stuck { position: absolute; left: 50%; top: 50%; display: grid; gap: .5rem; width: min(20rem, calc(100% - 2.5rem)); padding: 1.25rem; border-radius: 1.25rem; background: #fff; box-shadow: 0 .25rem 2rem rgb(23 25 28 / .3); transform: translate(-50%, -50%); text-align: center; }
+.stuck strong { padding-bottom: .5rem; }
+.stuck .plain { justify-self: center; }
+.ears { display: flex; justify-content: center; align-items: center; gap: .75rem; height: 11rem; margin-top: 1.75rem; border-radius: 1.25rem; background: var(--face); }
+.ears i { width: 1.25rem; height: calc(1.25rem + 7rem * var(--v)); border-radius: .625rem; background: #c9ccd0; transition: height .08s linear; }
+.ears .on { background: var(--ink); }
+.level { display: block; width: auto; height: 13rem; margin: 1.5rem auto 0; }
+.poses, .marks { margin-top: 1.25rem; }
+.poses li, .marks li { display: flex; justify-content: space-between; align-items: center; min-height: 3rem; font-weight: 500; }
+.poses li + li, .marks li + li { border-top: 1px solid #e6e6e4; }
+.poses li { color: var(--soft); }
+.poses .did { color: var(--ink); }
+.marks b { font-weight: 600; }
+.marks .bad b { color: var(--red); }
+.marks .skip { color: var(--soft); }
+.marks .skip b { font-weight: 400; }
+.counts { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; }
+@media (min-width: 52rem) {
+  .checkup { max-width: 34rem; }
+  .cost { grid-template-areas: "title shelf" "offer shelf" "go shelf" "from shelf"; grid-template-rows: auto auto auto 1fr; }
+  .cost .go { grid-area: go; }
+}
+@media (max-width: 51.99rem) {
+  .cost { gap: 1rem; }
+  .cost .shelf:not(.one) { padding-block: 1rem .75rem; }
+  .cost .shelf:not(.one) img { height: 6.25rem; }
+}
+/* 옆으로 눕혀 화면이 돌아가도 그림과 됐다는 표시가 함께 보이게 한다. */
+@media (orientation: landscape) and (max-height: 30rem) {
+  .at-motion { display: grid; grid-template-columns: auto 1fr; column-gap: 2rem; max-width: none; }
+  .at-motion > * { grid-column: 2; }
+  .at-motion .level { grid-column: 1; grid-row: 1 / 9; height: 80vh; margin: 1rem 0 0; }
+  .at-motion .title p { display: none; }
 }

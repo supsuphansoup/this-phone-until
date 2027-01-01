@@ -208,6 +208,7 @@ export default function Cost({ facts, shelf, said, start, children, quote }: Pro
           </ol>
           {rows.length > few.size && <button type="button" className="quiet" onClick={() => setAll(!all)}>{all ? '줄여서 보기' : `AI가 값을 말한 폰 ${shelf.length}종 모두 보기`}</button>}
           <p className="src">업데이트가 끝나도 폰은 켜지고 되팔 수도 있어요. 이 셈에는 넣지 않았어요. ‘30만 원대’라고 말한 값은 30만 원으로 셈했어요. 접는 폰과, 끝나는 때를 어림해야 하는 아이폰은 줄에서 뺐어요.</p>
+          <p><a className="textlink" href="/checkup">중고폰을 받기 전에 그 폰으로 1분 점검하기</a></p>
         </div>
       </section>
     </>

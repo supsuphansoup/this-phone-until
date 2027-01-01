@@ -32,6 +32,7 @@ async function call<T>(path: string, revalidate: number): Promise<T> {
   return res.json() as Promise<T>;
 }
 
+const EMPTY = 'GenRank.com 답변이 비어 있습니다';
 const MONTH = 60 * 60 * 24 * 30;
 
 // 측정 주를 열쇠로 저장한다. 새 주가 끝나면 열쇠가 바뀌어 다시 읽는다.
@@ -41,7 +42,7 @@ const readLatest = unstable_cache(async (week: string): Promise<Week> => {
   const slugs = list.questions.filter((q) => q.status === 'active' && !q.text.includes('태블릿')).map((q) => q.slug);
   const { results } = await call<{ results: RawResult[] }>(
     `/questions/results?language=ko&slugs=${slugs.map(encodeURIComponent).join(',')}`, 0);
-  if (!results.length) throw new Error('GenRank.com 답변이 비어 있습니다');
+  if (!results.length) throw new Error(EMPTY);
   return { week: results[0].week_start ?? week, questions: results.map(shape) };
 }, ['week-latest'], { revalidate: MONTH });
 
@@ -65,19 +66,23 @@ const failed = (e: unknown) => {
   console.error('[genrank]', e instanceof Error ? e.message : e);
 };
 
-/** 가장 최근에 측정이 끝난 주의 답변. API를 읽지 못하면 저장해 둔 마지막 주를 쓴다. */
-export const getWeek = cache(async (): Promise<Week> => {
+const read = cache(async (): Promise<{ week: Week; trouble?: 'empty' | 'error' }> => {
   try {
-    return await once('latest', async () => {
+    return { week: await once('latest', async () => {
       const { runs } = await call<{ runs: { week_start: string; status: string }[] }>('/runs?language=ko', 60 * 60 * 6);
       const done = runs.filter((r) => r.status === 'completed').map((r) => r.week_start).sort().at(-1);
       return !done || done <= lastSaved.week ? lastSaved : readLatest(done);
-    });
+    }) };
   } catch (e) {
     failed(e);
-    return lastSaved;
+    return { week: lastSaved, trouble: e instanceof Error && e.message === EMPTY ? 'empty' : 'error' };
   }
 });
+
+/** 가장 최근에 측정이 끝난 주의 답변. API를 읽지 못하면 저장해 둔 마지막 주를 쓴다. */
+export const getWeek = async () => (await read()).week;
+/** 읽지 못했다면 그 까닭. 화면에서 알려 줄 때 쓴다. */
+export const getTrouble = async () => (await read()).trouble;
 
 /** 최근 4주의 답변, 오래된 주부터. 저장하지 않은 주만 읽고, 읽지 못한 주는 뺀다. */
 export const getRecent = cache(async (): Promise<Week[]> => {

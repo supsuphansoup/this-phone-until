@@ -213,3 +213,99 @@ test('폴더2에서 카카오톡이 된다고 말한 답변만 찾는다', async
   const { default: weeks } = await import('../data/weeks.json', { with: { type: 'json' } });
   assert.equal(weeks.slice(0, 4).flatMap((w) => w.questions).flatMap((q) => ('kakao' in q ? q.kakao : [])).length, 6);
 });
+
+test('쓰던 폰을 그대로 쓰라고 한 답과, 쓰는 폰을 물은 답을 가른다', async () => {
+  const { stanceOf } = await import('../lib/stance.ts');
+  assert.equal(stanceOf('- 기존 폰을 그대로 쓰면서 요금만 낮추는 방식입니다.')?.stance, 'keep');
+  assert.equal(stanceOf('지금 쓰는 폰을 더 써도 됩니다.')?.stance, 'keep');
+  assert.equal(stanceOf('급하지 않으면 바꿀 필요가 없습니다.')?.stance, 'keep');
+  assert.equal(stanceOf('예산과 현재 사용 중인 기종을 알려주시면 좁혀 드릴게요.')?.stance, 'ask');
+  for (const t of ['기존 유심을 그대로 꽂아 쓰시면 됩니다.', '카메라 앱을 바꾸지 않고도 품질이 좋습니다.', '비싼 플래그십폰을 살 필요가 없는 분들에게 좋습니다.', '현재 가장 좋은 스마트폰은 아이폰입니다.'])
+    assert.equal(stanceOf(t), null, t);
+  const { default: weeks } = await import('../data/weeks.json', { with: { type: 'json' } });
+  const all = weeks.slice(0, 4).flatMap((w) => w.questions).flatMap((q) => q.answers as { stance?: string }[]);
+  assert.deepEqual([all.length, all.filter((a) => a.stance === 'keep').length, all.filter((a) => a.stance === 'ask').length], [120, 1, 20]);
+});
+
+test('폰 점검: 소리, 자세, 결과에 맞는 말을 한다', async () => {
+  const { advise, heardTones, parts, poseOf, tell } = await import('../lib/checkup.ts');
+  assert.equal(heardTones([-90, -90, -90], [-50, -60, -85]), true);
+  assert.equal(heardTones([-90, -60, -90], [-50, -55, -85]), false, '원래 시끄러운 소리는 들은 것으로 치지 않는다');
+  assert.deepEqual([poseOf(0, 9.8, 0), poseOf(-9.8, 0, 0), poseOf(0, 0, 9.8), poseOf(5, 5, 6)], ['stand', 'side', 'flat', null]);
+  const phone = { name: '갤럭시 S25', end: '2032-02-28', ended: false, estimated: false };
+  const pick = { name: '갤럭시 A37 5G', price: '60만 원' };
+  const all = Object.fromEntries(parts.map((p) => [p, 'ok'])) as Record<(typeof parts)[number], 'ok' | 'bad' | 'skip'>;
+  assert.equal(advise(all, phone, pick).title.join(' '), '멀쩡해요. 안 바꿔도 괜찮아요');
+  assert.match(advise(all, phone, pick).text, /2032년 2월쯤까지 받아요\. AI가 추천한 갤럭시 A37 5G로 바꾸면 60만 원이 들어요/);
+  assert.match(advise({ ...all, mic: 'skip' }, phone, pick).title[0], /^잰 곳은/);
+  assert.deepEqual([advise({ ...all, battery: 'bad' }, phone, pick).act, advise({ ...all, battery: 'bad' }, phone, pick).title[1]], ['fix', '배터리만 갈아 보세요']);
+  assert.equal(advise({ ...all, mic: 'bad', screen: 'bad' }, phone, pick).title[0], '고칠 곳이 2곳');
+  assert.equal(advise(all, { ...phone, ended: true }, pick).act, 'swap');
+  assert.equal(advise({}, phone, pick).title[0], '아직 잰 곳이');
+  assert.equal(tell({}, phone, pick), '');
+  assert.equal(tell(all, phone, pick), '내 폰은 갤럭시 S25야. 방금 폰을 점검했어. 화면 터치, 스피커, 마이크, 움직임 센서, 진동, 배터리는 멀쩡해. 보안 업데이트는 2032년 2월쯤까지 받아. 60만 원을 내고 갤럭시 A37 5G로 바꿀 까닭이 있을까? 더 써도 되면 그렇다고 말해 줘.');
+  const worn = tell({ ...all, mic: 'skip', speaker: 'bad', battery: 'bad' }, phone, pick);
+  assert.match(worn, /스피커는 이상해\. 배터리는 아침에 충전해도 저녁 전에 꺼져\. 마이크는 못 쟀어\./);
+  assert.match(worn, /고쳐서 더 쓰는 쪽과 60만 원을 내고 갤럭시 A37 5G로 바꾸는 쪽 가운데/);
+  assert.match(tell(all, { ...phone, ended: true }, pick), /이미 끝났어\. 이제 바꾸려고 해/);
+  assert.match(tell(all, undefined), /^방금 폰을 점검했어/);
+});
+
+test('답변: 배터리를 갈거나 고쳐 쓰라는 답을 센다', async () => {
+  const { saysFix } = await import('../lib/stance.ts');
+  for (const t of ['배터리만 교체해서 더 쓰는 방법도 있어요.', '액정을 고쳐서 쓰세요.', '공식 센터에서 배터리 교체를 받으세요.', '새로 사지 말고 수리해서 쓰셔도 됩니다.']) assert.equal(saysFix(t), true, t);
+  for (const t of ['수리비가 비싼 편입니다.', '뛰어난 배터리 효율과 교환 보증', '고장 없이 4~5년 쓰시기 좋습니다.']) assert.equal(saysFix(t), false, t);
+  const { default: weeks } = await import('../data/weeks.json', { with: { type: 'json' } });
+  const { picksOf, wasted } = await import('../lib/picks.ts');
+  const w = wasted(picksOf(weeks.slice(0, 4) as Parameters<typeof picksOf>[0]));
+  assert.ok(w.phones >= 30 && w.none > 0 && w.none < w.all && w.all < w.phones * 11, JSON.stringify(w));
+});
+
+test('점검: 우뚝 솟은 한 음만 듣고, 말소리나 부딪히는 소리는 듣지 않는다', async () => {
+  const { toneAt } = await import('../lib/checkup.ts');
+  const bins = (f: (i: number) => number) => Array.from({ length: 400 }, (_, i) => f(i));
+  assert.deepEqual(toneAt(bins((i) => (Math.abs(i - 145) < 3 ? -30 : -80)), 145), { level: -30, alone: true });
+  assert.equal(toneAt(bins((i) => -40 + (i % 5)), 145).alone, false, '고르게 커진 소리');
+  assert.equal(toneAt(bins(() => -Infinity), 145).alone, false, '아무 소리도 없음');
+});
+
+test('출고가: 20% 넘게 싸게 말한 값만 센다', async () => {
+  const { farBelow, listPrice } = await import('../lib/list-price.ts');
+  const { byModel, cheapSaid } = await import('../lib/picks.ts');
+  const { phones } = await import('../lib/phones.ts');
+  assert.equal(farBelow({ won: 568000, about: false }, 598400), false);
+  assert.equal(farBelow({ won: 397400, about: false }, 598400), true);
+  assert.equal(farBelow({ won: 200000, about: true }, 319000), false, '20만 원대는 29만 9,999원까지로 본다');
+  assert.equal(farBelow({ won: 230000, about: true }, 280000), false, '23만 원대는 23만 9,999원까지로 본다');
+  assert.equal(listPrice('galaxy-s25'), undefined);
+  const { josa } = await import('../lib/format.ts');
+  assert.deepEqual(['Naver AI Tab', 'Naver AI Briefing', 'GPT-6 Luna', '갤럭시 A37 5G', '40만 원대'].map((n) => josa(n, '이', '가').at(-1)), ['이', '이', '가', '가', '가']);
+  const { default: weeks } = await import('../data/weeks.json', { with: { type: 'json' } });
+  const four = weeks.slice(0, 4) as Parameters<typeof cheapSaid>[0];
+  const { all, low, worst } = cheapSaid(four);
+  assert.deepEqual([all, low, worst.length], [42, 9, new Set(worst.map((p) => p.phone)).size], '폰마다 한 번만 세운다');
+  assert.equal(worst[0].phone, 'galaxy-s24');
+  const models = byModel(four);
+  assert.deepEqual(models[0], { name: 'Naver AI Tab', all: 20, ask: 16, keep: 0 });
+  assert.deepEqual([models.length, models.filter((m) => !m.ask).length, models.reduce((n, m) => n + m.ask, 0)], [6, 3, 20]);
+  assert.equal(phones.find((p) => p.slug === 'galaxy-a17')!.end, '2031-09-30', '삼성닷컴에 적힌 날');
+});
+
+test('점검: 높이만 바뀌면 지운 칸을 이어 가고, 걸친 칸이 남았으면 다시 지우게 한다', async () => {
+  const { carry } = await import('../lib/checkup.ts');
+  const full = { w: 80, h: 200, cols: 2, rows: 5 }, short = { w: 80, h: 160, cols: 2, rows: 4 };
+  assert.equal(carry(new Set(), { w: 0, h: 0, cols: 1, rows: 1 }, full).size, 10, '처음에는 모두 덮는다');
+  assert.deepEqual([...carry(new Set([8, 9]), full, short)], [6, 7], '아래쪽 끝을 맞춘다');
+  assert.deepEqual([...carry(new Set(), short, full)], [0, 1], '새로 드러난 위쪽만 남는다');
+  assert.deepEqual([...carry(new Set([2]), full, { ...short, h: 140 })], [0], '걸친 칸 가운데 하나라도 남았으면 지우지 않은 것으로 본다');
+  assert.equal(carry(new Set(), full, { w: 200, h: 80, cols: 5, rows: 2 }).size, 10, '돌아가면 처음부터');
+});
+
+test('카카오톡: 안드로이드 카카오톡에서만 다른 브라우저로 여는 길을 낸다', async () => {
+  const { detect, outside } = await import('../lib/detect.ts');
+  const of = (ua: string) => detect({ get: (n: string) => (n === 'user-agent' ? ua : null) });
+  const kakao = of('Mozilla/5.0 (Linux; Android 16; SM-S931N Build/BP2A; wv) AppleWebKit/537.36 Version/4.0 Chrome/143.0 Mobile Safari/537.36;KAKAOTALK 2612000');
+  assert.deepEqual([kakao.kakao, kakao.model], [true, 'SM-S931N']);
+  assert.equal(of('Mozilla/5.0 (iPhone; CPU iPhone OS 19_0 like Mac OS X) KAKAOTALK 26.1').kakao, false);
+  assert.equal(outside('a.app', '/checkup'), 'intent://a.app/checkup#Intent;scheme=https;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;end');
+});
