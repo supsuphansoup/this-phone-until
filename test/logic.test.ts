@@ -148,3 +148,68 @@ test('저장해 둔 4주의 답변: 끝난 폰이 나온 답마다 원문 문장
   for (const p of e.phones) for (const s of p.seen) assert.deepEqual(s.says.map((x) => x.model), s.models);
   assert.equal(sampleOf(weeks as Parameters<typeof sampleOf>[0])?.ended, 2);
 });
+
+test('AI 답변에서 폰 값을 읽고, 다른 폰의 값과 할인액은 거른다', async () => {
+  const { pricesIn } = await import('../lib/price.ts');
+  const read = (t: string) => pricesIn(t).map((p) => [p.phone, p.won, p.about, p.used]);
+  assert.deepEqual(read('- **중고 갤럭시 S23**: S급 기준으로 30만 원대로 살 수 있어요.'), [['galaxy-s23', 300000, true, true]]);
+  assert.deepEqual(read('예산 30만 원대: 갤럭시 A17 LTE — 출고가 31만 9,000원'), [['galaxy-a17', 319000, false, false]]);
+  assert.deepEqual(read('| 갤럭시 A18 | LTE | 128GB | 29만 9천 원 |'), [['galaxy-a18', 299000, false, false]]);
+  assert.deepEqual(read('25만 원대에 128GB를 갖췄고, 5G가 필요하면 39만 원대의 갤럭시 A37이 대안입니다.'), [['galaxy-a37-5g', 390000, true, false]]);
+  assert.deepEqual(read('갤럭시 S24 FE는 출고가보다 50만 원 이상 낮은 가격에 거래됩니다.'), []);
+  assert.deepEqual(read('갤럭시 A25/A35급 (30만 원대)'), []);
+  assert.deepEqual(read('갤럭시 폴더2는 월 5,000~10,000원 요금제로 쓸 수 있어요.'), []);
+});
+
+test('한 달 값으로 견준다: 살 때 더 비싼데 한 달로는 비슷한 폰을 세우고 흥정 기준을 낸다', async () => {
+  const { bargain, judge } = await import('../lib/cost-rules.ts');
+  const { josa } = await import('../lib/format.ts');
+  const o = (slug: string, won: number, monthsLeft: number) => ({ slug, name: slug, won, monthsLeft, month: perMonth(won, monthsLeft) });
+  const shelf = [o('a17', 319000, 56), o('fe', 1045000, 80), o('plus', 1563240, 74), o('ultra', 2147300, 74)];
+  const s23 = judge(300000, 14, 's23', shelf);
+  assert.deepEqual([s23.kind, s23.month, s23.other?.slug], ['same', 21400, 'plus']);
+  assert.deepEqual([judge(300000, 5, 's23', shelf).kind, judge(200000, 56, 'x', shelf).kind, judge(400000, 49, 'x', shelf).kind], ['over', 'low', 'plain']);
+  assert.deepEqual([bargain(21400, 14, 's23', shelf)?.won, bargain(21400, 14, 's23', shelf)?.other.slug], [180000, 'fe']);
+  assert.equal(bargain(5700, 56, 'a17', shelf), null);
+  assert.deepEqual([josa('갤럭시 A18', '과', '와'), josa('갤럭시 S26 FE', '과', '와'), josa('갤럭시 S26 플러스', '은', '는'), josa('갤럭시 A37 5G', '은', '는')], ['갤럭시 A18과', '갤럭시 S26 FE와', '갤럭시 S26 플러스는', '갤럭시 A37 5G는']);
+});
+
+test('중고 판매글에서 폰과 파는 값을 읽는다', async () => {
+  const { readListing } = await import('../lib/listing.ts');
+  const r = (t: string) => { const l = readListing(t); return [l.phone, l.won]; };
+  assert.deepEqual(r('갤럭시 S23 256GB 팝니다\n28만원 네고 1만원 가능\n010-1234-5678'), ['galaxy-s23', 280000]);
+  assert.deepEqual(r('S23울트라 512 블랙 자급제 상태 S급이에요. 배터리 효율 좋고 박스와 케이스 드려요. 출고가 159만원, 판매가 52.5만'), ['galaxy-s23-ultra', 525000]);
+  assert.deepEqual(r('아이폰15프로 256기가 판매합니다 780,000원 택배비 4,000원'), ['iphone-15-pro', 780000]);
+  assert.deepEqual(r('A35 5G 직거래 180000'), ['galaxy-a35-5g', 180000]);
+  assert.deepEqual(r('갤럭시 A17 5000mAh 배터리, 연락 01012345678'), ['galaxy-a17', undefined]);
+  assert.deepEqual(r('폰 정리해요 갤럭시 S24 네고 없이 45만원, 케이스 1만원'), ['galaxy-s24', 450000]);
+  assert.deepEqual(r('자전거 팝니다 5만원'), [undefined, 50000]);
+});
+
+test('담아 둔 매물은 한 달로 싼 순서로 세우고, 남은 달이 줄면 오른 값을 알려 준다', async () => {
+  const { keep, lineUp, parseKept } = await import('../lib/kept.ts');
+  const list = keep(keep(keep([], { phone: 's23', won: 280000, month: 20000 }), { phone: 'a17', won: 250000, month: 4500 }), { phone: 's23', won: 280000, month: 20000 });
+  assert.equal(list.length, 2);
+  const lined = lineUp([...list, { phone: 'old', won: 50000, month: 50000 }], (s) => ({ s23: 13, a17: 56, old: 0 })[s]!);
+  assert.deepEqual(lined.map((k) => [k.phone, k.rose]), [['a17', 0], ['s23', 1500], ['old', 0]]);
+  assert.deepEqual(parseKept('{깨짐', () => true), []);
+  assert.equal(parseKept('[{"phone":"a17","won":1,"month":1},{"phone":"없음","won":1,"month":1},null]', (s) => s === 'a17').length, 1);
+});
+
+test('바꾸면 늘거나 주는 기간과, 한 달 느는 데 드는 값', async () => {
+  const { spell, swap } = await import('../lib/swap.ts');
+  assert.deepEqual(swap(61, 63, 598400), { gain: 2, each: 299200 });
+  assert.deepEqual(swap(61, 56, 319000), { gain: -5, each: null });
+  assert.deepEqual([2, 5, 14, 63].map(spell), ['두 달', '5개월', '1년 2개월', '5년 3개월']);
+});
+
+test('폴더2에서 카카오톡이 된다고 말한 답변만 찾는다', async () => {
+  const { kakaoClaim } = await import('../lib/kakao.ts');
+  assert.equal(kakaoClaim('- 갤럭시 폴더2는 카카오톡도 쓸 수 있다고 소개되어 있습니다.'), '갤럭시 폴더2는 카카오톡도 쓸 수 있다고 소개되어 있습니다.');
+  assert.match(kakaoClaim('**갤럭시 폴더2**\n* 버튼이 있어요.\n* 카카오톡 설치도 가능해요.')!, /설치도 가능/);
+  assert.equal(kakaoClaim('갤럭시 폴더2는 이제 카카오톡 지원이 안 돼요.'), null);
+  assert.equal(kakaoClaim('스타일폴더2는 카카오톡도 가능해요.'), null);
+  assert.equal(kakaoClaim('갤럭시 폴더2는 버튼이 커요.\n갤럭시 A17은 카카오톡도 쓸 수 있어요.'), null);
+  const { default: weeks } = await import('../data/weeks.json', { with: { type: 'json' } });
+  assert.equal(weeks.slice(0, 4).flatMap((w) => w.questions).flatMap((q) => ('kakao' in q ? q.kakao : [])).length, 6);
+});

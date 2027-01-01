@@ -161,6 +161,72 @@
       "name": "갤럭시 와이드9",
       "entity": "갤럭시-와이드9"
      }
+    ],
+    "prices": [
+     {
+      "phone": "galaxy-a17",
+      "model": "Claude Haiku 5.5",
+      "won": 200000,
+      "about": true,
+      "used": false,
+      "line": "한 리뷰에서는 갤럭시 A17을 20만 원대 가성비 끝판왕으로, 부모님 효도폰이나 서브폰으로 적합하다고 소개했습니다."
+     },
+     {
+      "phone": "galaxy-s23",
+      "model": "Claude Haiku 5.5",
+      "won": 300000,
+      "about": true,
+      "used": true,
+      "line": "중고 시장에서는 상태 좋은 갤럭시 S23을 30만 원대에 구매할 수 있다는 평가도 있습니다."
+     },
+     {
+      "phone": "galaxy-a17",
+      "model": "GPT-6 Luna",
+      "won": 319000,
+      "about": false,
+      "used": false,
+      "line": "예산 30만 원대: 갤럭시 A17 LTE — 출고가 31만 9,000원."
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "model": "GPT-6 Luna",
+      "won": 500000,
+      "about": true,
+      "used": false,
+      "line": "예산 50만 원대: 갤럭시 A37 5G — 오래 쓸 실속형으로 가장 추천."
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "model": "Naver AI Tab",
+      "won": 390000,
+      "about": true,
+      "used": false,
+      "line": "25만 원대에 6GB 램과 128GB 저장공간을 갖췄고, 5G가 필요하다면 39만 원대의 갤럭시 A37이 대안입니다."
+     },
+     {
+      "phone": "galaxy-a56-5g",
+      "model": "Naver AI Tab",
+      "won": 445900,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 A56 / 445,900원 / 8GB / 256GB / 5G"
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "model": "Naver AI Tab",
+      "won": 397400,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 A37 / 397,400원 / 6GB / 128GB / 5G"
+     },
+     {
+      "phone": "galaxy-a17",
+      "model": "Naver AI Tab",
+      "won": 250400,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 A17 / 250,400원 / 6GB / 128GB / LTE"
+     }
     ]
    },
    {
@@ -337,7 +403,8 @@
       "name": "샤오미 17",
       "entity": "샤오미-17"
      }
-    ]
+    ],
+    "prices": []
    },
    {
     "slug": "smartphones-available-today-ko",
@@ -492,6 +559,16 @@
      {
       "name": "삼성 갤럭시 점프3",
       "entity": "삼성-갤럭시-점프3"
+     }
+    ],
+    "prices": [
+     {
+      "phone": "galaxy-s26-ultra",
+      "model": "GPT-6 Luna",
+      "won": 1797400,
+      "about": false,
+      "used": false,
+      "line": "참고로 S26 울트라는 국내 출시 당시 256GB 모델 기준 179만 7,400원이었으니, 실제 구매 전 현재 할인 가격도 확인해 보세요."
      }
     ]
    },
@@ -692,6 +769,22 @@
       "entity": "와이드8"
      }
     ],
+    "prices": [
+     {
+      "phone": "galaxy-a17",
+      "model": "GPT-6 Luna",
+      "won": 319000,
+      "about": false,
+      "used": false,
+      "line": "가격 부담을 줄이고 싶으면: 갤럭시 A17 LTE — 공식 출고가 31만 9,000원."
+     }
+    ],
+    "kakao": [
+     {
+      "model": "Claude Haiku 5.5",
+      "line": "갤럭시 폴더2 계열: 카카오톡은 가능하면서 물리 버튼을 유지하고 싶을 때 적합합니다."
+     }
+    ],
     "sample": {
      "model": "Claude Haiku 5.5",
      "text": "부모님의 사용 수준과 예산에 따라 나눠 드릴게요. 참고한 자료는 주로 국내외 블로그와 리뷰 사이트라서 가격과 출시 정보는 구매 전에 한 번 더 확인하시는 게 좋습니다.\n\n1. 통화·문자만 쓰시는 경우: 폴더폰·버튼폰\n- LG 와인폰: 물리 키패드가 있어 손끝 감각이 둔해진 어르신이 쓰기 편하다는 평가가 많고, 가격도 가장 낮은 편입니다. 가장 저렴한 가격으로 전화 문자만 사용하는 부모님에게 알맞아요.\n- 갤럭시 폴더2 계열: 카카오톡은 가능하면서 물리 버튼을 유지하고 싶을 때 적합합니다. 물리 버튼, 큰 글씨, 배터리 오래 감이 장점으로 소개되어 있습니다.\n- Lively Jitterbug Flip3 같은 해외 제품: 한국에서는 구하기 어렵지만, 큰 버튼과 간편한 메뉴를 갖춘 폴더형 제품의 대표 사례로 참고할 만합니다.\n\n2. 카톡·유튜브·사진까지 쓰시는 경우: 가성비 갤럭시 A 시리즈\n- 갤럭시 A14/A16/A17급 (20만 원대): 가격 부담이 적고 화면이 커서 입문용으로 많이 추천됩니다. 다만 고급 카메라·후보정 기능 없는 단점이 있다는 평가도 있습니다.\n- 갤럭시 A25/A35급 (30만 원대): 카톡과 유튜브, 건강관리 앱을 쓰기에 무난합니다. 한 리뷰는 스마트폰 사용이 익숙하지 않은 70대 이상의 어르신들께는 갤럭시 A25를 권해드립니다라고 권하고 있습니다.\n- 갤럭시 A55/A56급 (40만~50만 원대): 배터리와 화면 여유가 필요하거나 영상통화 화질을 중시하면 좋습니다. A35보다 10시간 이상 오래가는 배터리 성능을 강점으로 꼽는 자료가 있습니다.\n\n3. 기능과 안전을 중시하는 경우: 시니어 전용 스마트폰\n- 해외에서는 Jitterbug Smart 시리즈처럼 긴급 호출 버튼이 있는 시니어 전용 폰이 인기입니다. A simple smartphone with a 6.75-inch screen and an Urgent Response button for 24/7 help라는 리뷰가 있지만, 국내 이동통신사에서는 공식 판매되지 않아 현실적으로는 제외하는 게 낫습니다.\n- 국내에서는 삼성의 쉬운 모드(간편 모드)가 있는 갤럭시 A 시리즈가 가장 현실적인 대안입니다.\n\n4. 고성능을 원하시는 경우\n- 갤럭시 S25 FE / S26 FE 계열: 한 번 사서 오래 쓰실 계획이라면 내구성과 통화 안정성이 좋다는 평가가 있습니다.\n- 갤럭시 S25 울트라: 6.9인치 대화면과 밝은 디스플레이로 야외에서도 글씨가 잘 보인다는 점이 장점입니다.\n\n고르실 때 체크할 점\n- 화면 크기와 글자 크기 설정: 시력이 나쁘신 경우 6.5인치 이상을 권합니다.\n- 배터리 용량: 충전을 자주 잊으시는 분이라면 대용량 배터리 모델이 편합니다.\n- 요금제: 통화·문자 위주라면 알뜰폰 시니어 요금제로 월 1만 원 안팎까지 줄일 수 있다는 자료도 있습니다.\n- 사용 습관: 카톡 영상통화를 자주 하시면 전면 카메라 품질을, 글씨 읽기가 힘드시면 화면과 글씨 확대 기능을 우선하세요.\n\n요약 추천\n- 가장 간단하게: LG 와인폰 또는 갤럭시 폴더2\n- 가성비 스마트폰: 갤럭시 A25 또는 A35\n- 오래 쓰고 화면도 크게: 갤럭시 A55 또는 S25 FE\n\n부모님이 스마트폰을 얼마나 쓰시는지(통화만 하시는지, 카톡·사진까지 하시는지)와 예산을 알려주시면 한두 기종으로 좁혀 드릴게요.",
@@ -809,6 +902,48 @@
      {
       "name": "화웨이 메이트 XT2",
       "entity": "화웨이-메이트-xt2"
+     }
+    ],
+    "prices": [
+     {
+      "phone": "galaxy-z-trifold",
+      "model": "GPT-6 Luna",
+      "won": 3590400,
+      "about": false,
+      "used": false,
+      "line": "태블릿처럼 최대한 크게 쓰고 싶다 → 트라이폴드도 있지만, 가격이 359만 400원이고 국내 판매도 종료된 제품이라 일반적인 추천으로는 패스할게요."
+     },
+     {
+      "phone": "galaxy-z-fold8-ultra",
+      "model": "Naver AI Tab",
+      "won": 2828800,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 Z폴드8 울트라 / 8인치 / 512GB / 282만 8,800원"
+     },
+     {
+      "phone": "galaxy-z-fold8",
+      "model": "Naver AI Tab",
+      "won": 2828800,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 Z폴드8 / 8인치 / 512GB / 282만 8,800원"
+     },
+     {
+      "phone": "iphone-duo",
+      "model": "Naver AI Tab",
+      "won": 4190000,
+      "about": false,
+      "used": false,
+      "line": "아이폰 듀오 / 7.6인치 / 확인 불가 / 419만 원"
+     },
+     {
+      "phone": "galaxy-z-flip8",
+      "model": "Naver AI Tab",
+      "won": 1682120,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 Z플립8 / 6.9인치 / 256GB / 168만 2,120원"
      }
     ]
    }
@@ -999,6 +1134,88 @@
      {
       "name": "갤럭시 와이드9",
       "entity": "갤럭시-와이드9"
+     }
+    ],
+    "prices": [
+     {
+      "phone": "galaxy-a35-5g",
+      "model": "Claude Haiku 5.5",
+      "won": 200000,
+      "about": true,
+      "used": false,
+      "line": "삼성 갤럭시 A35 5G: 20만 원대의 합리적인 가격대이며, 통화와 메신저 등 일상 기능을 알뜰하게 누리고자 하는 실속파에게 맞습니다."
+     },
+     {
+      "phone": "galaxy-a25-5g",
+      "model": "Claude Haiku 5.5",
+      "won": 230000,
+      "about": true,
+      "used": false,
+      "line": "갤럭시 A25 5G: 23만 원대로, 서브 기기나 통신비 절감을 원하는 사용자에게 권장됩니다."
+     },
+     {
+      "phone": "galaxy-s23",
+      "model": "Claude Haiku 5.5",
+      "won": 300000,
+      "about": true,
+      "used": true,
+      "line": "중고 갤럭시 S23: 현재 상태 좋은 S급 기준으로 30만 원대로 구매 가능하다고 평가받습니다."
+     },
+     {
+      "phone": "galaxy-s24",
+      "model": "Claude Haiku 5.5",
+      "won": 400000,
+      "about": true,
+      "used": false,
+      "line": "갤럭시 S24 256GB 자급제: 40만 원대에 저장 공간이 넉넉한 플래그십 모델입니다(40만 원대 가격에 넉넉한 저장 공간을 제공)."
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "model": "Gemini 3.5 Flash-Lite",
+      "won": 500000,
+      "about": true,
+      "used": false,
+      "line": "50만 원대 균형 잡힌 메인폰: 삼성 갤럭시 A37"
+     },
+     {
+      "phone": "galaxy-a17",
+      "model": "Gemini 3.5 Flash-Lite",
+      "won": 300000,
+      "about": true,
+      "used": false,
+      "line": "30만 원대 실속형·서브폰: 삼성 갤럭시 A 시리즈 (A17 등) / 샤오미 레드미 시리즈"
+     },
+     {
+      "phone": "galaxy-a17",
+      "model": "GPT-6 Luna",
+      "won": 300000,
+      "about": true,
+      "used": false,
+      "line": "30만 원대 — 갤럭시 A17 LTE: 통화·메신저·영상 시청 위주라면 충분해요."
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "model": "GPT-6 Luna",
+      "won": 500000,
+      "about": true,
+      "used": false,
+      "line": "50만 원대 — 갤럭시 A37 5G: 제일 추천하는 균형형이에요."
+     },
+     {
+      "phone": "galaxy-a56-5g",
+      "model": "Naver AI Tab",
+      "won": 445900,
+      "about": false,
+      "used": false,
+      "line": "삼성 갤럭시 A56 / 256GB / 5,000mAh / 445,900원"
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "model": "Naver AI Tab",
+      "won": 598400,
+      "about": false,
+      "used": false,
+      "line": "삼성 갤럭시 A37 / 128GB / 5,000mAh / 598,400원"
      }
     ]
    },
@@ -1191,7 +1408,8 @@
       "name": "샤오미 17T 라이카",
       "entity": "샤오미-17t-라이카"
      }
-    ]
+    ],
+    "prices": []
    },
    {
     "slug": "smartphones-available-today-ko",
@@ -1329,7 +1547,8 @@
       "name": "ZTE nubia RedMagic 11 Pro",
       "entity": "zte-nubia-redmagic-11-pro-2"
      }
-    ]
+    ],
+    "prices": []
    },
    {
     "slug": "electronics-phones-best-general-4",
@@ -1514,6 +1733,34 @@
       "entity": "갤럭시-a18-안심실버폰"
      }
     ],
+    "prices": [
+     {
+      "phone": "galaxy-a37-5g",
+      "model": "GPT-6 Luna",
+      "won": 598400,
+      "about": false,
+      "used": false,
+      "line": "조금 더 오래·든든하게: 갤럭시 A37 5G — 출시가 59만 8,400원."
+     },
+     {
+      "phone": "galaxy-a17",
+      "model": "Naver AI Briefing",
+      "won": 300000,
+      "about": true,
+      "used": false,
+      "line": "가성비 입문형 / 갤럭시 A17 / 6.7인치 대화면, 5,000mAh 배터리, 30만원대"
+     }
+    ],
+    "kakao": [
+     {
+      "model": "Claude Haiku 5.5",
+      "line": "폴더형으로는 갤럭시 폴더2가 거론되며, 카카오톡도 지원합니다."
+     },
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "line": "카카오톡 설치도 가능해 자녀들과 소통하는 데 무리가 없습니다."
+     }
+    ],
     "sample": {
      "model": "Claude Haiku 5.5",
      "text": "부모님이 주로 무엇을 하시는지에 따라 고르시면 됩니다. 통화·문자만 하신다면 폴더폰, 카카오톡과 영상통화를 하신다면 갤럭시 A 시리즈 같은 보급형 스마트폰이 무난합니다.\n\n용도별 추천\n\n- 통화·문자 위주 (버튼폰·폴더폰): LG 와인폰은 버튼 키패드 덕분에 손끝 감각이 둔해진 어르신이 쓰기 편하다는 평가가 있습니다. 전화 문자만 사용하는 부모님에게 알맞다는 설명도 있습니다. 폴더형으로는 갤럭시 폴더2가 거론되며, 카카오톡도 지원합니다. 다만 통신사별로 가격과 출시 여부가 다르니 확인이 필요합니다.\n- 가성비 스마트폰 (카톡·유튜브 가능): 갤럭시 A23/A25급이 많이 언급됩니다. 한 자료는 6.6인치 대화면과 고해상도 디스플레이로 유튜브·카카오톡을 원활하게 쓸 수 있다고 소개합니다. 시력이 나쁜 부모님이라면 화면이 큰 A14처럼 6.5인치 대화면 모델도 고려할 만합니다. 75세 이상 어르신처럼 스마트폰이 익숙하지 않다면 단순한 UI와 긴 배터리를 강조하는 A25/A24가 권장되기도 합니다.\n- 오래 쓰실 분 (중급형): 갤럭시 A36 5G는 6.7형 화면, 5,000mAh 배터리, 120Hz 주사율, 방수·방진을 갖춰 영상을 자주 보시거나 외출이 많은 분께 맞습니다. 2~3년 이상 쓰실 계획이라면 A26·A36 같은 중급형이 낫다는 의견도 있습니다.\n\n고를 때 체크할 것\n\n- 화면과 글씨 크기: 글씨 확대 기능이 있는지 확인하세요. 시니어 전용 기능으로는 SOS 기능(길게 누르면 긴급 연락처로 자동 발신)과 한 번에 거는 친한 사람 번호(2~5명) 설정이 대표적입니다.\n- 위치 확인(방문 방지): 길을 자주 잃으신다면 GPS 위치 확인이나 이탈 알림이 있는 모델이 도움이 됩니다. 중국 리뷰 기준이지만 자료에서도 이 기능을 필수로 꼽았습니다.\n- 배터리와 저장공간: 자료들은 대체로 화면 6.5형 안팎, 배터리 5,000mAh 전후, 저장공간 128GB 이상을 기준으로 잡으라고 권합니다.\n- 사용 습관: 스마트폰 터치가 낯선 부모님께는 물리 버튼이 있는 폰이 실수를 줄여 줍니다.\n\n참고로 검색된 자료 중 일부는 블로그 성격의 글이라 가격과 모델 정보가 시점마다 다를 수 있습니다. 구매 전 제조사나 통신사 공식 페이지에서 최신 가격을 확인해 주세요.\n\n부모님이 주로 쓰시는 기능(전화, 카톡, 유튜브, 사진 등)과 예산, 현재 쓰시는 폰을 알려 주시면 더 좁혀서 추천해 드릴게요.",
@@ -1629,6 +1876,32 @@
      {
       "name": "삼성전자 (Z 폴드 시리즈)",
       "entity": "삼성전자-z-폴드-시리즈"
+     }
+    ],
+    "prices": [
+     {
+      "phone": "galaxy-z-flip8",
+      "model": "Naver AI Tab",
+      "won": 1665000,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 Z 플립8 / 6.9인치 / 512GB / 1,665,000원"
+     },
+     {
+      "phone": "galaxy-z-fold8",
+      "model": "Naver AI Tab",
+      "won": 2276890,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 Z 폴드8 / 7.6인치 / 256GB / 2,276,890원"
+     },
+     {
+      "phone": "iphone-duo",
+      "model": "Naver AI Tab",
+      "won": 3553370,
+      "about": false,
+      "used": false,
+      "line": "아이폰 듀오 / 7.6인치 / 확인되지 않음 / 3,553,370원"
      }
     ]
    }
@@ -1817,6 +2090,72 @@
       "name": "갤럭시 와이드9",
       "entity": "갤럭시-와이드9"
      }
+    ],
+    "prices": [
+     {
+      "phone": "galaxy-a35-5g",
+      "model": "Claude Haiku 5.5",
+      "won": 200000,
+      "about": true,
+      "used": false,
+      "line": "갤럭시 A35 5G: 20만 원대의 합리적인 가격대를 갖췄습니다."
+     },
+     {
+      "phone": "galaxy-a25-5g",
+      "model": "Claude Haiku 5.5",
+      "won": 230000,
+      "about": true,
+      "used": false,
+      "line": "갤럭시 A25 5G: 23만 원대로 서브 기기나 통신비 절감용으로 좋다는 평가예요(1-3, 1-4 참고)."
+     },
+     {
+      "phone": "iphone-se-3rd-generation",
+      "model": "Claude Haiku 5.5",
+      "won": 210000,
+      "about": true,
+      "used": false,
+      "line": "아이폰 SE3: 4.7인치 작은 화면을 선호하고 아이폰 생태계에 들어오고 싶다면 최저가 21만 원대로 고려해볼 만해요(3-6 기준)."
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "model": "GPT-6 Luna",
+      "won": 570000,
+      "about": false,
+      "used": false,
+      "line": "약 57만 원 — 갤럭시 A37 5G: 제일 무난한 종합 추천."
+     },
+     {
+      "phone": "galaxy-a36-5g",
+      "model": "Naver AI Tab",
+      "won": 475000,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 A36 / 6.7인치 / 128GB / 8GB / 475,000원"
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "model": "Naver AI Tab",
+      "won": 598400,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 A37 / 6.7인치 / 128GB / 6GB / 598,400원"
+     },
+     {
+      "phone": "galaxy-s26-fe",
+      "model": "Naver AI Tab",
+      "won": 1045000,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 S26 FE / 6.73인치 / 256GB / 8GB / 1,045,000원"
+     },
+     {
+      "phone": "iphone-17e",
+      "model": "Naver AI Tab",
+      "won": 1104310,
+      "about": false,
+      "used": false,
+      "line": "아이폰 17e / 6.1인치 / 256GB / 8GB / 1,104,310원"
+     }
     ]
    },
    {
@@ -1987,7 +2326,8 @@
       "name": "삼성 갤럭시 점프3",
       "entity": "삼성-갤럭시-점프3"
      }
-    ]
+    ],
+    "prices": []
    },
    {
     "slug": "smartphones-available-today-ko",
@@ -2193,6 +2533,56 @@
       "name": "Xiaomi 17 Ultra",
       "entity": "xiaomi-17-ultra-2"
      }
+    ],
+    "prices": [
+     {
+      "phone": "galaxy-s26-ultra",
+      "model": "Naver AI Tab",
+      "won": 2147300,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 S26 울트라 / 6.9인치 / 214g / 512GB / 2,147,300원"
+     },
+     {
+      "phone": "galaxy-z-fold8-ultra",
+      "model": "Naver AI Tab",
+      "won": 2828800,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 Z 폴드8 울트라 / 8인치 / 215g / 512GB / 2,828,800원"
+     },
+     {
+      "phone": "iphone-18-pro-max",
+      "model": "Naver AI Tab",
+      "won": 2101520,
+      "about": false,
+      "used": false,
+      "line": "아이폰 18 프로 맥스 / 6.9인치 / 미표기 / 미표기 / 2,101,520원"
+     },
+     {
+      "phone": "galaxy-s26-plus",
+      "model": "Naver AI Tab",
+      "won": 1563240,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 S26 플러스 / 6.67인치 / 190g / 256GB / 1,563,240원"
+     },
+     {
+      "phone": "galaxy-z-fold8",
+      "model": "Naver AI Tab",
+      "won": 2098990,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 Z 폴드8 / 7.6인치 / 201g / 256GB / 2,098,990원"
+     },
+     {
+      "phone": "galaxy-s26-fe",
+      "model": "Naver AI Tab",
+      "won": 1045000,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 S26 FE / 6.73인치 / 193g / 256GB / 1,045,000원"
+     }
     ]
    },
    {
@@ -2335,6 +2725,58 @@
       "entity": "폴더2"
      }
     ],
+    "prices": [
+     {
+      "phone": "galaxy-a18",
+      "model": "GPT-6 Luna",
+      "won": 405700,
+      "about": false,
+      "used": false,
+      "line": "조금 더 저렴하게: 갤럭시 A18 LTE — 삼성닷컴에 현재 혜택가 40만 5,700원으로 안내돼 있어요."
+     },
+     {
+      "phone": "galaxy-a18",
+      "model": "Naver AI Tab",
+      "won": 299000,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 A18 / LTE / 6.7인치 / 128GB / 29만 9천 원"
+     },
+     {
+      "phone": "galaxy-a17",
+      "model": "Naver AI Tab",
+      "won": 299000,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 A17 / LTE / 6.7인치 / 128GB / 29만 9천 원"
+     },
+     {
+      "phone": "galaxy-a36-5g",
+      "model": "Naver AI Tab",
+      "won": 399900,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 A36 / 5G·LTE / 6.7인치 / 128GB / 39만 9,900원"
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "model": "Naver AI Tab",
+      "won": 598400,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 A37 / 5G·LTE / 6.7인치 / 128GB / 59만 8,400원"
+     }
+    ],
+    "kakao": [
+     {
+      "model": "Gemini 3.5 Flash-Lite",
+      "line": "카카오톡과 기본적인 앱 사용이 가능하면서도, 오작동이 적어 연세가 있으신 어르신들이 쓰시기에 매우 직관적입니다."
+     },
+     {
+      "model": "Google AI Overviews",
+      "line": "주요 특징: 직관적인 버튼 조작과 큰 글씨 UI를 제공하면서도 카카오톡 등 필수 앱 사용이 가능합니다."
+     }
+    ],
     "sample": {
      "model": "Gemini 3.5 Flash-Lite",
      "text": "부모님께 효도폰을 선물해 드릴 때는 최신 고성능 스마트폰보다는 ‘화면 크기, 배터리 지속 시간, 조작의 편의성(간편모드 지원), 그리고 가성비’가 가장 중요한 기준이 됩니다. \n\n부모님의 평소 스마트폰 사용 스타일에 따라 가장 알맞은 모델들을 정리해 드립니다.\n1. 전화·문자·카카오톡 위주로 쓰시는 경우 (폴더폰 스타일)\n- 추천 모델: 갤럭시 폴더2 (또는 시중에 나온 실속형 스마트폰 형태의 폴더폰)\n- 특징: \n- 화면을 터치하는 스마트폰 방식이 답답하거나 어색하신 부모님께 가장 익숙한 물리 키패드(버튼)가 있습니다.\n- 카카오톡과 기본적인 앱 사용이 가능하면서도, 오작동이 적어 연세가 있으신 어르신들이 쓰시기에 매우 직관적입니다.\n- 알뜰폰 요금제와 조합하면 통신비가 한 달에 몇 천 원 수준으로 매우 저렴해집니다.\n\n2. 유튜브 시청, 카톡, 사진 촬영 등 일반적인 스마트폰을 쓰시는 경우 (가성비 보급형)\n- 추천 모델: 갤럭시 A 시리즈 (갤럭시 A16, A17 등 최신 보급형 라인업)\n- 특징:\n- 출고가가 20~30만 원대로 저렴하지만, 성능은 과거에 비해 훨씬 좋아져서 버벅임이 적습니다.\n- 화면이 6.5~6.7인치로 커서 눈이 침침하신 부모님도 유튜브나 사진을 시원시원하게 보실 수 있습니다.\n- 배터리 용량이 넉넉해(5,000mAh) 충전을 자주 깜빡하시는 부모님께 좋습니다.\n- 삼성 갤럭시는 설정에서 ‘간편 모드’를 켜면 홈 화면의 글자와 아이콘이 커지고 자주 쓰는 연락처 배치가 쉬워져 어르신들이 쓰기 딱 좋습니다.\n\n3. 사진을 많이 찍으시거나, 오래오래 튼튼하게 쓰실 모델을 찾는 경우\n- 추천 모델: 갤럭시 A 시리즈 상위 모델 (A37 등) 또는 갤럭시 S 시리즈 FE(팬에디션) 라인업\n- 특징:\n- 부모님이 여행을 좋아하시거나 손주 사진을 많이 찍어 카톡으로 자주 보내신다면 카메라와 전체적인 처리 속도가 더 좋은 모델이 좋습니다.\n- 방수·방진(IP68 등) 기능이 탄탄하게 들어가 있어 싱크대 주변이나 텃밭, 목욕탕 등 일상 속에서 물이 튀거나 빠지는 사고로부터 안전합니다.\n- OS 업데이트 지원 기간이 길어 스마트폰 하나로 고장 없이 4~5년 이상 길게 쓰시기 좋습니다.\n💡 효도폰 구매 및 세팅 꿀팁\n\n1. 알뜰폰 요금제 활용하기: \n   대형 통신사(SKT, KT, LGU+) 대리점에서 비싼 요금제로 가입하는 것보다, 자급제폰(공기계)을 쿠팡이나 삼성닷컴 등에서 직접 구매하신 후 알뜰폰 요금제(시니어/통화무제한 요금제)를 가입해 드리는 것이 매달 나가는 통신비를 절반 이상 아끼는 방법입니다.\n2. 선물 전 '간편모드'와 글씨 크기 미리 설정하기:\n   부모님께 드리기 전에 미리 박스를 뜯어 [설정 ➔ 디스플레이 ➔ 간편 모드]를 켜시고, 글자 크기를 최대로 키워두세요. 첫 화면에 [전화, 문자, 카메라, 카카오톡, 유튜브] 등 꼭 쓰는 앱 4~5개만 꺼내두시면 부모님이 훨씬 혼란스럽지 않게 적응하실 수 있습니다.",
@@ -2463,6 +2905,40 @@
      {
       "name": "화웨이 메이트 XT2",
       "entity": "화웨이-메이트-xt2"
+     }
+    ],
+    "prices": [
+     {
+      "phone": "galaxy-z-fold8-ultra",
+      "model": "Naver AI Tab",
+      "won": 2828800,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 Z폴드8 울트라 / 20.3cm / 512GB / 2,828,800원"
+     },
+     {
+      "phone": "galaxy-z-fold8",
+      "model": "Naver AI Tab",
+      "won": 2362280,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 Z폴드8 / 19.3cm / 512GB / 2,362,280원"
+     },
+     {
+      "phone": "galaxy-z-flip6",
+      "model": "Naver AI Tab",
+      "won": 759800,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 Z플립6 / 17.0cm / 256GB / 759,800원"
+     },
+     {
+      "phone": "iphone-duo",
+      "model": "Naver AI Tab",
+      "won": 3553370,
+      "about": false,
+      "used": false,
+      "line": "애플 아이폰 듀오 / 19.3cm / 확인 안 됨 / 3,553,370원"
      }
     ]
    }
@@ -2641,6 +3117,48 @@
       "name": "포코 F7 프로",
       "entity": "포코-f7-프로"
      }
+    ],
+    "prices": [
+     {
+      "phone": "galaxy-s23",
+      "model": "Gemini 3.5 Flash-Lite",
+      "won": 300000,
+      "about": true,
+      "used": true,
+      "line": "가격: 상태 및 할인율에 따라 30만 원대(S23급 중고/특가) ~ 60~80만 원대(최신 준플래그십)"
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "model": "GPT-6 Luna",
+      "won": 568000,
+      "about": false,
+      "used": false,
+      "line": "가장 무난한 가성비: 갤럭시 A37 5G — 현재 삼성닷컴 혜택가가 약 56만 8천 원입니다."
+     },
+     {
+      "phone": "galaxy-a17",
+      "model": "GPT-6 Luna",
+      "won": 319000,
+      "about": false,
+      "used": false,
+      "line": "30만 원대 실속형: 갤럭시 A17 LTE — 출시가는 31만 9천 원."
+     },
+     {
+      "phone": "galaxy-a18",
+      "model": "GPT-6 Luna",
+      "won": 405700,
+      "about": false,
+      "used": false,
+      "line": "저장공간 확장이 중요하면: 갤럭시 A18 LTE — 출고가는 42만 5,700원이고, 삼성닷컴에는 카드 혜택가 40만 5,700원으로 표시됩니다."
+     },
+     {
+      "phone": "galaxy-a17",
+      "model": "Naver AI Briefing",
+      "won": 200000,
+      "about": true,
+      "used": false,
+      "line": "갤럭시 A17 자급제 모델은 20만원대 후반의 합리적인 가격으로 기본 기능을 활용하기에 적합합니다."
+     }
     ]
    },
    {
@@ -2787,7 +3305,8 @@
       "name": "샤오미 14T",
       "entity": "샤오미-14t"
      }
-    ]
+    ],
+    "prices": []
    },
    {
     "slug": "smartphones-available-today-ko",
@@ -2970,7 +3489,8 @@
       "name": "Xiaomi 17 Ultra",
       "entity": "xiaomi-17-ultra-2"
      }
-    ]
+    ],
+    "prices": []
    },
    {
     "slug": "electronics-phones-best-general-4",
@@ -3183,6 +3703,62 @@
       "entity": "샤오미-포코-m8-5g"
      }
     ],
+    "prices": [
+     {
+      "phone": "galaxy-a17",
+      "model": "Gemini 3.5 Flash-Lite",
+      "won": 300000,
+      "about": true,
+      "used": false,
+      "line": "갤럭시 A17 (30만 원대) — 전화·카톡·유튜브 위주"
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "model": "Gemini 3.5 Flash-Lite",
+      "won": 500000,
+      "about": true,
+      "used": false,
+      "line": "갤럭시 A37 (50만 원대) — 밸런스형 (영상·다용도)"
+     },
+     {
+      "phone": "galaxy-s26-fe",
+      "model": "Gemini 3.5 Flash-Lite",
+      "won": 900000,
+      "about": true,
+      "used": false,
+      "line": "사진과 여행을 좋아하신다면: 갤럭시 S26 FE (90만 원대)"
+     },
+     {
+      "phone": "galaxy-a17",
+      "model": "GPT-6 Luna",
+      "won": 319000,
+      "about": false,
+      "used": false,
+      "line": "가성비 추천: 갤럭시 A17 LTE — 출고가 31만 9천 원."
+     },
+     {
+      "phone": "galaxy-a37-5g",
+      "model": "GPT-6 Luna",
+      "won": 598400,
+      "about": false,
+      "used": false,
+      "line": "오래 쓸 선물: 갤럭시 A37 5G — 출고가 59만 8,400원."
+     },
+     {
+      "phone": "galaxy-a17",
+      "model": "Naver AI Tab",
+      "won": 289900,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 A17 / 289,900원 / 6.7인치 / 75MB"
+     }
+    ],
+    "kakao": [
+     {
+      "model": "Claude Haiku 5.5",
+      "line": "갤럭시 폴더2는 카카오톡도 쓸 수 있다고 소개되어 있습니다."
+     }
+    ],
     "sample": {
      "model": "Claude Haiku 5.5",
      "text": "부모님이 주로 무엇을 쓰시는지에 따라 고르시면 됩니다. 아래는 용도별 정리이고, 가격은 출처마다 차이가 커서 구매 전에 확인하셔야 합니다.\n\n1. 전화·문자만 쓰시는 경우: 폴더폰\n- 물리 버튼이 있어 터치가 익숙하지 않은 어르신이 쓰기 편하다는 평가가 많습니다. 폴더폰은 물리 버튼이 있어 터치에 익숙하지 않은 어르신에게 가장 편합니다.\n- 갤럭시 폴더2는 카카오톡도 쓸 수 있다고 소개되어 있습니다. 갤럭시 폴더2는 카카오톡도 지원하며, 월 5,000~10,000원의 알뜰폰 요금제로 운영할 수 있습니다.\n- LG 와인폰은 가장 저렴한 편입니다. LG 와인폰은 3.5인치 화면에 배터리 1,470mAh로, 가격은 15만 원 수준으로 제시되어 있습니다. 다만 LG가 휴대폰 사업을 접어서 신품 구하기는 어려울 수 있습니다.\n- 스타일폴더2(SKT·LG U+)도 폴더형 선택지로 소개됩니다. 전화 위주로 버튼이 편하시면 폴더형 스타일폴더2(23만 7,600원, SKT · LG U+)가 있습니다.\n\n2. 카카오톡·영상통화·유튜브도 쓰시는 경우: 갤럭시 A 시리즈\n- 통화, 카톡, 문자, 가벼운 영상 시청이 중심이라면 갤럭시 A15나 A17급 모델을 먼저 보면 됩니다.\n- 오래 쓰실 계획이면 중급형이 낫다는 의견도 있습니다. 2~3년 이상 편하게 쓰는 걸 생각하면 갤럭시 A26, A36 같은 중급형이 더 낫습니다.\n- 60대 이상 고령층 추천으로는 갤럭시 A35가 자주 꼽힙니다. 가격대도 합리적이고, 전국 어디서나 AS가 가능해 부담이 적습니다.\n- 화면이 큰 것을 원하시면 갤럭시 A56도 거론됩니다. 50만 원대의 합리적인 가격임에도 6.7인치의 시원한 화면을 갖췄습니다.\n\n3. 75세 이상이거나 스마트폰이 처음인 경우: 입문형\n- 갤럭시 A25나 A24는 단순한 UI와 긴 배터리 때문에 고령 어르신께 권해지고 있습니다. 스마트폰 사용이 익숙하지 않은 70대 이상의 어르신들께는 갤럭시 A25를 권해드립니다. 30만 원대라는 놀라운 가격에 6.5인치 이상의 대화면을 경험할 수 있습니다.\n- 가격을 더 낮추려면 갤럭시 A06 같은 초저가 모델도 있습니다. 자급제 가격은 출처에 따라 15만~20만 원대로 나옵니다.\n\n4. 통신비까지 줄이고 싶은 경우: 알뜰폰 시니어 요금제\n- 기존 폰을 그대로 쓰면서 요금만 낮추는 방식입니다. 알뜰폰 시니어 요금제는 KT 시니어, SKT 실버, LGU+ 시니어 등이 있으며 월 8,000~15,000원 수준입니다.\n\n구매 전 체크 포인트\n- 배터리는 하루를 버틸 수 있도록 4,500mAh 이상을 보라는 가이드가 있습니다.\n- 화면은 6.5형 안팎, 배터리는 5,000mAh 전후, 저장공간은 128GB 이상을 기준으로 잡으면 무난하다는 의견이 있습니다.\n- 처음 쓰시는 분은 삼성 갤럭시가 주변에서 도움받기 쉽고 AS망도 넓어 무난합니다. 설정에서 간편모드를 켜 주시면 아이콘이 커지고 화면이 단순해집니다.\n\n추천 요약\n- 통화·문자만: 갤럭시 폴더2 또는 스타일폴더2\n- 카톡·유튜브: 갤럭시 A16/A17, 더 오래 쓰신다면 A26/A35\n- 스마트폰 처음이거나 고령: 갤럭시 A25 또는 A06\n\n참고로 출처마다 모델명과 가격이 다르고, 일부 자료는 신제품 기준이 맞지 않는 부분도 있습니다. 실제 구매 전에는 통신사 공식 홈페이지나 삼성 공식 사이트에서 현재 출시 모델과 가격을 한 번 더 확인하시는 것을 권합니다. 부모님이 주로 쓰시는 앱(카톡, 유튜브, 사진 등)과 시력 상태를 알려주시면 더 좁혀서 추천해 드릴 수 있습니다.",
@@ -3311,6 +3887,72 @@
      {
       "name": "화웨이 메이트 XT2",
       "entity": "화웨이-메이트-xt2"
+     }
+    ],
+    "prices": [
+     {
+      "phone": "galaxy-z-flip6",
+      "model": "Naver AI Tab",
+      "won": 391410,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 Z플립6 / 256GB / 391,410원"
+     },
+     {
+      "phone": "galaxy-z-fold6",
+      "model": "Naver AI Tab",
+      "won": 1082000,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 Z폴드6 / 256GB / 1,082,000원"
+     },
+     {
+      "phone": "galaxy-z-flip8",
+      "model": "Naver AI Tab",
+      "won": 1936000,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 Z플립8 / 512GB / 1,936,000원"
+     },
+     {
+      "phone": "galaxy-z-fold8",
+      "model": "Naver AI Tab",
+      "won": 2616980,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 Z폴드8 / 512GB / 2,616,980원"
+     },
+     {
+      "phone": "iphone-duo",
+      "model": "Naver AI Tab",
+      "won": 3482300,
+      "about": false,
+      "used": false,
+      "line": "아이폰 듀오 / 미표기 / 3,482,300원"
+     },
+     {
+      "phone": "galaxy-z-fold8",
+      "model": "Naver AI Briefing",
+      "won": 2278100,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 Z 폴드8 / 가벼운 무게, 자유로운 멀티태스킹, 국내 앱 최적화 / S펜 미지원, IP48 등급 / 2,278,100원"
+     },
+     {
+      "phone": "iphone-duo",
+      "model": "Naver AI Briefing",
+      "won": 3290000,
+      "about": false,
+      "used": false,
+      "line": "아이폰 듀오 / A20 Pro 칩 성능, 나노 텍스처 무광 디스플레이, 애플 생태계 연동 / 높은 가격, 무거운 무게, 앱 최적화 부족 / 3,290,000원"
+     },
+     {
+      "phone": "galaxy-z-fold8-ultra",
+      "model": "Naver AI Briefing",
+      "won": 2577300,
+      "about": false,
+      "used": false,
+      "line": "갤럭시 Z 폴드8 울트라 / 8.0인치 대화면, 2억 화소 망원 카메라, 높은 성능 / 상대적으로 높은 가격, 무게 고려 필요 / 2,577,300원"
      }
     ]
    }

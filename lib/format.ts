@@ -19,6 +19,13 @@ export const left = (months: number) => `${['', '한 달', '두 달', '석 달',
 export const yearMonth = (iso: string) => `${Number(iso.slice(0, 4))}년 ${Number(iso.slice(5, 7))}월`;
 export const stamp = (iso: string) => `${iso.slice(0, 4)}.${iso.slice(5, 7)}`;
 
+/** 받침에 맞는 조사: josa('갤럭시 A18', '과', '와') */
+export function josa(word: string, closed: string, open: string) {
+  const c = word.at(-1)!;
+  const batchim = /[가-힣]/.test(c) ? (c.charCodeAt(0) - 0xac00) % 28 > 0 : /[013678lmn]/i.test(c);
+  return word + (batchim ? closed : open);
+}
+
 /** 산 가격을 남은 달로 나눈 값(원), 100원 단위 */
 export const perMonth = (won: number, months: number) => Math.round(won / Math.max(1, months) / 100) * 100;
 

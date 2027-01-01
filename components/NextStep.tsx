@@ -6,7 +6,7 @@ import Share from './Share';
 /** 남은 기간에 따라 지금 할 일을 하나로 좁힌다. */
 export default function NextStep({ phone, until, mine }: { phone: Phone; until: Until; mine: boolean }) {
   const result = <Share path={`/phone/${phone.slug}`} label="이 결과 보내기" text={`${phone.name}, 언제까지 쓸 수 있는지 확인한 결과예요.`} />;
-  const invite = (main: boolean) => <Share main={main} path="/" label="부모님 폰도 확인하기" text="이 링크를 누르면 지금 쓰는 폰을 언제까지 안전하게 쓸 수 있는지 나와요." />;
+  const invite = (main: boolean) => <Share main={main} path="/my" label="부모님 폰도 확인하기" text="이 링크를 누르면 지금 쓰는 폰을 언제까지 안전하게 쓸 수 있는지 나와요." />;
   const calendar = until.monthsLeft > 3 && !until.estimated && (
     <p><a className="textlink" href={`/phone/${phone.slug}/calendar`}>끝나기 석 달 전 알림을 캘린더에 담기</a></p>
   );

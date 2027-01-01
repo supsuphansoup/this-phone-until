@@ -81,7 +81,7 @@ export default function Family({ phones, children }: { phones: FamilyPhone[]; ch
         <div className="head"><h2>기종을 모르면<br />링크를 보내세요</h2></div>
         <div>
           <p>갤럭시로 열면 기종 이름과 끝나는 때가 바로 나와요. 그 결과를 돌려받아 여기에 담으면 돼요.</p>
-          <Share main path="/" label="가족에게 링크 보내기" text="이 링크를 누르면 지금 쓰는 폰 기종과 언제까지 안전하게 쓸 수 있는지 나와요. 결과를 나한테 보내 줘요." />
+          <Share main path="/my" label="가족에게 링크 보내기" text="이 링크를 누르면 지금 쓰는 폰 기종과 언제까지 안전하게 쓸 수 있는지 나와요. 결과를 나한테 보내 줘요." />
         </div>
       </section>
     </>

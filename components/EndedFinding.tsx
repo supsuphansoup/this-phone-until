@@ -16,7 +16,7 @@ export default async function EndedFinding() {
         <p>최근 {weeks.length}주 동안 여러 AI에게 ‘<a href={links.question(worst.slug)}>{worst.text}</a>’라고 물은 답변이에요. 폰을 물은 답변 {answers}편을 통틀어 끝나는 때를 말한 답은 {told ? `${told}편뿐이었어요` : '하나도 없었어요'}.</p>
       </div>
       <div>
-        <Quotes phone={top.phone} seen={top.seen} question={false} max={3} />
+        <Quotes phone={top.phone} seen={top.seen} question={false} max={2} />
         <p className="src">출처: <a href={links.category}>GenRank.com</a> AI 답변</p>
         <a className="btn quiet" href="/ended">이미 끝난 폰과 답변 모두 보기</a>
       </div>
