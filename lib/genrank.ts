@@ -55,6 +55,7 @@ const readPast = unstable_cache(async (week: string, slugs: string[]): Promise<W
 // 한꺼번에 들어온 요청은 한 번의 호출을 나눠 쓰고, 실패하면 5분 동안 다시 부르지 않는다(키 한도: 분당 10회, 하루 100회).
 const reading = new Map<string, Promise<Week>>();
 let failedAt = 0;
+let failedFor: 'empty' | 'error' = 'error';
 function once(key: string, read: () => Promise<Week>) {
   if (Date.now() - failedAt < 5 * 60_000) return Promise.reject(new Error('GenRank.com을 잠시 쉬었다 다시 읽습니다'));
   const now = reading.get(key) ?? read().finally(() => reading.delete(key));
@@ -62,7 +63,11 @@ function once(key: string, read: () => Promise<Week>) {
   return now;
 }
 const failed = (e: unknown) => {
-  if (Date.now() - failedAt >= 5 * 60_000) failedAt = Date.now();
+  if (Date.now() - failedAt >= 5 * 60_000) {
+    failedAt = Date.now();
+    // 쉬는 5분 동안에도 처음 실패한 까닭을 알려 준다.
+    failedFor = e instanceof Error && e.message === EMPTY ? 'empty' : 'error';
+  }
   console.error('[genrank]', e instanceof Error ? e.message : e);
 };
 
@@ -75,7 +80,7 @@ const read = cache(async (): Promise<{ week: Week; trouble?: 'empty' | 'error' }
     }) };
   } catch (e) {
     failed(e);
-    return { week: lastSaved, trouble: e instanceof Error && e.message === EMPTY ? 'empty' : 'error' };
+    return { week: lastSaved, trouble: failedFor };
   }
 });
 
@@ -92,4 +97,10 @@ export const getRecent = cache(async (): Promise<Week[]> => {
     week === latest.week ? latest : saved.find((w) => w.week === week)
       ?? once(week, () => readPast(week, slugs)).catch((e) => { failed(e); return null; })));
   return found.filter((w): w is Week => w !== null);
+});
+
+/** 첫 화면용. 1.5초 안에 답이 없으면 화면을 붙잡지 않고 저장해 둔 4주를 준다. 한 화면에서는 한 번만 기다린다. */
+export const getSoon = cache(async (): Promise<{ weeks: Week[]; late: boolean }> => {
+  const ready = await Promise.race([getRecent(), new Promise<null>((done) => setTimeout(done, 1500, null))]);
+  return { weeks: ready ?? saved.slice(-4), late: !ready };
 });

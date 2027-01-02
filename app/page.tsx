@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { headers } from 'next/headers';
 import { Suspense } from 'react';
+import CheckupPanel from '@/components/CheckupPanel';
 import FamilyNote from '@/components/FamilyNote';
 import KakaoFinding from '@/components/KakaoFinding';
 import PriceFinding from '@/components/PriceFinding';
@@ -11,15 +12,15 @@ import { phoneByCode } from '@/lib/codes';
 import { detect } from '@/lib/detect';
 
 export const metadata: Metadata = {
-  title: { absolute: '폰 바꿀까, 더 쓸까? | 이 폰, 언제까지' },
-  description: 'AI에게 폰을 물으면 거의 늘 새 폰을 권합니다. 지금 쓰는 폰을 그 폰으로 바꾸면 보안 업데이트를 몇 달 더 받는지, 그 돈을 낼 만한지 알려 드립니다. 갤럭시는 열면 기종을 알아봅니다.',
+  title: { absolute: '폰 바꿀까, 배터리만 갈까? | 이 폰, 언제까지' },
+  description: '폰을 탁자에 내려놓으면 제 소리를 듣고 제 떨림을 느껴, 더 쓸지, 배터리만 갈지, 바꿀지 답합니다. 내 폰의 배터리 교체 값과 AI가 추천한 폰값, 남은 업데이트 기간을 견줍니다. 설치와 가입이 없습니다.',
   alternates: { canonical: '/' },
 };
 
 export default async function Home() {
   const { model, iphone } = detect(await headers());
   return (
-    <>
+    <CheckupPanel path="/" below={<>
       <FamilyNote />
       <SwapHome mine={phoneByCode(model)?.slug} iphone={iphone} />
       <Suspense><PriceFinding /></Suspense>
@@ -32,6 +33,6 @@ export default async function Home() {
         <div><Share main path="/my" label="부모님께 링크 보내기" text="이 링크를 누르면 지금 쓰는 폰을 언제까지 안전하게 쓸 수 있는지 나와요." /></div>
       </section>
       <Suspense><WeekFinding home /></Suspense>
-    </>
+    </>} />
   );
 }

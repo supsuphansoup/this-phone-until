@@ -25,11 +25,24 @@ export function poseOf(x: number, y: number, z: number): 'stand' | 'side' | 'fla
   return ay > 8 ? 'stand' : ax > 8 ? 'side' : az > 8.5 ? 'flat' : null;
 }
 
+export type Sample = { t: number; v: number };
+/** 떤 때마다 흔들리고 쉰 때마다 잠잠했는지. 떨림은 조금 늦게 시작할 수 있어 0.4초까지 밀어 가며 맞춘다. floor는 재는 이마다 다른 잡음 */
+export function felt(samples: Sample[], pulses: { at: number; ms: number }[], floor: number) {
+  const mean = (from: number, to: number) => { const s = samples.filter((x) => x.t >= from && x.t < to); return s.length < 2 ? null : s.reduce((a, x) => a + x.v, 0) / s.length; };
+  for (let late = 0; late <= 400; late += 20) {
+    const on = pulses.map((p) => mean(p.at + late + 40, p.at + late + p.ms));
+    const off = pulses.map((p, i) => mean(p.at + late + p.ms + 100, pulses[i + 1] ? pulses[i + 1].at + late : p.at + late + p.ms + 300));
+    if ([...on, ...off].includes(null)) continue;
+    if (Math.min(...(on as number[])) > 2.5 * Math.max(...(off as number[])) + floor) return true;
+  }
+  return false;
+}
+
 type Phone = { name: string; end: string | null; ended: boolean; estimated: boolean };
 type Advice = { title: [string, string]; text: string; act: 'keep' | 'fix' | 'swap' };
 
 /** 점검 결과로 바꿀지, 고칠지, 더 쓸지 말한다. price는 AI가 추천한 폰과 그 값 */
-export function advise(marks: Marks, phone: Phone | undefined, pick?: { name: string; price: string }): Advice {
+export function advise(marks: Marks, phone: Phone | undefined, pick?: { name: string; price: string }, fee?: string): Advice {
   const bad = parts.filter((p) => marks[p] === 'bad');
   const body = bad.filter((p) => p !== 'battery');
   const all = parts.every((p) => marks[p] && marks[p] !== 'skip');
@@ -44,7 +57,7 @@ export function advise(marks: Marks, phone: Phone | undefined, pick?: { name: st
     title: [all ? '멀쩡해요.' : '잰 곳은 멀쩡해요.', '안 바꿔도 괜찮아요'],
     text: `${phone?.end ? `보안 업데이트도 ${phone.estimated ? '적어도 ' : ''}${yearMonth(phone.end)}${phone.estimated ? '' : '쯤'}까지 받아요. ` : ''}${cost}`.trim(), act: 'keep',
   };
-  if (!body.length) return { title: ['폰 말고', '배터리만 갈아 보세요'], text: `다른 곳은 멀쩡해요. ${cost} 그 전에 배터리 가는 값부터 물어보세요.`, act: 'fix' };
+  if (!body.length) return { title: ['폰 말고', '배터리만 갈아 보세요'], text: fee ? `다른 곳은 멀쩡해요. 배터리 가는 값은 ${fee}쯤이에요. ${cost}` : `다른 곳은 멀쩡해요. ${cost} 그 전에 배터리 가는 값부터 물어보세요.`, act: 'fix' };
   return {
     title: body.length === 1 && bad.length === 1 ? [`${partName[body[0]]}부터`, '고쳐 보세요'] : [`고칠 곳이 ${bad.length}곳`, '있어요'],
     text: `${josa(bad.map((p) => partName[p]).join(', '), '이', '가')} 이상해요. ${cost} 그 전에 고치는 값부터 물어보세요.`, act: 'fix',

@@ -1,3 +1,4 @@
+import { batteryLine } from './battery.ts';
 import { phoneByName } from './phones.ts';
 import { kakaoClaim } from './kakao.ts';
 import { pricesIn, type Price } from './price.ts';
@@ -10,7 +11,7 @@ export type Say = { model: string; line: string; aside: boolean };
 /** says는 답변을 받은 주에 이미 지원이 끝난 폰에만 남긴다. */
 export type Pick = { phone: string; entity: string; models: string[]; says?: Say[] };
 export type Other = { name: string; entity: string };
-export type Answer = { model: string; talk: Talk; quote: string; stance?: Stance; line?: string; fix?: true };
+export type Answer = { model: string; talk: Talk; quote: string; stance?: Stance; line?: string; fix?: true; battery?: string };
 /** sample은 끝난 폰이 가장 많이 나온 답변의 원문. 답변 검사를 바로 해 볼 때 쓴다. */
 export type Question = { slug: string; text: string; answers: Answer[]; picks: Pick[]; others: Other[]; prices?: Price[]; kakao?: { model: string; line: string }[]; sample?: { model: string; text: string; ended: number } };
 export type Week = { week: string; questions: Question[] };
@@ -35,7 +36,8 @@ export function shape(r: RawResult): Question {
   for (const a of r.responses) {
     if (a.status !== 'ok') continue;
     const model = nameOf.get(a.model_id) ?? a.model_id;
-    answers.push({ model, ...supportTalk(a.response_text ?? ''), ...stanceOf(a.response_text ?? ''), ...(saysFix(a.response_text ?? '') && { fix: true }) });
+    const battery = batteryLine(a.response_text ?? '');
+    answers.push({ model, ...supportTalk(a.response_text ?? ''), ...stanceOf(a.response_text ?? ''), ...(saysFix(a.response_text ?? '') && { fix: true }), ...(battery && { battery }) });
     prices.push(...pricesIn(a.response_text ?? '', model));
     const claim = kakaoClaim(a.response_text ?? '');
     if (claim) kakao.push({ model, line: claim });

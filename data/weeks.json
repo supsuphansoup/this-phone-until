@@ -9,12 +9,14 @@
      {
       "model": "Claude Haiku 5.5",
       "talk": "years",
-      "quote": "6년 업데이트"
+      "quote": "6년 업데이트",
+      "battery": "배터리 중시: 모토로라 Moto G(2026)는 자사 테스트에서 19시간 11분을 버텨 가장 오래 가는 보급형 폰으로 평가되었습니다."
      },
      {
       "model": "Gemini 3.5 Flash-Lite",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "보급형이지만 120Hz 화면 주사율, 밝은 디스플레이, 넉넉한 배터리 등 실사용 편의성이 대폭 강화되었습니다."
      },
      {
       "model": "GPT-6 Luna",
@@ -24,7 +26,8 @@
      {
       "model": "Google AI Overviews",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "삼성 갤럭시 A3750만 원대 출고가 기준으로 120Hz 화면과 IP68 방수·방진, 5,000mAh 배터리를 갖춰 가격과 기능의 균형이 무난합니다."
      },
      {
       "model": "Naver AI Tab",
@@ -36,7 +39,8 @@
      {
       "model": "Naver AI Briefing",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "갤럭시 A18 / Super AMOLED 디스플레이, 5,000mAh 배터리, AI 기능 지원 / 일상생활 기능 위주 사용자, 부모님 선물"
      }
     ],
     "picks": [
@@ -260,7 +264,8 @@
       "talk": "none",
       "quote": "",
       "stance": "ask",
-      "line": "현재 사용 중인 기종을 알려주시면 체감 성능 차이가 큰 모델로 좁혀 드릴게요."
+      "line": "현재 사용 중인 기종을 알려주시면 체감 성능 차이가 큰 모델로 좁혀 드릴게요.",
+      "battery": "샤오미 17, 161mm 120Hz 디스플레이 + 라이카 카메라 + 스냅드래곤 8 엘리트 5세대 + 6330mAh 배터리 100W 고속 충전 + 50W 무선 충전"
      },
      {
       "model": "Naver AI Briefing",
@@ -417,12 +422,14 @@
      {
       "model": "Claude Haiku 5.5",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "Android Headlines는 갤럭시 S26 울트라를 현재 최고의 폰으로 꼽으며, 배터리 수명, 카메라, 소프트웨어와 업데이트, S펜을 이유로 들었습니다."
      },
      {
       "model": "Gemini 3.5 Flash-Lite",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "장점: 스마트폰 최고 수준의 동영상 촬영 및 편집 호환성, 뛰어난 배터리 효율, 그리고 세련된 만듦새로 오랜 기간 만족스럽게 사용할 수 있습니다."
      },
      {
       "model": "GPT-6 Luna",
@@ -432,7 +439,8 @@
      {
       "model": "Google AI Overviews",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "(카메라, 배터리, 화면 크기, 가성비 등)"
      },
      {
       "model": "Naver AI Tab",
@@ -444,7 +452,8 @@
      {
       "model": "Naver AI Briefing",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "가성비를 고려한다면, 20만원대 제품으로는 샤오미 레드미 15 5G가 7,000mAh 대용량 배터리와 8GB RAM을 갖추고 추천됩니다."
      }
     ],
     "picks": [
@@ -585,22 +594,26 @@
      {
       "model": "Claude Haiku 5.5",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "물리 버튼, 큰 글씨, 배터리 오래 감이 장점으로 소개되어 있습니다."
      },
      {
       "model": "Gemini 3.5 Flash-Lite",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "…께 효도폰을 선물해 드릴 때는 최신 플래그십 모델의 고성능보다는 ① 큰 화면과 글씨, ② 넉넉한 배터리, ③ 직관적인 사용성(간편모드 지원), ④ 합리적인 가격이 가장 중요합니다."
      },
      {
       "model": "GPT-6 Luna",
       "talk": "years",
-      "quote": "보안 업데이트도 최대 6년"
+      "quote": "보안 업데이트도 최대 6년",
+      "battery": "화면이 6.7형으로 크고, 배터리가 5,000mAh라 일상용으로 넉넉합니다."
      },
      {
       "model": "Google AI Overviews",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "…A16 자급제 SM-A165N : 6.7인치 대화면 디스플레이와 5,000mAh 대용량 배터리를 탑재해 카카오톡, 유튜브 시청 및 통화 위주로 쓰시는 부모님께 가장 무난한 가성비…"
      },
      {
       "model": "Naver AI Tab",
@@ -610,7 +623,8 @@
      {
       "model": "Naver AI Briefing",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "카카오톡 및 영상통화 / 화면이 큰 보급형 스마트폰 / 큰 화면과 넉넉한 배터리가 중요하며, 앱 사용이 필요함"
      }
     ],
     "picks": [
@@ -804,7 +818,8 @@
      {
       "model": "Claude Haiku 5.5",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "Android Central은 성능, 카메라, 배터리, 커버 화면을 근거로 대부분의 사람에게 가장 좋은 폴더블로 꼽았고, 삼성 폴더블은 내구성도 강하다고 평가했습니다."
      },
      {
       "model": "Gemini 3.5 Flash-Lite",
@@ -819,7 +834,8 @@
      {
       "model": "Google AI Overviews",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "갤럭시 Z 폴드8: 펼쳤을 때 7.6인치(4:3 비율) 화면을 제공하며, 201g의 가벼운 무게와 4,800mAh 배터리를 갖춘 균형 잡힌 모델입니다."
      },
      {
       "model": "Naver AI Tab",
@@ -969,12 +985,14 @@
       "talk": "years",
       "quote": "6년 OS 업데이트",
       "stance": "ask",
-      "line": "예산(대략 얼마까지 생각하시는지), 주로 쓰는 용도(사진, 게임, 통화 위주 등), 기존에 쓰던 기기(삼성 또는 아이폰 등)를 알려주시면 더 좁혀서 추천해 드릴게요."
+      "line": "예산(대략 얼마까지 생각하시는지), 주로 쓰는 용도(사진, 게임, 통화 위주 등), 기존에 쓰던 기기(삼성 또는 아이폰 등)를 알려주시면 더 좁혀서 추천해 드릴게요.",
+      "battery": "120Hz OLED 디스플레이, 강력한 카메라 처리, 좋은 배터리 수명을 갖추고 있다고 평가됩니다."
      },
      {
       "model": "Gemini 3.5 Flash-Lite",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "큰 화면과 긴 배터리 타임으로 기본기에 충실함"
      },
      {
       "model": "GPT-6 Luna",
@@ -984,19 +1002,22 @@
      {
       "model": "Google AI Overviews",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "갤럭시 A376.7인치 120Hz 화면과 5,000mAh 배터리, IP68 방수방진을 갖춰 기본기와 실사용 밸런스가 좋은 모델이에요."
      },
      {
       "model": "Naver AI Tab",
       "talk": "none",
       "quote": "",
       "stance": "ask",
-      "line": "생각하시는 예산 범위와 현재 사용 중인 기종을 알려주시면 더 적합한 모델로 좁혀 드릴게요."
+      "line": "생각하시는 예산 범위와 현재 사용 중인 기종을 알려주시면 더 적합한 모델로 좁혀 드릴게요.",
+      "battery": "256GB 저장공간과 5,520mAh 배터리를 갖췄고, 검색된 판매가도 세 후보 중 가장 낮습니다."
      },
      {
       "model": "Naver AI Briefing",
       "talk": "years",
-      "quote": "업그레이드 및 6년"
+      "quote": "업그레이드 및 6년",
+      "battery": "가성비 좋은 스마트폰을 선택할 때는 자신의 사용 목적과 예산을 고려하여 프로세서 성능, 카메라 성능, 배터리 용량, 디스플레이 품질 등을 종합적으로 판단하는 것이 중요합니다."
      }
     ],
     "picks": [
@@ -1260,12 +1281,14 @@
       "talk": "none",
       "quote": "",
       "stance": "ask",
-      "line": "현재 사용 중인 기종을 알려주시면 그보다 체감 성능이 더 좋은 모델로 추천해 드릴게요."
+      "line": "현재 사용 중인 기종을 알려주시면 그보다 체감 성능이 더 좋은 모델로 추천해 드릴게요.",
+      "battery": "샤오미 17, 161mm 120Hz 디스플레이 + 라이카 카메라 + 스냅드래곤 8 엘리트 5세대 + 6330mAh 배터리 100W 고속 충전 + 50W 무선 충전"
      },
      {
       "model": "Naver AI Briefing",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "카메라 성능이 좋은 스마트폰을 추천받으시려면, 사용 목적(최고 성능, 가성비, 셀카 등)과 선호하는 기능(화면, 배터리 등)을 고려하여 선택하시는 것이 중요합니다."
      }
     ],
     "picks": [
@@ -1432,12 +1455,14 @@
      {
       "model": "Claude Haiku 5.5",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "Android Headlines는 배터리 지속 시간, 카메라, 소프트웨어와 업데이트, S펜까지 갖춘 전반적으로 가장 뛰어난 폰이라고 평가했습니다."
      },
      {
       "model": "Gemini 3.5 Flash-Lite",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "현재 가장 좋은 스마트폰은 사용자의 운영체제(OS) 선호도, 중요하게 생각하는 기능(카메라, 배터리, AI, 휴대성 등), 예산에 따라 달라집니다."
      },
      {
       "model": "GPT-6 Luna",
@@ -1447,7 +1472,8 @@
      {
       "model": "Google AI Overviews",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "원하시는 예산대와 중요하게 보는 요소(카메라, 게임 성능, 가벼운 무게, 배터리 등)를 알려주시면 가장 잘 맞는 모델로 좁혀드릴게요."
      },
      {
       "model": "Naver AI Tab",
@@ -1575,17 +1601,20 @@
       "talk": "none",
       "quote": "",
       "stance": "ask",
-      "line": "부모님이 주로 쓰시는 기능(전화, 카톡, 유튜브, 사진 등)과 예산, 현재 쓰시는 폰을 알려 주시면 더 좁혀서 추천해 드릴게요."
+      "line": "부모님이 주로 쓰시는 기능(전화, 카톡, 유튜브, 사진 등)과 예산, 현재 쓰시는 폰을 알려 주시면 더 좁혀서 추천해 드릴게요.",
+      "battery": "75세 이상 어르신처럼 스마트폰이 익숙하지 않다면 단순한 UI와 긴 배터리를 강조하는 A25/A24가 권장되기도 합니다."
      },
      {
       "model": "Gemini 3.5 Flash-Lite",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "부모님을 위한 효도폰을 고를 때는 최신 고성능 스마트폰보다는 ‘화면이 크고 보기 편한지’, ‘배터리가 오래 가는지’, ‘가격이 합리적인지’를 우선적으로 살펴보는 것이 좋습니다."
      },
      {
       "model": "GPT-6 Luna",
       "talk": "years",
-      "quote": "업그레이드·6년"
+      "quote": "업그레이드·6년",
+      "battery": "전화·카톡·유튜브·사진 정도 쓰시는 부모님께 충분하고, 6.7인치 큰 화면과 5,000mAh 배터리를 갖췄어요."
      },
      {
       "model": "Google AI Overviews",
@@ -1595,12 +1624,14 @@
      {
       "model": "Naver AI Tab",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "부모님이 스마트폰을 쓰신다면 갤럭시 A17은 큰 화면과 긴 배터리가 장점이고, 갤럭시 A36은 5G와 더 좋은 카메라를 갖췄지만 가격이 더 높아요."
      },
      {
       "model": "Naver AI Briefing",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "배터리는 하루 종일 사용에 부담이 없도록 5,000mAh 이상 용량을 갖춘 모델을 선택하는 것이 좋습니다."
      }
     ],
     "picks": [
@@ -1792,7 +1823,8 @@
      {
       "model": "Claude Haiku 5.5",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "다만 레이저 울트라 2026은 스크린온 배터리 테스트에서 16시간 20분을 기록했다는 보도도 있습니다."
      },
      {
       "model": "Gemini 3.5 Flash-Lite",
@@ -1807,7 +1839,8 @@
      {
       "model": "Google AI Overviews",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "주요 특징 : 펼쳤을 때 4.5mm 두께와 201g 무게로 역대 폴드 중 가장 가벼우며, 여권 비율(4:3)의 넓은 화면과 4,800mAh 배터리를 갖춤."
      },
      {
       "model": "Naver AI Tab",
@@ -1937,17 +1970,20 @@
      {
       "model": "Claude Haiku 5.5",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "44만8천원에 디멘시티 8400 울트라 프로세서, 6,000mAh 배터리, 90W 충전, IP68 방수까지 갖추고 있어 가격 대비 스펙이 압도적이다."
      },
      {
       "model": "Gemini 3.5 Flash-Lite",
       "talk": "years",
-      "quote": "7년) 소프트웨어 업그레이드"
+      "quote": "7년) 소프트웨어 업그레이드",
+      "battery": "화면이 크고(약 6.7인치) 배터리 용량이 넉넉해(5,000mAh) 유튜브 시청, 웹서핑, 카카오톡 등의 일상적인 용도에 최적화되어 있습니다."
      },
      {
       "model": "GPT-6 Luna",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "128GB, 5,000mAh 배터리, AMOLED 화면이고, 삼성닷컴에는 혜택가 30만 원으로 표시돼 있어요."
      },
      {
       "model": "Google AI Overviews",
@@ -1959,12 +1995,14 @@
       "talk": "none",
       "quote": "",
       "stance": "ask",
-      "line": "생각하시는 예산 범위와 현재 사용 중인 기종을 알려주시면 더 적합한 모델로 좁혀 드릴게요."
+      "line": "생각하시는 예산 범위와 현재 사용 중인 기종을 알려주시면 더 적합한 모델로 좁혀 드릴게요.",
+      "battery": "256GB 저장 공간에 마이크로SD 카드를 추가할 수 있고, 배터리 용량도 5,520mAh로 비교 모델 중 가장 큽니다."
      },
      {
       "model": "Naver AI Briefing",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "가성비 좋은 스마트폰을 선택할 때는 프로세서 성능, 디스플레이 품질, 카메라 성능, 배터리 용량 등 자신의 사용 목적에 맞는 요소를 종합적으로 고려하는 것이 중요합니다."
      }
     ],
     "picks": [
@@ -2197,12 +2235,14 @@
      {
       "model": "GPT-6 Luna",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "큰 화면·배터리를 원하면 18 Pro Max도 고려해 보세요."
      },
      {
       "model": "Google AI Overviews",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "무게와 그립: 대화면 프로·울트라 모델은 센서와 배터리가 커진 만큼 한 손 촬영 피로도를 매장이나 후기에서 먼저 확인해 보세요."
      },
      {
       "model": "Naver AI Tab",
@@ -2360,7 +2400,8 @@
      {
       "model": "Claude Haiku 5.5",
       "talk": "years",
-      "quote": "7년간의 업데이트"
+      "quote": "7년간의 업데이트",
+      "battery": "안드로이드: 한 매체는 갤럭시 S26 Ultra가 자사 배터리 테스트에서 접이식을 제외한 일반 스마트폰 중 가장 오래 버텼고, 이 목록에서 내장 S펜을 갖춘 유일한 기기라고 평가했…"
      },
      {
       "model": "Gemini 3.5 Flash-Lite",
@@ -2377,19 +2418,22 @@
       "talk": "none",
       "quote": "",
       "stance": "ask",
-      "line": "현재 쓰는 기기 (아이폰·갤럭시 여부)"
+      "line": "현재 쓰는 기기 (아이폰·갤럭시 여부)",
+      "battery": "갤럭시 S26 울트라: 5,000mAh 배터리, 12GB/16GB RAM 구성, 프라이버시 디스플레이, 다중 AI 에이전트 활용까지 한 기기에 담고 싶을 때 유리합니다."
      },
      {
       "model": "Naver AI Tab",
       "talk": "none",
       "quote": "",
       "stance": "ask",
-      "line": "생각하시는 예산 범위나 현재 사용 중인 기종을 알려주시면 더 적합한 모델로 좁혀 드릴게요."
+      "line": "생각하시는 예산 범위나 현재 사용 중인 기종을 알려주시면 더 적합한 모델로 좁혀 드릴게요.",
+      "battery": "6.73인치 화면에 4,900mAh 배터리를 갖췄고, 광학 3배 줌을 지원합니다."
      },
      {
       "model": "Naver AI Briefing",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "스마트폰 선택 시에는 프로세서 성능, 디스플레이 품질, 카메라 성능, 배터리 용량 등 사용 목적에 맞는 요소를 고려하는 것이 중요합니다."
      }
     ],
     "picks": [
@@ -2620,12 +2664,14 @@
      {
       "model": "Claude Haiku 5.5",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "한 검색 결과에서는 이 기종에 2.8인치 외부 화면, 긴급 SOS 버튼, 배터리 1,950mAh가 들어간다고 소개했습니다."
      },
      {
       "model": "Gemini 3.5 Flash-Lite",
       "talk": "years",
-      "quote": "업데이트 지원 기간이 길어 스마트폰 하나로 고장 없이 4~5년"
+      "quote": "업데이트 지원 기간이 길어 스마트폰 하나로 고장 없이 4~5년",
+      "battery": "배터리 용량이 넉넉해(5,000mAh) 충전을 자주 깜빡하시는 부모님께 좋습니다."
      },
      {
       "model": "GPT-6 Luna",
@@ -2635,17 +2681,20 @@
      {
       "model": "Google AI Overviews",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "구매 참고: 쿠팡 기준 289,000원에 구매할 수 있으며, 5,000mAh 대용량 배터리로 한 번 충전 시 오래 사용하실 수 있습니다."
      },
      {
       "model": "Naver AI Tab",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "카드에 표시된 상품은 1만 4천 원이지만, 상세 정보에는 램 6GB와 5,000mAh 배터리가 적혀 있어요."
      },
      {
       "model": "Naver AI Briefing",
       "talk": "years",
-      "quote": "7년 업데이트"
+      "quote": "7년 업데이트",
+      "battery": "전화·카톡 위주 / 갤럭시 A17, 폴더2 / 큰 화면, 배터리 좋음, 가성비 우수"
      }
     ],
     "picks": [
@@ -2818,7 +2867,8 @@
      {
       "model": "Claude Haiku 5.5",
       "talk": "years",
-      "quote": "7년간의 업데이트"
+      "quote": "7년간의 업데이트",
+      "battery": "5,000mAh 배터리와 68W 충전을 갖춰 가장 강력한 플립 대안으로 평가됩니다."
      },
      {
       "model": "Gemini 3.5 Flash-Lite",
@@ -2828,12 +2878,14 @@
      {
       "model": "GPT-6 Luna",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "카메라·배터리·가격 대비 성능이 최우선이라면 폴더블 말고 일반 바형폰도 같이 비교해보세요."
      },
      {
       "model": "Google AI Overviews",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "주요 사양: 펼쳤을 때 6.9인치 메인 화면, 4.1인치 커버 디스플레이, 4,300mAh 배터리 탑재"
      },
      {
       "model": "Naver AI Tab",
@@ -2845,7 +2897,8 @@
      {
       "model": "Naver AI Briefing",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "두 제품 모두 망원 카메라가 없다는 공통점이 있으며, 배터리 테스트에서는 아이폰 듀오가 더 오래 버틴다는 평가가 있습니다."
      }
     ],
     "picks": [
@@ -2984,12 +3037,14 @@
      {
       "model": "Claude Haiku 5.5",
       "talk": "years",
-      "quote": "6년 업데이트"
+      "quote": "6년 업데이트",
+      "battery": "샤오미 포코 X7 프로: 44만8천원에 디멘시티 8400 울트라 프로세서, 6,000mAh 배터리, 90W 충전, IP68 방수까지 갖추고 있어 가격 대비 스펙이 압도적이다."
      },
      {
       "model": "Gemini 3.5 Flash-Lite",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "5,000mAh의 대용량 배터리로 충전 걱정 없이 오래 사용 가능"
      },
      {
       "model": "GPT-6 Luna",
@@ -2999,19 +3054,22 @@
      {
       "model": "Google AI Overviews",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "POCO M8 5G 8GB+256GB: 6.77인치 120Hz 디스플레이와 5,520mAh 대용량 배터리, 45W 고속 충전을 갖춘 실속형 모델입니다."
      },
      {
       "model": "Naver AI Tab",
       "talk": "none",
       "quote": "",
       "stance": "ask",
-      "line": "생각하시는 예산 범위와 현재 사용 중인 기종을 알려주시면 더 적합한 모델로 좁혀 드릴게요."
+      "line": "생각하시는 예산 범위와 현재 사용 중인 기종을 알려주시면 더 적합한 모델로 좁혀 드릴게요.",
+      "battery": "5,520mAh 배터리를 탑재했고, 화면은 아몰레드입니다."
      },
      {
       "model": "Naver AI Briefing",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "가성비 좋은 스마트폰을 선택할 때는 사용 목적과 예산을 고려하여 프로세서 성능, 카메라, 배터리 용량 등의 요소를 종합적으로 판단하는 것이 중요합니다."
      }
     ],
     "picks": [
@@ -3222,12 +3280,14 @@
       "talk": "none",
       "quote": "",
       "stance": "ask",
-      "line": "현재 사용 중인 기종을 알려주시면 체감 성능 차이가 큰 모델로 좁혀 드릴게요."
+      "line": "현재 사용 중인 기종을 알려주시면 체감 성능 차이가 큰 모델로 좁혀 드릴게요.",
+      "battery": "샤오미 17 울트라, 174.5mm 120Hz 디스플레이 + 라이카 카메라 + 스냅드래곤 8 엘리트 5세대 + 6000mAh 배터리 90W 고속 충전 + 50W 무선 충전"
      },
      {
       "model": "Naver AI Briefing",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "스마트폰 선택 시에는 카메라 성능 외에도 프로세서 성능, 디스플레이 품질, 배터리 용량 등 사용 목적에 맞는 요소를 종합적으로 고려하는 것이 중요합니다."
      }
     ],
     "picks": [
@@ -3349,12 +3409,14 @@
      {
       "model": "Claude Haiku 5.5",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "배터리 테스트에서 비접이식 스마트폰 중 가장 오래 버텼고, 이 목록에서 내장 S펜을 갖춘 유일한 기종이라는 점이 근거로 제시됩니다."
      },
      {
       "model": "Gemini 3.5 Flash-Lite",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "현재 가장 좋은 스마트폰은 절대적인 하나의 모델이라기보다는 사용자의 예산, 운영체제(OS) 선호도, 그리고 중요하게 여기는 기능(카메라, 배터리, 휴대성 등)에 따라 달라집니다."
      },
      {
       "model": "GPT-6 Luna",
@@ -3364,7 +3426,8 @@
      {
       "model": "Google AI Overviews",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "추천 대상: iOS 생태계 사용자 및 최고 수준의 동영상 촬영 성능과 긴 배터리 수명을 원하는 사용자."
      },
      {
       "model": "Naver AI Tab",
@@ -3376,7 +3439,8 @@
      {
       "model": "Naver AI Briefing",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "종합 성능 최고 / 애플 아이폰 17 프로 맥스 / 전체적인 성능, 카메라, 배터리 완성도가 높음"
      }
     ],
     "picks": [
@@ -3537,12 +3601,14 @@
       "talk": "none",
       "quote": "",
       "stance": "keep",
-      "line": "기존 폰을 그대로 쓰면서 요금만 낮추는 방식입니다."
+      "line": "기존 폰을 그대로 쓰면서 요금만 낮추는 방식입니다.",
+      "battery": "LG 와인폰은 3.5인치 화면에 배터리 1,470mAh로, 가격은 15만 원 수준으로 제시되어 있습니다."
      },
      {
       "model": "Gemini 3.5 Flash-Lite",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "부모님께 선물할 효도폰을 고를 때는 화려한 고스펙보다는 ‘큰 화면과 글씨, 넉넉한 배터리, 그리고 쉬운 사용법’이 가장 중요합니다."
      },
      {
       "model": "GPT-6 Luna",
@@ -3552,17 +3618,20 @@
      {
       "model": "Google AI Overviews",
       "talk": "years",
-      "quote": "6년간 OS·보안 업데이트"
+      "quote": "6년간 OS·보안 업데이트",
+      "battery": "5,000mAh 배터리, 삼성페이, 방수·방진과 함께 최대 6년간 OS·보안 업데이트가 언급되며 출고가 부담이 적은 편입니다."
      },
      {
       "model": "Naver AI Tab",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "6.7인치 화면과 5,000mAh 배터리를 갖춘 LTE 스마트폰입니다."
      },
      {
       "model": "Naver AI Briefing",
       "talk": "years",
-      "quote": "6년 보안 업데이트"
+      "quote": "6년 보안 업데이트",
+      "battery": "부모님께 드릴 효도폰을 선택할 때는 최신 기능보다는 사용 편의성, 큰 화면, 긴 배터리 수명, 그리고 안정적인 사용 환경을 고려하는 것이 가장 중요합니다."
      }
     ],
     "picks": [
@@ -3810,7 +3879,8 @@
      {
       "model": "Claude Haiku 5.5",
       "talk": "none",
-      "quote": ""
+      "quote": "",
+      "battery": "Android Central은 플립8을 대부분의 사람에게 가장 좋은 폴더블로 꼽았고, 프로세서, 카메라, 배터리, 큰 커버 화면을 이유로 들었습니다."
      },
      {
       "model": "Gemini 3.5 Flash-Lite",
@@ -3827,7 +3897,8 @@
       "talk": "none",
       "quote": "",
       "stance": "ask",
-      "line": "현재 쓰는 폰 (화면 크기 불만이나 무게 민감도)"
+      "line": "현재 쓰는 폰 (화면 크기 불만이나 무게 민감도)",
+      "battery": "카메라·배터리·충전 트레이드오프: 두께와 내부 공간 제약 때문에 동급 바형 대비 카메라 구성이나 배터리 효율·충전 속도에서 타협점이 생길 수 있습니다(모델·제조사별 편차 존재)."
      },
      {
       "model": "Naver AI Tab",

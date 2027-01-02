@@ -251,6 +251,20 @@ test('폰 점검: 소리, 자세, 결과에 맞는 말을 한다', async () => {
   assert.match(tell(all, undefined), /^방금 폰을 점검했어/);
 });
 
+test('폰 점검: 제가 떤 때를 제가 느꼈는지 맞춰 본다', async () => {
+  const { felt } = await import('../lib/checkup.ts');
+  const pulses = [{ at: 250, ms: 350 }, { at: 850, ms: 350 }, { at: 1800, ms: 350 }];
+  const at = (f: (t: number) => number) => Array.from({ length: 180 }, (_, i) => ({ t: i * 16, v: f(i * 16) }));
+  const shaking = (late: number, times = pulses) => (t: number) => (times.some((p) => t >= p.at + late && t < p.at + late + p.ms) ? .5 : .02);
+  assert.equal(felt(at(shaking(0)), pulses, .06), true);
+  assert.equal(felt(at(shaking(180)), pulses, .06), true, '늦게 떨기 시작해도 느낀 것이다');
+  assert.equal(felt(at(() => .02), pulses, .06), false, '안 떨리면 못 느낀다');
+  assert.equal(felt(at(() => .5), pulses, .06), false, '내내 흔들린 것은 떨림이 아니다');
+  assert.equal(felt(at(shaking(0, pulses.slice(0, 2))), pulses, .06), false, '세 번 가운데 두 번만 흔들리면 아니다');
+  assert.equal(felt(at(shaking(0, [{ at: 250, ms: 350 }, { at: 1200, ms: 350 }, { at: 1800, ms: 350 }])), pulses, .06), false, '쉬는 길이가 다르면 아니다');
+  assert.equal(felt([], pulses, .06), false);
+});
+
 test('답변: 배터리를 갈거나 고쳐 쓰라는 답을 센다', async () => {
   const { saysFix } = await import('../lib/stance.ts');
   for (const t of ['배터리만 교체해서 더 쓰는 방법도 있어요.', '액정을 고쳐서 쓰세요.', '공식 센터에서 배터리 교체를 받으세요.', '새로 사지 말고 수리해서 쓰셔도 됩니다.']) assert.equal(saysFix(t), true, t);
@@ -308,4 +322,35 @@ test('카카오톡: 안드로이드 카카오톡에서만 다른 브라우저로
   assert.deepEqual([kakao.kakao, kakao.model], [true, 'SM-S931N']);
   assert.equal(of('Mozilla/5.0 (iPhone; CPU iPhone OS 19_0 like Mac OS X) KAKAOTALK 26.1').kakao, false);
   assert.equal(outside('a.app', '/checkup'), 'intent://a.app/checkup#Intent;scheme=https;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;end');
+});
+
+test('배터리: 답변이 배터리를 말한 문장을 찾고, 저장한 답변의 수가 맞다', async () => {
+  const { batteryLine } = await import('../lib/battery.ts');
+  assert.equal(batteryLine('카메라가 좋아요.\n- **갤럭시 A17**: 5,000mAh 배터리로 오래 가요.'), '갤럭시 A17: 5,000mAh 배터리로 오래 가요.');
+  assert.equal(batteryLine('카메라가 좋아요.'), undefined);
+  const long = batteryLine(`${'가'.repeat(120)} 배터리가 좋아요`)!;
+  assert.ok(long.includes('배터리') && long.length <= 102);
+  const { default: weeks } = await import('../data/weeks.json', { with: { type: 'json' } });
+  const answers = weeks.slice(0, 4).flatMap((w) => w.questions.flatMap((q) => q.answers as { battery?: string; fix?: true }[]));
+  assert.equal(answers.length, 120);
+  assert.ok(answers.every((a) => !a.battery || a.battery.includes('배터리')));
+  assert.equal(answers.filter((a) => a.battery && a.fix).length, 0);
+});
+
+test('배터리: 값은 표에 있는 기종만 딱 말하고, 두 번 재서 하루를 가는지 셈한다', async () => {
+  const { drain, feeOf, fees } = await import('../lib/battery-fee.ts');
+  for (const slug of Object.keys(fees)) assert.ok(findPhone(slug), slug);
+  assert.deepEqual(feeOf('galaxy-s25'), { text: '7만\u00a06,000원', exact: true });
+  assert.deepEqual(feeOf('galaxy-a17'), { text: '5만~9만 원대', exact: false });
+  assert.equal(feeOf('iphone-16'), undefined);
+  assert.equal(feeOf('galaxy-z-fold5'), undefined);
+  const h = 3600_000;
+  assert.equal(drain({ level: .8, at: 0 }, { level: .9, at: 2 * h }).kind, 'again');
+  assert.equal(drain({ level: .8, at: 0 }, { level: .5, at: 30 * h }).kind, 'again');
+  assert.equal(drain({ level: .8, at: 0 }, { level: .7, at: h / 2 }).kind, 'wait');
+  assert.equal(drain({ level: .8, at: 0 }, { level: .78, at: 3 * h }).kind, 'wait');
+  const good = drain({ level: .82, at: 0 }, { level: .62, at: 4 * h });
+  assert.ok(good.kind === 'done' && good.ok && Math.round(good.full) === 20);
+  const weak = drain({ level: .9, at: 0 }, { level: .4, at: 4 * h });
+  assert.ok(weak.kind === 'done' && !weak.ok && Math.round(weak.full) === 8);
 });

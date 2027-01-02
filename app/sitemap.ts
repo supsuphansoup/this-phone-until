@@ -7,6 +7,6 @@ export const dynamic = 'force-dynamic';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const week = await getWeek();
-  return ['/', '/price', '/checkup', '/my', '/check', '/ended', '/family', '/pick', ...week.questions.map((q) => `/pick/${q.slug}`), ...phones.filter((p) => p.kr).map((p) => `/phone/${p.slug}`)]
-    .map((path) => ({ url: siteUrl + path, ...(/^\/(pick|ended)/.test(path) && { lastModified: week.week }) }));
+  return ['/', '/price', '/checkup', '/battery', '/my', '/check', '/ended', '/family', '/pick', ...week.questions.map((q) => `/pick/${q.slug}`), ...phones.filter((p) => p.kr).map((p) => `/phone/${p.slug}`)]
+    .map((path) => ({ url: siteUrl + path, ...(/^\/(pick|ended|battery)/.test(path) && { lastModified: week.week }) }));
 }

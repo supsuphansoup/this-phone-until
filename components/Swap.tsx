@@ -10,7 +10,7 @@ import { useMine } from './useMine';
 
 export type Pick = { slug: string; won: number; about: boolean; main: boolean; said: string; url: string; list?: { won: number; url: string; far: boolean }; span?: { won: number; about: boolean }[] };
 export type Heard = { models: { name: string; all: number; ask: number; keep: number }[]; all: number; ask: number; keep: number; fix: number; from: { text: string; url: string }; said?: { line: string; by: string; url: string } };
-type Props = { facts: Record<string, Fact>; picks: Pick[]; next: string; example: string; mine?: string; iphone: boolean; heard: Heard; wide: { phones: number; all: number; none: number }; late?: string; children: ReactNode };
+type Props = { facts: Record<string, Fact>; picks: Pick[]; next: string; example: string; mine?: string; iphone: boolean; heard: Heard; wide: { phones: number; all: number; none: number }; children: ReactNode };
 
 const comma = (n: number) => `${n.toLocaleString('ko-KR')}원`;
 const man = (n: number) => `${Math.round(n / 10000).toLocaleString('ko-KR')}만 원`;
@@ -25,21 +25,15 @@ function Tag({ label, front, back, turned, tone }: { label: string; front: strin
   );
 }
 
-/** 답변 한 편을 폰 하나로, AI마다 한 줄씩 그린다. */
-function Dots({ models, all, ask, keep }: Heard) {
-  const cols = Math.max(...models.map((m) => m.all));
+/** 답변 한 편을 폰 하나로 그린다. */
+function Dots({ all, ask, keep }: Heard) {
+  const cols = 20;
+  const kinds = [...Array(all - ask - keep).fill('new'), ...Array(ask).fill('ask'), ...Array(keep).fill('keep')];
   return (
     <>
-      <ul className="dots">
-        {models.map((m) => (
-          <li key={m.name}>
-            <p><span>{m.name}</span><b>{[m.ask && `${m.ask}편이 물음`, m.keep && `${m.keep}편은 그대로`].filter(Boolean).join(', ') || '안 물음'}</b></p>
-            <svg viewBox={`0 0 ${cols * 16 - 5} 20`} aria-hidden="true">
-              {Array.from({ length: m.all }, (_, i) => <rect key={i} className={i < m.keep ? 'as-keep' : i < m.keep + m.ask ? 'as-ask' : 'as-new'} x={i * 16} width="11" height="20" rx="2.5" />)}
-            </svg>
-          </li>
-        ))}
-      </ul>
+      <svg className="dots" viewBox={`0 0 ${cols * 16 - 5} ${Math.ceil(all / cols) * 25 - 5}`} aria-hidden="true">
+        {kinds.map((k, i) => <rect key={i} className={`as-${k}`} x={(i % cols) * 16} y={Math.floor(i / cols) * 25} width="11" height="20" rx="2.5" />)}
+      </svg>
       <ul className="keys">
         <li className="as-new">다른 폰만 권한 답 <b>{all - ask - keep}편</b></li>
         <li className="as-ask">쓰는 폰을 물은 답 <b>{ask}편</b></li>
@@ -50,7 +44,7 @@ function Dots({ models, all, ask, keep }: Heard) {
 }
 
 /** 지금 폰을 AI가 추천한 폰으로 바꾸면 업데이트를 몇 달 더 받는지 보여 준다. */
-export default function Swap({ facts, picks, next, example, mine: found, iphone, heard, wide, late, children }: Props) {
+export default function Swap({ facts, picks, next, example, mine: found, iphone, heard, wide, children }: Props) {
   const known = useMine(found, iphone, (s) => Boolean(facts[s]));
   const [target, setTarget] = useState(next);
   const [turned, setTurned] = useState(false);
@@ -86,13 +80,12 @@ export default function Swap({ facts, picks, next, example, mine: found, iphone,
   const shown = all ? rows : rows.filter((r, i) => i < 3 || r.slug === pick.slug || i === rows.length - 1);
   const hold = mine.monthsLeft >= 12;
   const first = heard.models[0];
-  const silent = heard.models.filter((m) => !m.ask).length;
 
   return (
     <>
-      <section className="wrap cost">
+      <section className="wrap cost" id="swap">
         <div className="title" aria-live="polite">
-          <h1><span>{mine.name}에서 {toward(to.name)} 바꾸면</span>{title[0]}<br />{title[1]}</h1>
+          <h2><span>{mine.name}에서 {toward(to.name)} 바꾸면</span>{title[0]}<br />{title[1]}</h2>
           <p>{mine.ended ? '지금 폰은 보안 업데이트가 끝났어요. 바꿀 때가 됐어요.' : `${gain > 0 ? '보안 업데이트를 받는 기간이 그만큼 늘어요.' : gain < 0 ? '보안 업데이트를 받는 기간이 그만큼 줄어요.' : '보안 업데이트를 받는 기간이 똑같아요.'}${rough ? ' 아이폰은 어림한 기간이에요.' : ''}`}</p>
         </div>
         <button type="button" className="shelf" onClick={() => setTurned(!turned)} aria-label={turned ? '가격표를 드는 돈으로 뒤집기' : '가격표를 남은 기간으로 뒤집기'}>
@@ -118,8 +111,7 @@ export default function Swap({ facts, picks, next, example, mine: found, iphone,
             {options.map((p) => <option key={p.slug} value={p.slug}>{facts[p.slug].name}</option>)}
           </select></label>
         </form>
-        <a className="btn go" href="/checkup">바꾸기 전에 1분 점검하기</a>
-        <p className="src from">{josa(price, '은', '는')} {pick.said}에 말한 값이에요. <a href={pick.url}>GenRank.com에서 보기</a>.{pick.list && <> 삼성 <a href={pick.list.url}>출고가</a>는 {comma(pick.list.won)}부터예요.{pick.list.far && ' 이 값에 파는 곳이 정말 있는지 먼저 확인하세요.'}</>}{pick.span && <> AI마다 {man(pick.span[0].won)}{pick.span[0].about ? '대' : ''}에서 {man(pick.span[1].won)}{pick.span[1].about ? '대' : ''}까지 다르게 말했어요.</>}{late && <span role="status"> {late}</span>}</p>
+        <p className="src from">{josa(price, '은', '는')} {pick.said}에 말한 값이에요. <a href={pick.url}>GenRank.com에서 보기</a>.{pick.list && <> 삼성 <a href={pick.list.url}>출고가</a>는 {comma(pick.list.won)}부터예요.{pick.list.far && ' 이 값에 파는 곳이 정말 있는지 먼저 확인하세요.'}</>}{pick.span && <> AI마다 {man(pick.span[0].won)}{pick.span[0].about ? '대' : ''}에서 {man(pick.span[1].won)}{pick.span[1].about ? '대' : ''}까지 다르게 말했어요.</>}</p>
       </section>
 
       {!unknown && (
@@ -138,7 +130,7 @@ export default function Swap({ facts, picks, next, example, mine: found, iphone,
       <section className="wrap block heard">
         <div className="head">
           <h2>{heard.keep ? <>AI 답변 {heard.all}편 중<br />‘쓰던 폰 그대로’는 {heard.keep}편뿐이에요</> : <>AI 답변 {heard.all}편 중<br />‘쓰던 폰 그대로’는 없었어요</>}</h2>
-          <p>폰을 추천해 달라고 하면 AI는 거의 늘 새 폰부터 권해요. 지금 쓰는 폰이 무엇인지 물은 답도 {heard.ask}편뿐이었어요.{first.ask * 2 > heard.ask && ` 그중 ${first.ask}편은 ${josa(first.name, '이', '가')} 한 답이에요.`}{silent > 0 && ` AI ${heard.models.length}개 가운데 ${silent}개는 한 번도 묻지 않았어요.`} {heard.fix ? `배터리를 갈거나 고쳐 쓰라는 답은 ${heard.fix}편이었어요.` : '배터리를 갈거나 고쳐 쓰라는 답은 한 편도 없었어요.'}</p>
+          <p>폰을 추천해 달라고 하면 AI는 거의 늘 새 폰부터 권해요. 지금 쓰는 폰이 무엇인지 물은 답도 {heard.ask}편뿐이었어요.{first.ask * 2 > heard.ask && ` 그중 ${first.ask}편은 ${josa(first.name, '이', '가')} 한 답이에요.`} {heard.fix ? `배터리를 갈거나 고쳐 쓰라는 답은 ${heard.fix}편이었어요.` : '배터리를 갈거나 고쳐 쓰라는 답은 한 편도 없었어요.'}</p>
         </div>
         <div>
           <Dots {...heard} />

@@ -6,6 +6,7 @@ import Hero from '@/components/Hero';
 import NextStep from '@/components/NextStep';
 import Picker from '@/components/Picker';
 import { weekLabel } from '@/components/WeekFinding';
+import { feeSource, fees, wonText } from '@/lib/battery-fee';
 import { getWeek, links } from '@/lib/genrank';
 import { findPhone, phones } from '@/lib/phones';
 import { span, untilOf, yearMonth } from '@/lib/until';
@@ -38,6 +39,16 @@ export default async function PhonePage({ params }: Props) {
     <>
       <Hero phone={phone} until={until} lead=""><NextStep phone={phone} until={until} mine={false} /></Hero>
       <Basis phone={phone} until={until} />
+      {fees[phone.slug] && until.status !== 'ended' && (
+        <section className="wrap block">
+          <div className="head"><h2>배터리만 갈면<br />{wonText(fees[phone.slug])}</h2></div>
+          <div>
+            <p>빨리 닳는 것만 문제라면 새 폰보다 이쪽이 싸요. 다른 곳도 멀쩡한지 먼저 점검해 보세요.</p>
+            <Link className="btn quiet" href="/">1분 점검하기</Link>
+            <p className="src"><a href={feeSource.table}>삼성전자서비스 챗봇의 {feeSource.day} 안내</a>, 공임 포함. <a href="/battery">다른 폰의 배터리 값</a></p>
+          </div>
+        </section>
+      )}
       <section className="wrap block">
         <div className="head"><h2>이번 주 AI가<br />이 폰을 추천한 질문</h2></div>
         <div>
